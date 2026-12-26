@@ -4,12 +4,14 @@
  * Quản lý danh mục Đa Môn Phái (Multi-subject System)
  * - cnxhkh: Chủ nghĩa Xã hội Khoa học ("Khoa Học Chân Lý Đảo")
  * - lsd: Lịch sử Đảng Cộng sản Việt Nam ("Hồng Kỳ Khởi Nguyên Cung")
+ * - req: Phân tích và quản lý yêu cầu ("Thiên Cơ Pháp Điện")
  * ============================================================================
  */
 
 var SUBJECTS = (typeof window !== 'undefined' && window.SUBJECTS) ? window.SUBJECTS : {
     'cnxhkh': { id: 'cnxhkh', name: 'Chủ nghĩa Xã hội Khoa học', folder: 'data/cnxhkh', realmName: 'Khoa Học Chân Lý Đảo' },
-    'lsd': { id: 'lsd', name: 'Lịch sử Đảng', folder: 'data/lsd', realmName: 'Hồng Kỳ Khởi Nguyên Cung' }
+    'lsd': { id: 'lsd', name: 'Lịch sử Đảng', folder: 'data/lsd', realmName: 'Hồng Kỳ Khởi Nguyên Cung' },
+    'req': { id: 'req', name: 'Phân tích và quản lý yêu cầu', folder: 'data/req', realmName: 'Thiên Cơ Pháp Điện' }
 };
 
 var SUBJECTS_CONFIG = (typeof window !== 'undefined' && window.SUBJECTS_CONFIG) ? window.SUBJECTS_CONFIG : SUBJECTS;
@@ -190,8 +192,108 @@ var SUBJECTS_MAP = (typeof window !== 'undefined' && window.SUBJECTS_MAP) ? wind
                 themeClass: "card-theme-6"
             }
         ]
+    },
+    req: {
+        id: 'req',
+        name: 'Phân tích và quản lý yêu cầu',
+        shortName: 'PT & QLYC',
+        realmName: 'Thiên Cơ Pháp Điện',
+        folder: 'data/req',
+        tagline: 'Nắm vững nghiệp vụ, chuẩn hóa yêu cầu, kiến tạo hệ thống bền vững.',
+        quote: '“Phân tích thấu đáo nguồn cội bài toán, quản trị yêu cầu mạch lạc xuyên suốt vòng đời phần mềm.”',
+        badge: 'Yêu Cầu Pháp Trận',
+        badgeClass: 'badge-req',
+        icon: 'fa-solid fa-diagram-project',
+        bannerArt: 'banner-art.jpg',
+        dataFile: 'data/req/chude{id}.json',
+        dataPathPattern: './data/req/chude{id}.json',
+        dataLoaderType: 'json',
+        topicsCount: 6,
+        description: 'Bí cảnh rèn luyện tư duy kỹ thuật yêu cầu phần mềm: từ khơi gợi, phân tích, mô hình hóa đến đặc tả, thẩm định và quản lý thay đổi.',
+        cardGradient: 'linear-gradient(135deg, #064e3b 0%, #047857 50%, #0d9488 100%)',
+        accentColor: '#059669',
+        progressGradient: 'linear-gradient(90deg, #34d399, #059669)',
+        topics: [
+            {
+                id: 1,
+                title: "Chủ đề 1",
+                name: "Chủ đề 1: Tổng quan về Kỹ thuật yêu cầu",
+                shortTitle: "Tổng quan về Kỹ thuật yêu cầu",
+                headerDisplay: "Chủ đề 1: Tổng quan về<br>Kỹ thuật yêu cầu",
+                desc: "Khái niệm, phân loại yêu cầu chức năng/phi chức năng và vai trò của kỹ sư yêu cầu.",
+                quote: "Hiểu đúng yêu cầu ngay từ đầu là nền tảng của mọi dự án thành công.",
+                icon: "fa-solid fa-compass-drafting",
+                themeClass: "card-theme-1"
+            },
+            {
+                id: 2,
+                title: "Chủ đề 2",
+                name: "Chủ đề 2: Khơi gợi và thu thập yêu cầu",
+                shortTitle: "Khơi gợi và thu thập yêu cầu",
+                headerDisplay: "Chủ đề 2: Khơi gợi và<br>thu thập yêu cầu",
+                desc: "Các bên liên quan và kỹ thuật phỏng vấn, khảo sát, workshop, quan sát nghiệp vụ.",
+                quote: "Lắng nghe đúng người, đặt đúng câu hỏi để khám phá nhu cầu thực sự.",
+                icon: "fa-solid fa-comments",
+                themeClass: "card-theme-2"
+            },
+            {
+                id: 3,
+                title: "Chủ đề 3",
+                name: "Chủ đề 3: Phân tích và mô hình hóa yêu cầu",
+                shortTitle: "Phân tích và mô hình hóa yêu cầu",
+                headerDisplay: "Chủ đề 3: Phân tích và<br>mô hình hóa yêu cầu",
+                desc: "Phân tích ưu tiên, xử lý xung đột và trực quan hóa bằng Use Case, User Story, mô hình dữ liệu.",
+                quote: "Mô hình hóa rõ ràng biến ý tưởng trừu tượng thành bản thiết kế khả thi.",
+                icon: "fa-solid fa-diagram-project",
+                themeClass: "card-theme-3"
+            },
+            {
+                id: 4,
+                title: "Chủ đề 4",
+                name: "Chủ đề 4: Đặc tả yêu cầu phần mềm (SRS)",
+                shortTitle: "Đặc tả yêu cầu phần mềm (SRS)",
+                headerDisplay: "Chủ đề 4: Đặc tả yêu cầu<br>phần mềm (SRS)",
+                desc: "Cấu trúc tài liệu đặc tả, tiêu chuẩn viết yêu cầu rõ ràng, đầy đủ, kiểm thử được.",
+                quote: "Văn bản chặt chẽ là cầu nối chính xác giữa khách hàng và đội phát triển.",
+                icon: "fa-solid fa-file-contract",
+                themeClass: "card-theme-4"
+            },
+            {
+                id: 5,
+                title: "Chủ đề 5",
+                name: "Chủ đề 5: Thẩm định và xác minh yêu cầu",
+                shortTitle: "Thẩm định và xác minh yêu cầu",
+                headerDisplay: "Chủ đề 5: Thẩm định và<br>xác minh yêu cầu",
+                desc: "Rà soát, kiểm tra tính nhất quán, khả thi, tạo prototype và tiêu chí chấp nhận.",
+                quote: "Phát hiện sai sót sớm giúp tiết kiệm gấp nhiều lần chi phí sửa chữa.",
+                icon: "fa-solid fa-clipboard-check",
+                themeClass: "card-theme-5"
+            },
+            {
+                id: 6,
+                title: "Chủ đề 6",
+                name: "Chủ đề 6: Quản lý yêu cầu và thay đổi",
+                shortTitle: "Quản lý yêu cầu và thay đổi",
+                headerDisplay: "Chủ đề 6: Quản lý yêu cầu<br>và thay đổi",
+                desc: "Truy vết yêu cầu (traceability), quản lý phiên bản, baseline và quy trình kiểm soát thay đổi.",
+                quote: "Kiểm soát thay đổi có kỷ luật để giữ vững phạm vi và chất lượng dự án.",
+                icon: "fa-solid fa-code-branch",
+                themeClass: "card-theme-6"
+            }
+        ]
     }
 };
+
+/**
+ * Chuẩn hóa mã môn học hợp lệ theo SUBJECTS_MAP (fallback về 'cnxhkh')
+ * @param {string} subjectId
+ * @returns {string}
+ */
+function normalizeSubjectId(subjectId) {
+    const key = (typeof subjectId === 'string') ? subjectId.trim().toLowerCase() : '';
+    if (key && SUBJECTS_MAP[key]) return key;
+    return 'cnxhkh';
+}
 
 /**
  * Trả về mã môn học hiện tại (ưu tiên query param ?subject=, sau đó localStorage)
@@ -253,7 +355,7 @@ function getSubjectTopics(subjectId) {
  * @param {string} subjectId - 'cnxhkh' hoặc 'lsd'
  */
 function showSubjectView(subjectId) {
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeSubjectId(subjectId);
     try {
         localStorage.setItem('currentSubject', sub);
     } catch (e) {}
@@ -297,7 +399,7 @@ function showSubjectView(subjectId) {
  * @param {string} newSubject 
  */
 function onSidebarSubjectChange(newSubject) {
-    const sub = (newSubject === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeSubjectId(newSubject);
     try {
         localStorage.setItem('currentSubject', sub);
     } catch (e) {}
@@ -398,10 +500,10 @@ function returnToHomeView() {
  * @param {string} subjectId 
  */
 function renderTopicsList(subjectId) {
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeSubjectId(subjectId);
     const cfg = getSubjectConfig(sub);
-    const realmTitle = cfg ? cfg.realmName : (sub === 'lsd' ? 'Hồng Kỳ Khởi Nguyên Cung' : 'Khoa Học Chân Lý Đảo');
-    const subName = cfg ? cfg.name : (sub === 'lsd' ? 'Lịch sử Đảng' : 'Chủ nghĩa xã hội khoa học');
+    const realmTitle = cfg ? cfg.realmName : 'Khoa Học Chân Lý Đảo';
+    const subName = cfg ? cfg.name : 'Chủ nghĩa xã hội khoa học';
 
     const breadcrumbEl = document.getElementById('subject-breadcrumb-name');
     if (breadcrumbEl) breadcrumbEl.textContent = realmTitle;
@@ -410,10 +512,10 @@ function renderTopicsList(subjectId) {
     if (headingEl) headingEl.textContent = subName;
 
     const tagEl = document.getElementById('subject-hero-tag');
-    if (tagEl) tagEl.textContent = cfg ? cfg.badge : (sub === 'lsd' ? 'Hồng Kỳ Trận Pháp' : 'Chân Lý Pháp Trận');
+    if (tagEl) tagEl.textContent = cfg ? cfg.badge : 'Chân Lý Pháp Trận';
 
     const iconEl = document.getElementById('subject-hero-icon');
-    if (iconEl) iconEl.className = (sub === 'lsd') ? 'fa-solid fa-flag' : 'fa-solid fa-atom';
+    if (iconEl) iconEl.className = (cfg && cfg.icon) ? cfg.icon : 'fa-solid fa-atom';
 
     const secTitle = document.getElementById('subject-section-title');
     if (secTitle) secTitle.textContent = `Danh sách Chủ đề: ${realmTitle}`;
@@ -484,10 +586,11 @@ function renderMainSidebar(activeSubjectId) {
     }
 
     const cfg = getSubjectConfig(sub);
-    const subName = cfg ? (cfg.shortName || cfg.name) : (sub === 'lsd' ? 'Lịch sử Đảng' : 'CNXHKH');
+    const subName = cfg ? (cfg.shortName || cfg.name) : 'CNXHKH';
+    const subAccent = (cfg && cfg.accentColor) ? cfg.accentColor : '#2563eb';
 
     if (sidebarTitle) {
-        sidebarTitle.innerHTML = `CHỦ ĐỀ ÔN LUYỆN: <span style="color: #2563eb;">${subName.toUpperCase()}</span>`;
+        sidebarTitle.innerHTML = `CHỦ ĐỀ ÔN LUYỆN: <span style="color: ${subAccent};">${subName.toUpperCase()}</span>`;
     }
 
     const topics = getSubjectTopics(sub);
@@ -576,6 +679,7 @@ if (typeof window !== 'undefined') {
     window.SUBJECTS = SUBJECTS;
     window.SUBJECTS_CONFIG = SUBJECTS_CONFIG;
     window.SUBJECTS_MAP = SUBJECTS_MAP;
+    window.normalizeSubjectId = normalizeSubjectId;
     window.getCurrentSubject = getCurrentSubject;
     window.setCurrentSubject = setCurrentSubject;
     window.getSubjectConfig = getSubjectConfig;
@@ -603,6 +707,7 @@ if (typeof module !== 'undefined' && module.exports) {
         SUBJECTS,
         SUBJECTS_CONFIG,
         SUBJECTS_MAP,
+        normalizeSubjectId,
         getCurrentSubject,
         setCurrentSubject,
         getSubjectConfig,

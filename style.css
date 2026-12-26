@@ -8446,9 +8446,16 @@ body.sidebar-open .sidebar-backdrop {
 
 .realm-cards-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
     margin-top: 18px;
+}
+
+@media (max-width: 1200px) {
+    .realm-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
 }
 
 @media (max-width: 900px) {
@@ -8525,6 +8532,21 @@ body.sidebar-open .sidebar-backdrop {
     box-shadow: 0 18px 40px -10px rgba(220, 38, 38, 0.6), 0 0 25px rgba(245, 158, 11, 0.25);
 }
 
+.realm-card-req {
+    background: linear-gradient(145deg, #04241c 0%, #064e3b 55%, #0f766e 100%);
+    border: 1.5px solid rgba(52, 211, 153, 0.35);
+    box-shadow: 0 12px 30px -10px rgba(6, 78, 59, 0.45);
+}
+
+.realm-card-req::before {
+    background: #2dd4bf;
+}
+
+.realm-card-req:hover {
+    border-color: rgba(52, 211, 153, 0.85);
+    box-shadow: 0 18px 40px -10px rgba(5, 150, 105, 0.6), 0 0 25px rgba(45, 212, 191, 0.25);
+}
+
 .realm-card-top {
     display: flex;
     align-items: flex-start;
@@ -8563,6 +8585,13 @@ body.sidebar-open .sidebar-backdrop {
     box-shadow: 0 0 20px rgba(220, 38, 38, 0.35);
 }
 
+.realm-icon-req {
+    background: linear-gradient(135deg, rgba(5, 150, 105, 0.35) 0%, rgba(20, 184, 166, 0.25) 100%);
+    color: #6ee7b7;
+    border: 1px solid rgba(52, 211, 153, 0.4);
+    box-shadow: 0 0 20px rgba(5, 150, 105, 0.35);
+}
+
 .realm-badge-tag {
     display: inline-flex;
     align-items: center;
@@ -8585,6 +8614,12 @@ body.sidebar-open .sidebar-backdrop {
     background: rgba(220, 38, 38, 0.25);
     color: #fca5a5;
     border: 1px solid rgba(248, 113, 113, 0.4);
+}
+
+.badge-req {
+    background: rgba(5, 150, 105, 0.25);
+    color: #6ee7b7;
+    border: 1px solid rgba(52, 211, 153, 0.4);
 }
 
 .realm-title-group {
@@ -8670,6 +8705,17 @@ body.sidebar-open .sidebar-backdrop {
 .btn-enter-lsd:hover {
     background: linear-gradient(135deg, #b91c1c 0%, #92400e 100%);
     box-shadow: 0 6px 20px rgba(220, 38, 38, 0.45);
+    transform: translateY(-2px);
+}
+
+.btn-enter-req {
+    background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+    color: #ffffff;
+}
+
+.btn-enter-req:hover {
+    background: linear-gradient(135deg, #047857 0%, #0f766e 100%);
+    box-shadow: 0 6px 20px rgba(5, 150, 105, 0.45);
     transform: translateY(-2px);
 }
 

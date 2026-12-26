@@ -27,7 +27,7 @@ let isFirebaseListenersAttached = false;
 function updateAdminHeaderSubjectInfo(subjectId) {
     const sub = subjectId || (typeof getCurrentSubject === 'function' ? getCurrentSubject(true) : (localStorage.getItem('currentSubject') || 'cnxhkh'));
     const cfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const subName = cfg ? cfg.name : (sub === 'lsd' ? 'Lịch sử Đảng' : 'Chủ nghĩa xã hội khoa học');
+    const subName = cfg ? cfg.name : 'Chủ nghĩa xã hội khoa học';
     const subtitleEl = document.getElementById('admin-header-subtitle');
     if (subtitleEl) subtitleEl.textContent = subName;
 }
@@ -149,8 +149,9 @@ function protectAdminRoute() {
     }
 
     if (user.role !== 'admin') {
+        const sub = (typeof getCurrentSubject === 'function') ? getCurrentSubject(true) : (localStorage.getItem('currentSubject') || 'cnxhkh');
         alert('Bạn không có quyền truy cập trang Quản lý tài khoản! Đang quay lại trang chủ...');
-        window.location.replace('index.html');
+        window.location.replace(`index.html?subject=${encodeURIComponent(sub)}`);
         return false;
     }
 
@@ -970,30 +971,35 @@ let currentViewingSubject = 'cnxhkh';
 
 /**
  * Chuyển đổi môn học đang xem trong Modal Tiến độ học tập
- * @param {string} subjectId - 'cnxhkh' hoặc 'lsd'
+ * @param {string} subjectId - 'cnxhkh' | 'lsd' | 'req'
  */
 async function switchModalProgressSubject(subjectId) {
-    currentViewingSubject = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
-    
-    // Cập nhật hiệu ứng Active UI giữa 2 Tab
-    const btnCnxhkh = document.getElementById('modal-tab-cnxhkh');
-    const btnLsd = document.getElementById('modal-tab-lsd');
-    const activeClasses = ['bg-blue-600', 'text-white', 'shadow-sm'];
+    const normalized = (typeof normalizeSubjectId === 'function')
+        ? normalizeSubjectId(subjectId)
+        : ((subjectId === 'lsd' || subjectId === 'req') ? subjectId : 'cnxhkh');
+    currentViewingSubject = normalized;
+
+    // Cập nhật hiệu ứng Active UI giữa các Tab môn học
+    const subjectTabs = ['cnxhkh', 'lsd', 'req'];
+    const activeClassesBySub = {
+        cnxhkh: ['bg-blue-600', 'text-white', 'shadow-sm'],
+        lsd: ['bg-rose-600', 'text-white', 'shadow-sm'],
+        req: ['bg-emerald-600', 'text-white', 'shadow-sm']
+    };
+    const allActiveClasses = ['bg-blue-600', 'bg-rose-600', 'bg-emerald-600', 'text-white', 'shadow-sm'];
     const inactiveClasses = ['bg-slate-100', 'text-slate-600', 'hover:bg-slate-200', 'hover:text-slate-800'];
 
-    if (btnCnxhkh && btnLsd) {
-        if (currentViewingSubject === 'cnxhkh') {
-            btnCnxhkh.classList.remove(...inactiveClasses);
-            btnCnxhkh.classList.add(...activeClasses);
-            btnLsd.classList.remove(...activeClasses);
-            btnLsd.classList.add(...inactiveClasses);
+    subjectTabs.forEach(tabSub => {
+        const btn = document.getElementById(`modal-tab-${tabSub}`);
+        if (!btn) return;
+        if (tabSub === currentViewingSubject) {
+            btn.classList.remove(...inactiveClasses, ...allActiveClasses);
+            btn.classList.add(...(activeClassesBySub[tabSub] || activeClassesBySub.cnxhkh));
         } else {
-            btnLsd.classList.remove(...inactiveClasses);
-            btnLsd.classList.add(...activeClasses);
-            btnCnxhkh.classList.remove(...activeClasses);
-            btnCnxhkh.classList.add(...inactiveClasses);
+            btn.classList.remove(...allActiveClasses);
+            btn.classList.add(...inactiveClasses);
         }
-    }
+    });
 
     if (currentViewingUid) {
         await renderProgressData(currentViewingUid, currentViewingSubject);
@@ -1048,7 +1054,7 @@ window.showUserProgress = openProgressModal;
 /**
  * Render dữ liệu tiến độ 6 chủ đề của học viên theo môn học tương ứng
  * @param {string} uid - User ID
- * @param {string} subjectId - 'cnxhkh' hoặc 'lsd'
+ * @param {string} subjectId - 'cnxhkh' | 'lsd' | 'req'
  */
 async function renderProgressData(uid, subjectId) {
     const container = document.getElementById('modal-progress-content') || 
@@ -1056,17 +1062,22 @@ async function renderProgressData(uid, subjectId) {
                       document.getElementById('statsDetailModalBody');
     if (!container) return;
 
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = (typeof normalizeSubjectId === 'function')
+        ? normalizeSubjectId(subjectId)
+        : ((subjectId === 'lsd' || subjectId === 'req') ? subjectId : 'cnxhkh');
     const cfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const subjectName = cfg ? cfg.name : (sub === 'lsd' ? 'Lịch sử Đảng' : 'Chủ nghĩa Xã hội Khoa học');
+    const subjectName = cfg ? cfg.name : 'Chủ nghĩa Xã hội Khoa học';
 
     // Cập nhật Badge tên môn học trên Header
     const subjectBadge = document.getElementById('statsDetailModalSubjectBadge');
     if (subjectBadge) {
         subjectBadge.textContent = subjectName;
-        subjectBadge.className = (sub === 'lsd')
-            ? 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-700 border border-rose-200'
-            : 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-700 border border-blue-200';
+        const badgeClassMap = {
+            lsd: 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 text-rose-700 border border-rose-200',
+            req: 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-700 border border-emerald-200',
+            cnxhkh: 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-100 text-blue-700 border border-blue-200'
+        };
+        subjectBadge.className = badgeClassMap[sub] || badgeClassMap.cnxhkh;
     }
 
     // Hiển thị trạng thái Loading
@@ -1142,7 +1153,9 @@ async function renderProgressData(uid, subjectId) {
         // Kiểm tra fallback từ localStorage nếu có
         if (!topicProg) {
             try {
-                const localKey = sub === 'lsd' ? `progress_${uid}_lsd_topic_${topicId}` : `progress_${uid}_topic_${topicId}`;
+                const localKey = (sub && sub !== 'cnxhkh')
+                    ? `progress_${uid}_${sub}_topic_${topicId}`
+                    : `progress_${uid}_topic_${topicId}`;
                 const rawLocal = localStorage.getItem(localKey);
                 if (rawLocal) topicProg = JSON.parse(rawLocal);
             } catch (e) {}
@@ -1245,9 +1258,15 @@ async function renderProgressData(uid, subjectId) {
     }
 
     // Nếu CÓ dữ liệu: Render danh sách 6 chủ đề
-    const themeColor = sub === 'lsd' ? '#dc2626' : '#2563eb';
-    const themeBadgeBg = sub === 'lsd' ? '#ffe4e6' : '#dbeafe';
-    const themeBadgeText = sub === 'lsd' ? '#be123c' : '#1d4ed8';
+    const themeMap = {
+        lsd: { color: '#dc2626', badgeBg: '#ffe4e6', badgeText: '#be123c' },
+        req: { color: '#059669', badgeBg: '#d1fae5', badgeText: '#047857' },
+        cnxhkh: { color: '#2563eb', badgeBg: '#dbeafe', badgeText: '#1d4ed8' }
+    };
+    const activeTheme = themeMap[sub] || themeMap.cnxhkh;
+    const themeColor = activeTheme.color;
+    const themeBadgeBg = activeTheme.badgeBg;
+    const themeBadgeText = activeTheme.badgeText;
 
     container.innerHTML = topicsData.map(t => `
         <div class="p-4 bg-slate-50 border border-slate-200 rounded-xl hover:border-blue-300 transition-all" style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px;">

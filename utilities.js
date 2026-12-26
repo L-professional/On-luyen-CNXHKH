@@ -60,7 +60,7 @@ function getUtilitiesCurrentSubject() {
     }
     const urlParams = new URLSearchParams(window.location.search);
     const subFromUrl = urlParams.get('subject');
-    if (subFromUrl && (subFromUrl === 'cnxhkh' || subFromUrl === 'lsd')) {
+    if (subFromUrl && (typeof SUBJECTS_MAP === 'undefined' || SUBJECTS_MAP[subFromUrl])) {
         return subFromUrl;
     }
     return localStorage.getItem('currentSubject') || 'cnxhkh';
@@ -71,7 +71,7 @@ window.getUtilitiesCurrentSubject = getUtilitiesCurrentSubject;
 function updateHeaderSubjectInfo(subjectId) {
     const sub = subjectId || getUtilitiesCurrentSubject();
     const cfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const subName = cfg ? cfg.name : (sub === 'lsd' ? 'Lịch sử Đảng' : 'Chủ nghĩa xã hội khoa học');
+    const subName = cfg ? cfg.name : 'Chủ nghĩa xã hội khoa học';
     const subtitleEl = document.getElementById('header-subject-subtitle');
     if (subtitleEl) subtitleEl.textContent = subName;
 }
@@ -1497,7 +1497,7 @@ function renderStatsTab() {
             data: {
                 labels: radarLabels,
                 datasets: [{
-                    label: `Linh lực cao nhất - ${curSub === 'lsd' ? 'Lịch sử Đảng' : 'CNXHKH'} (Thang 10)`,
+                    label: `Linh lực cao nhất - ${(typeof getSubjectConfig === 'function' ? (getSubjectConfig(curSub).shortName || getSubjectConfig(curSub).name) : 'CNXHKH')} (Thang 10)`,
                     data: radarScores,
                     backgroundColor: 'rgba(245, 158, 11, 0.28)',
                     borderColor: '#d97706',
@@ -1552,17 +1552,19 @@ function renderStatsTab() {
     // 4. RENDER DANH SÁCH CHI TIẾT CÁC CHỦ ĐỀ CỦA MÔN HỌC HIỆN TẠI:
     if (!topicListEl) return;
 
+    const curSubShort = (typeof getSubjectConfig === 'function') ? (getSubjectConfig(curSub).shortName || getSubjectConfig(curSub).name) : 'CNXHKH';
     const topicsToDisplay = [...topics, {
         id: 'mock',
         title: "Thi mô phỏng",
-        name: `Bài thi mô phỏng tổng hợp (${curSub === 'lsd' ? 'Lịch sử Đảng' : 'CNXHKH'})`,
+        name: `Bài thi mô phỏng tổng hợp (${curSubShort})`,
         icon: "fa-solid fa-bullseye"
     }];
 
     topicListEl.innerHTML = topicsToDisplay.map(t => {
         const topicHistory = history.filter(h => {
             const matchTopic = String(h.topicId) === String(t.id);
-            const matchSubject = !h.subject || h.subject === curSub;
+            const itemSub = String(h.subject || h.subjectId || 'cnxhkh').toLowerCase();
+            const matchSubject = itemSub === String(curSub).toLowerCase();
             return matchTopic && matchSubject;
         });
         const attempts = topicHistory.length;

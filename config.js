@@ -19,6 +19,13 @@ var SUBJECTS = (typeof window !== 'undefined' && window.SUBJECTS) ? window.SUBJE
         shortName: 'Lịch sử Đảng',
         folder: 'data/lsd',
         realmName: 'Hồng Kỳ Khởi Nguyên Cung'
+    },
+    'req': {
+        id: 'req',
+        name: 'Phân tích và quản lý yêu cầu',
+        shortName: 'PT & QLYC',
+        folder: 'data/req',
+        realmName: 'Thiên Cơ Pháp Điện'
     }
 };
 

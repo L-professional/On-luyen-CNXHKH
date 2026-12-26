@@ -116,6 +116,7 @@
                     <select id="sidebar-subject-select" class="sidebar-subject-select" onchange="onSidebarSubjectChange(this.value)">
                         <option value="cnxhkh">⚛️ CNXH Khoa học</option>
                         <option value="lsd">🚩 Lịch sử Đảng</option>
+                        <option value="req">📐 Phân tích &amp; QLYC</option>
                     </select>
                 </div>
 
@@ -221,7 +222,7 @@
                         </div>
                         <div class="section-badge-total">
                             <i class="fa-solid fa-scroll"></i>
-                            <span>2 Môn Phái Khởi Tạo</span>
+                            <span>3 Môn Phái Khởi Tạo</span>
                         </div>
                     </div>
 
@@ -281,6 +282,36 @@
                                 </div>
                             </div>
                             <button type="button" class="btn-enter-realm btn-enter-lsd" id="btn-enter-lsd" onclick="event.stopPropagation(); showSubjectView('lsd');">
+                                <span>Tiến vào Bí Cảnh</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- Card 3: Thiên Cơ Pháp Điện (REQ) -->
+                        <div class="realm-card realm-card-req" id="card-realm-req" onclick="showSubjectView('req')">
+                            <div>
+                                <div class="realm-card-top">
+                                    <div class="realm-icon-box realm-icon-req">
+                                        <i class="fa-solid fa-diagram-project"></i>
+                                    </div>
+                                    <span class="realm-badge-tag badge-req">
+                                        <i class="fa-solid fa-compass-drafting"></i> Yêu Cầu Pháp Trận
+                                    </span>
+                                </div>
+                                <div class="realm-title-group">
+                                    <h4 class="realm-main-title">Thiên Cơ Pháp Điện</h4>
+                                    <p class="realm-sub-title">Phân tích và quản lý yêu cầu</p>
+                                </div>
+                                <p class="realm-desc-text">
+                                    Nơi rèn luyện tư duy kỹ thuật yêu cầu phần mềm: khơi gợi, phân tích, mô hình hóa, đặc tả SRS, thẩm định và quản trị thay đổi hệ thống.
+                                </p>
+                                <div class="realm-meta-tags">
+                                    <span class="realm-pill"><i class="fa-solid fa-layer-group"></i> 6 Tầng Khảo Hạch</span>
+                                    <span class="realm-pill"><i class="fa-solid fa-folder-open"></i> Kho dữ liệu: data/req</span>
+                                    <span class="realm-pill"><i class="fa-solid fa-shield-halved"></i> Ôn &amp; Thi Thử</span>
+                                </div>
+                            </div>
+                            <button type="button" class="btn-enter-realm btn-enter-req" id="btn-enter-req" onclick="event.stopPropagation(); showSubjectView('req');">
                                 <span>Tiến vào Bí Cảnh</span>
                                 <i class="fa-solid fa-arrow-right"></i>
                             </button>

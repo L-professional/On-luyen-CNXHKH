@@ -7,8 +7,24 @@
 // Cấu hình môn học & kho dữ liệu namespacing
 var SUBJECTS = (typeof window !== 'undefined' && window.SUBJECTS) ? window.SUBJECTS : {
     'cnxhkh': { id: 'cnxhkh', name: 'Chủ nghĩa Xã hội Khoa học', folder: 'data/cnxhkh', realmName: 'Khoa Học Chân Lý Đảo' },
-    'lsd': { id: 'lsd', name: 'Lịch sử Đảng', folder: 'data/lsd', realmName: 'Hồng Kỳ Khởi Nguyên Cung' }
+    'lsd': { id: 'lsd', name: 'Lịch sử Đảng', folder: 'data/lsd', realmName: 'Hồng Kỳ Khởi Nguyên Cung' },
+    'req': { id: 'req', name: 'Phân tích và quản lý yêu cầu', folder: 'data/req', realmName: 'Thiên Cơ Pháp Điện' }
 };
+
+function normalizeAppSubjectId(subjectId) {
+    if (typeof normalizeSubjectId === 'function') return normalizeSubjectId(subjectId);
+    const key = (typeof subjectId === 'string') ? subjectId.trim().toLowerCase() : '';
+    const map = (typeof window !== 'undefined' && window.SUBJECTS_MAP) ? window.SUBJECTS_MAP : SUBJECTS;
+    if (key && map && map[key]) return key;
+    return 'cnxhkh';
+}
+
+function isRegisteredSubjectId(subjectId) {
+    const key = (typeof subjectId === 'string') ? subjectId.trim().toLowerCase() : '';
+    if (!key) return false;
+    const map = (typeof window !== 'undefined' && window.SUBJECTS_MAP) ? window.SUBJECTS_MAP : SUBJECTS;
+    return !!(map && map[key]);
+}
 
 var SUBJECTS_CONFIG = (typeof window !== 'undefined' && window.SUBJECTS_CONFIG) ? window.SUBJECTS_CONFIG : SUBJECTS;
 if (typeof window !== 'undefined') {
@@ -114,7 +130,7 @@ function getActiveSubjectTopics() {
 
 // Trạng thái phiên làm việc toàn cục
 const appState = {
-    currentSubject: 'cnxhkh', // 'cnxhkh' (Khoa Học Chân Lý Đảo) | 'lsd' (Hồng Kỳ Khởi Nguyên Cung)
+    currentSubject: 'cnxhkh', // 'cnxhkh' | 'lsd' | 'req'
     mode: 'learn',            // 'learn' (Ôn luyện) | 'test' (Kiểm tra)
     topicId: 1,               // 1..6 hoặc 'mock'
     topicMeta: null,
@@ -345,6 +361,17 @@ function getQuestionCorrectAnswers(q) {
     return [0];
 }
 
+function getEffectiveSelectionLimit(q) {
+    if (typeof getQuestionSelectionLimit === 'function') {
+        return getQuestionSelectionLimit(q);
+    }
+    const explicit = q && [q.maxSelections, q.requiredSelections, q.selectCount]
+        .map(v => parseInt(v, 10))
+        .find(v => Number.isInteger(v) && v > 0);
+    if (explicit) return explicit;
+    return getQuestionCorrectAnswers(q).length || 1;
+}
+
 /**
  * Kiểm tra xem câu hỏi đã được trả lời / chấm điểm hoàn tất hay chưa
  */
@@ -352,12 +379,12 @@ function isQuestionGraded(q, userAns) {
     if (userAns === undefined || userAns === null) return false;
     const correctList = getQuestionCorrectAnswers(q);
     const qInfo = detectQuestionType(q);
-    if (q.type === 'grouped_true_false' || (q.subQuestions && q.subQuestions.length > 0)) {
+    if (q.type === 'grouped_true_false' || q.type === 'true_false_items' || (q.subQuestions && q.subQuestions.length > 0)) {
         if (typeof userAns !== 'object' || Array.isArray(userAns)) return false;
         return Object.keys(userAns).length >= q.subQuestions.length;
     }
     if (qInfo.id === 'multiple' || correctList.length > 1) {
-        return Array.isArray(userAns) && userAns.length >= correctList.length;
+        return Array.isArray(userAns) && userAns.length >= getEffectiveSelectionLimit(q);
     }
     if (qInfo.id === 'drag_drop' && q.pairs) {
         if (typeof userAns !== 'object' || Array.isArray(userAns)) return false;
@@ -2758,6 +2785,22 @@ function setupSubjectRoutingEvents() {
         };
     }
 
+    // 2b. Nút & Card Phân tích và quản lý yêu cầu (REQ)
+    const cardReq = document.getElementById('card-realm-req');
+    const btnReq = document.getElementById('btn-enter-req');
+    if (cardReq) {
+        cardReq.style.cursor = 'pointer';
+        cardReq.onclick = (e) => {
+            showSubjectView('req');
+        };
+    }
+    if (btnReq) {
+        btnReq.onclick = (e) => {
+            e.stopPropagation();
+            showSubjectView('req');
+        };
+    }
+
     // 3. Dropdown Sidebar: Đổi môn phái (change event)
     const selectEl = document.getElementById('sidebar-subject-select');
     if (selectEl) {
@@ -2806,7 +2849,7 @@ async function initDashboardPage() {
     const urlParams = new URLSearchParams(window.location.search);
     const subFromUrl = urlParams.get('subject');
 
-    if (subFromUrl && (subFromUrl === 'lsd' || subFromUrl === 'cnxhkh')) {
+    if (subFromUrl && isRegisteredSubjectId(subFromUrl)) {
         showSubjectView(subFromUrl);
     } else {
         returnToHomeView();
@@ -2817,7 +2860,7 @@ async function initDashboardPage() {
         if (!document.getElementById('practice-body')) {
             const p = new URLSearchParams(window.location.search);
             const s = p.get('subject');
-            if (s && (s === 'lsd' || s === 'cnxhkh')) {
+            if (s && isRegisteredSubjectId(s)) {
                 showSubjectView(s);
             } else {
                 returnToHomeView();
@@ -2837,7 +2880,7 @@ async function initDashboardPage() {
  * @param {string} subjectId - 'cnxhkh' hoặc 'lsd'
  */
 function showSubjectView(subjectId) {
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeAppSubjectId(subjectId);
 
     // 1. Lưu vào bộ nhớ
     try {
@@ -2889,7 +2932,7 @@ window.renderSubjectView = showSubjectView; // alias tương thích ngược
  * @param {string} newSubject - Giá trị mới từ Dropdown ('cnxhkh' hoặc 'lsd')
  */
 function onSidebarSubjectChange(newSubject) {
-    const sub = (newSubject === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeAppSubjectId(newSubject);
 
     // 1. Lưu vào localStorage
     try {
@@ -2981,7 +3024,7 @@ window.renderPalaceView = returnToHomeView; // alias tương thích ngược
  * @param {string} subjectId - Mã môn học ('cnxhkh' hoặc 'lsd')
  */
 function renderTopicsList(subjectId) {
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeAppSubjectId(subjectId);
     appState.currentSubject = sub;
 
     // 1. Đồng bộ thẻ <select> Dropdown ở Sidebar
@@ -2992,10 +3035,10 @@ function renderTopicsList(subjectId) {
 
     // 2. Lấy cấu hình môn học
     const cfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const realmTitle = cfg ? cfg.realmName : (sub === 'lsd' ? 'Hồng Kỳ Khởi Nguyên Cung' : 'Khoa Học Chân Lý Đảo');
-    const subName = cfg ? cfg.name : (sub === 'lsd' ? 'Lịch sử Đảng Cộng sản Việt Nam' : 'Chủ nghĩa xã hội khoa học');
-    const badgeName = cfg ? cfg.badge : (sub === 'lsd' ? 'Hồng Kỳ Trận Pháp' : 'Chân Lý Pháp Trận');
-    const quoteText = cfg ? (cfg.quote || cfg.tagline) : (sub === 'lsd' ? '“Ôn cố tri tân, sáng ngời cội nguồn cách mạng, vững bước quang vinh.”' : '“Hiểu đúng lý luận, vững vàng tư tưởng, kiến tạo tương lai.”');
+    const realmTitle = cfg ? cfg.realmName : 'Khoa Học Chân Lý Đảo';
+    const subName = cfg ? cfg.name : 'Chủ nghĩa xã hội khoa học';
+    const badgeName = cfg ? cfg.badge : 'Chân Lý Pháp Trận';
+    const quoteText = cfg ? (cfg.quote || cfg.tagline) : '“Hiểu đúng lý luận, vững vàng tư tưởng, kiến tạo tương lai.”';
 
     // 3. Thay đổi tiêu đề lớn và thông tin tại subject-view
     const breadcrumbEl = document.getElementById('subject-breadcrumb-name');
@@ -3012,7 +3055,7 @@ function renderTopicsList(subjectId) {
 
     const iconEl = document.getElementById('subject-hero-icon');
     if (iconEl) {
-        iconEl.className = (sub === 'lsd') ? 'fa-solid fa-flag' : 'fa-solid fa-atom';
+        iconEl.className = (cfg && cfg.icon) ? cfg.icon : 'fa-solid fa-atom';
     }
 
     const secTitle = document.getElementById('subject-section-title');
@@ -3086,10 +3129,11 @@ function renderMainSidebar(activeSubjectId) {
     }
 
     const cfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const subName = cfg ? (cfg.shortName || cfg.name) : (sub === 'lsd' ? 'Lịch sử Đảng' : 'CNXHKH');
+    const subName = cfg ? (cfg.shortName || cfg.name) : 'CNXHKH';
+    const subAccent = (cfg && cfg.accentColor) ? cfg.accentColor : '#2563eb';
 
     if (sidebarTitle) {
-        sidebarTitle.innerHTML = `CHỦ ĐỀ ÔN LUYỆN: <span style="color: #2563eb;">${subName.toUpperCase()}</span>`;
+        sidebarTitle.innerHTML = `CHỦ ĐỀ ÔN LUYỆN: <span style="color: ${subAccent};">${subName.toUpperCase()}</span>`;
     }
 
     const topics = (typeof getSubjectTopics === 'function') ? getSubjectTopics(sub) : TOPICS_METADATA;
@@ -3113,10 +3157,20 @@ window.renderMainSidebar = renderMainSidebar;
 function groupQuestions(rawQuestions) {
     if (!Array.isArray(rawQuestions)) return [];
 
+    const normalizedList = (typeof normalizeQuestionsList === 'function')
+        ? normalizeQuestionsList(rawQuestions)
+        : rawQuestions;
+
     const result = [];
     const groupedMap = new Map();
 
-    for (const q of rawQuestions) {
+    for (const q of normalizedList) {
+        if (!q || typeof q !== 'object') continue;
+        // Giữ nguyên các câu true_false_items / grouped_true_false đã có subQuestions sẵn
+        if (q.type === 'grouped_true_false' || q.originalType === 'true_false_items' || (Array.isArray(q.subQuestions) && q.subQuestions.length > 0)) {
+            result.push(q);
+            continue;
+        }
         if (q.type === 'true_false' || /Câu\s*\d+[a-z]?\s*\.\s*\d+/i.test(q.question || '')) {
             const match = (q.question || '').match(/Câu\s*(\d+[a-z]?)/i);
             if (match) {
@@ -3213,11 +3267,15 @@ async function syncDashboardProgress(subjectId) {
         }
 
         // Cập nhật con số %
+        const subCfgForProg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
+        const accentColorForProg = (subCfgForProg && subCfgForProg.accentColor)
+            ? subCfgForProg.accentColor
+            : ((sub === 'lsd') ? '#dc2626' : '#2563eb');
         const percentEl = document.getElementById(`topic-percent-${id}`);
         if (percentEl) {
             percentEl.textContent = `${percent}%`;
             if (percent > 0) {
-                percentEl.style.color = (sub === 'lsd') ? '#dc2626' : '#2563eb';
+                percentEl.style.color = accentColorForProg;
                 percentEl.style.fontWeight = '700';
             } else {
                 percentEl.style.color = '#94a3b8';
@@ -3229,7 +3287,9 @@ async function syncDashboardProgress(subjectId) {
         const fillEl = document.getElementById(`topic-fill-${id}`);
         if (fillEl) {
             fillEl.style.width = `${percent}%`;
-            if (sub === 'lsd') {
+            if (subCfgForProg && subCfgForProg.progressGradient) {
+                fillEl.style.background = subCfgForProg.progressGradient;
+            } else if (sub === 'lsd') {
                 fillEl.style.background = 'linear-gradient(90deg, #f87171, #dc2626)';
             } else {
                 fillEl.style.background = '';
@@ -3357,7 +3417,7 @@ async function loadTopicData(topicId) {
 
                 // Migration: chuyển các câu trả lời phân mảnh cũ (331, 332...) sang câu grouped_true_false
                 appState.allQuestions.forEach(item => {
-                    if ((item.type === 'grouped_true_false' || item.subQuestions) && !appState.userAnswers[item.id]) {
+                    if ((item.type === 'grouped_true_false' || item.subQuestions) && !appState.userAnswers[item.id] && item.originalType !== 'true_false_items') {
                         let migrated = null;
                         item.subQuestions.forEach((sq, idx) => {
                             if (appState.userAnswers[sq.id] !== undefined) {
@@ -3411,8 +3471,32 @@ async function loadTopicData(topicId) {
             initTestMode();
         }
     } catch (e) {
-        console.error('Lỗi tải dữ liệu chủ đề:', e);
-        alert(`Không thể tải dữ liệu chủ đề ${topicId}. Lỗi: ${e.message}`);
+        console.warn('Không có dữ liệu hoặc lỗi tải dữ liệu chủ đề:', e);
+        const subCfgErr = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
+        const subLabelErr = subCfgErr ? subCfgErr.name : sub;
+        const emptyHtml = `
+            <div style="text-align:center; padding: 48px 20px; background: #ffffff; border: 1px dashed #cbd5e1; border-radius: 16px; margin: 16px 0;">
+                <div style="width: 60px; height: 60px; border-radius: 50%; background: #ecfdf5; color: #059669; display: inline-flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 12px;">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+                <h3 style="font-size: 17px; font-weight: 700; color: #0f172a; margin-bottom: 6px;">Chưa có dữ liệu câu hỏi cho Chủ đề ${topicId}</h3>
+                <p style="font-size: 13.5px; color: #64748b; max-width: 460px; margin: 0 auto 18px;">
+                    Môn <strong>${escapeHtml(subLabelErr)}</strong> hiện chưa có tệp <code>${escapeHtml(getSubjectTopicFileUrl(sub, topicId))}</code>. Hãy bổ sung dữ liệu JSON vào thư mục môn học để bắt đầu ôn luyện.
+                </p>
+                <button type="button" onclick="navigateToHome()" style="padding: 9px 18px; border-radius: 10px; border: none; background: #059669; color: #ffffff; font-weight: 600; cursor: pointer;">
+                    <i class="fa-solid fa-arrow-left"></i> Quay lại chọn chủ đề
+                </button>
+            </div>
+        `;
+        const learnContainer = document.querySelector('.learn-detail-card') || document.getElementById('learn-options-list');
+        const testContainer = document.getElementById('test-question-card') || document.getElementById('test-options-list');
+        if (appState.mode === 'test' && testContainer) {
+            testContainer.innerHTML = emptyHtml;
+        } else if (learnContainer) {
+            learnContainer.innerHTML = emptyHtml;
+        } else {
+            alert(`Chưa có dữ liệu câu hỏi cho Chủ đề ${topicId} (${subLabelErr}).`);
+        }
     }
 }
 
@@ -3420,8 +3504,8 @@ async function loadMockExamData() {
     appState.topicId = 'mock';
     const sub = appState.currentSubject || (typeof getCurrentSubject === 'function' ? getCurrentSubject(true) : 'cnxhkh');
     const subCfg = (typeof getSubjectConfig === 'function') ? getSubjectConfig(sub) : null;
-    const subName = subCfg ? subCfg.name : (sub === 'lsd' ? 'Lịch sử Đảng' : 'CNXH Khoa học');
-    const subShort = subCfg ? (subCfg.shortName || subCfg.realmName) : (sub === 'lsd' ? 'Lịch sử Đảng' : 'CNXHKH');
+    const subName = subCfg ? subCfg.name : 'CNXH Khoa học';
+    const subShort = subCfg ? (subCfg.shortName || subCfg.realmName) : 'CNXHKH';
 
     appState.topicMeta = {
         id: 'mock',
@@ -3811,7 +3895,8 @@ function renderLearnCurrentQuestionDetail() {
     if (typeof broadcastPracticeActivity === 'function') {
         broadcastPracticeActivity(appState.topicId, appState.currentIndex, total, appState.currentSubject);
     } else if (typeof updateUserActivity === 'function') {
-        const subName = (appState.currentSubject === 'lsd') ? 'Lịch sử Đảng' : 'CNXHKH';
+        const subCfgAct = (typeof getSubjectConfig === 'function') ? getSubjectConfig(appState.currentSubject) : null;
+        const subName = subCfgAct ? (subCfgAct.shortName || subCfgAct.name) : 'CNXHKH';
         updateUserActivity(`Đang ôn ${subName} - CĐ ${appState.topicId} - Câu ${appState.currentIndex + 1}/${total}`);
     }
 
@@ -3823,7 +3908,11 @@ function renderLearnCurrentQuestionDetail() {
     const titleEl = document.getElementById('learn-question-title');
     if (titleEl) {
         if (q.type === 'grouped_true_false') {
-            titleEl.innerHTML = `<span style="color: var(--primary); font-weight: 700;">${escapeHtml(q.groupPrefix || 'Câu')}:</span> Xác định tính Đúng hoặc Sai cho mỗi nhận định sau:`;
+            if (q.originalType === 'true_false_items' && q.question) {
+                titleEl.textContent = cleanQuestionText(q.question);
+            } else {
+                titleEl.innerHTML = `<span style="color: var(--primary); font-weight: 700;">${escapeHtml(q.groupPrefix || 'Câu')}:</span> Xác định tính Đúng hoặc Sai cho mỗi nhận định sau:`;
+            }
         } else {
             titleEl.textContent = cleanQuestionText(q.question);
         }
@@ -4428,15 +4517,16 @@ function renderGroupedTrueFalseHtml(q, savedAnswer, isReview = false) {
         let feedbackHtml = '';
         if (isGraded) {
             const actualText = correctChoice === 0 ? 'Đúng' : 'Sai';
+            const itemExp = subQ.explanation ? ` <span style="color:#475569; font-weight:400;">— ${escapeHtml(subQ.explanation)}</span>` : '';
             feedbackHtml = `
                 <div class="gtf-row-feedback ${isCorrect ? 'correct' : 'wrong'}">
                     <i class="fa-solid ${isCorrect ? 'fa-circle-check' : 'fa-circle-xmark'}"></i>
-                    <span>${isCorrect ? 'Chính xác' : 'Đáp án đúng'}: Khẳng định trên là <strong>${actualText}</strong>.</span>
+                    <span>${isCorrect ? 'Chính xác' : 'Đáp án đúng'}: Khẳng định trên là <strong>${actualText}</strong>.${itemExp}</span>
                 </div>
             `;
         }
 
-        const labelBadge = subLabels[sIdx] || `${sIdx + 1}`;
+        const labelBadge = subQ.label || subLabels[sIdx] || `${sIdx + 1}`;
 
         return `
             <div class="gtf-row-card ${rowCardClass}" id="gtf-row-${q.id}-${sIdx}">
@@ -4465,7 +4555,7 @@ function renderGroupedTrueFalseHtml(q, savedAnswer, isReview = false) {
         <div class="gtf-container" id="gtf-container-${q.id}">
             <div class="gtf-instruction-card">
                 <i class="fa-solid fa-list-check"></i>
-                <span>Hãy chọn Đúng hoặc Sai cho từng khẳng định bên dưới (cần chọn đủ cả 4 ý):</span>
+                <span>Hãy chọn Đúng hoặc Sai cho từng khẳng định bên dưới (cần chọn đủ cả ${q.subQuestions.length} ý):</span>
             </div>
             <div class="gtf-rows-list">
                 ${rowsHtml}
@@ -4548,8 +4638,17 @@ function renderLearnOptionsHtml(q, qInfo) {
     // Các dạng trắc nghiệm / Đúng Sai / Điền từ
     const options = (qInfo.id === 'true_false') ? ((q.options && q.options.length >= 2) ? q.options : ['Đúng', 'Sai']) : (q.options || []);
     const isGraded = isQuestionGraded(q, savedAnswer);
+    const isMultiple = (qInfo.id === 'multiple') || (correctAnswers.length > 1);
+    const selectionLimit = isMultiple ? getEffectiveSelectionLimit(q) : 1;
+    const selectedCount = Array.isArray(savedAnswer) ? savedAnswer.length : 0;
+    const multiHintHtml = isMultiple ? `
+        <div class="multiple-selection-hint" style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 12px; margin-bottom:10px; border-radius:10px; background:#eff6ff; border:1px solid #bfdbfe; color:#1e40af; font-size:12.5px; font-weight:600;">
+            <span><i class="fa-solid fa-check-double"></i> Chọn tối đa <strong>${selectionLimit}</strong> đáp án đúng</span>
+            <span>Đã chọn: <strong>${selectedCount}/${selectionLimit}</strong></span>
+        </div>
+    ` : '';
 
-    return options.map((opt, oIdx) => {
+    return multiHintHtml + options.map((opt, oIdx) => {
         const isUserSelected = (savedAnswer !== undefined && savedAnswer !== null) && (
             Array.isArray(savedAnswer) ? savedAnswer.includes(oIdx) : savedAnswer === oIdx
         );
@@ -4938,7 +5037,8 @@ function renderTestQuestionCard() {
 
     // Phát sóng thông tin hoạt động thời gian thực (Activity Broadcaster)
     const total = appState.allQuestions ? appState.allQuestions.length : 0;
-    const subName = (appState.currentSubject === 'lsd') ? 'Lịch sử Đảng' : 'CNXHKH';
+    const subCfgMock = (typeof getSubjectConfig === 'function') ? getSubjectConfig(appState.currentSubject) : null;
+    const subName = subCfgMock ? (subCfgMock.shortName || subCfgMock.name) : 'CNXHKH';
     if (typeof broadcastMockActivity === 'function') {
         broadcastMockActivity(appState.currentIndex, total, appState.topicId, appState.currentSubject);
     } else if (typeof updateUserActivity === 'function') {
@@ -4962,7 +5062,11 @@ function renderTestQuestionCard() {
     const titleEl = document.getElementById('test-question-title');
     if (titleEl) {
         if (q.type === 'grouped_true_false') {
-            titleEl.innerHTML = `<span style="color: var(--primary); font-weight: 700;">${escapeHtml(q.groupPrefix || 'Câu')}:</span> Xác định tính Đúng hoặc Sai cho mỗi nhận định sau:`;
+            if (q.originalType === 'true_false_items' && q.question) {
+                titleEl.textContent = cleanQuestionText(q.question);
+            } else {
+                titleEl.innerHTML = `<span style="color: var(--primary); font-weight: 700;">${escapeHtml(q.groupPrefix || 'Câu')}:</span> Xác định tính Đúng hoặc Sai cho mỗi nhận định sau:`;
+            }
         } else {
             titleEl.textContent = cleanQuestionText(q.question);
         }
@@ -5089,8 +5193,16 @@ function renderTestOptionsHtml(q, qInfo) {
 
     // Khi đang làm bài bình thường: Nội suy questionIndex và oIdx vào name và id của input & label
     const options = (qInfo.id === 'true_false') ? ((q.options && q.options.length >= 2) ? q.options : ['Đúng', 'Sai']) : (q.options || []);
+    const selectionLimit = isMultiple ? getEffectiveSelectionLimit(q) : 1;
+    const selectedCount = Array.isArray(savedAnswer) ? savedAnswer.length : 0;
+    const multiHintHtml = isMultiple ? `
+        <div class="multiple-selection-hint" style="display:flex; align-items:center; justify-content:space-between; gap:8px; padding:8px 12px; margin-bottom:10px; border-radius:10px; background:#eff6ff; border:1px solid #bfdbfe; color:#1e40af; font-size:12.5px; font-weight:600;">
+            <span><i class="fa-solid fa-check-double"></i> Chọn tối đa <strong>${selectionLimit}</strong> đáp án đúng</span>
+            <span>Đã chọn: <strong>${selectedCount}/${selectionLimit}</strong></span>
+        </div>
+    ` : '';
 
-    return options.map((opt, oIdx) => {
+    return multiHintHtml + options.map((opt, oIdx) => {
         const isSelected = (savedAnswer !== undefined) && (
             Array.isArray(savedAnswer) ? savedAnswer.includes(oIdx) : savedAnswer === oIdx
         );
@@ -5234,7 +5346,7 @@ function handleSelectAnswer(optionIndex, customVal = null, isDrag = false) {
         }
 
         if (isMultiple) {
-            const requiredCount = correctList.length;
+            const requiredCount = getEffectiveSelectionLimit(q);
             let selectedAnswers = appState.userAnswers[q.id] || [];
             if (!Array.isArray(selectedAnswers)) selectedAnswers = [];
 
@@ -5308,11 +5420,19 @@ function handleSelectAnswer(optionIndex, customVal = null, isDrag = false) {
             else delete matches[optionIndex];
             appState.userAnswers[q.id] = matches;
         } else if (isMultiple) {
+            const maxLimit = getEffectiveSelectionLimit(q);
             let cur = appState.userAnswers[q.id] || [];
             if (!Array.isArray(cur)) cur = [];
             if (cur.includes(optionIndex)) {
                 cur = cur.filter(x => x !== optionIndex);
             } else {
+                if (maxLimit > 0 && cur.length >= maxLimit) {
+                    if (typeof showToast === 'function') {
+                        showToast(`Câu hỏi này chỉ được chọn tối đa ${maxLimit} đáp án!`);
+                    }
+                    renderTestQuestionCard();
+                    return;
+                }
                 cur.push(optionIndex);
             }
             if (cur.length === 0) delete appState.userAnswers[q.id];
@@ -5419,7 +5539,7 @@ function submitTest() {
                 });
             }
             if (isAllCorrect) correctCount++;
-        } else if (q.type === 'multiple') {
+        } else if (q.type === 'multiple' || (Array.isArray(q.correctAnswers) && q.correctAnswers.length > 1)) {
             if (Array.isArray(userAns) && Array.isArray(q.correctAnswers)) {
                 const s1 = [...userAns].map(normalizeAnswer).sort().join(',');
                 const s2 = [...q.correctAnswers].map(normalizeAnswer).sort().join(',');
@@ -5721,10 +5841,11 @@ function confirmExit() {
 }
 
 function detectQuestionType(q) {
-    if (q.type === 'grouped_true_false' || (q.subQuestions && q.subQuestions.length > 0)) {
-        return { id: 'true_false', label: 'Đúng / Sai', fullLabel: 'Đúng / Sai (4 ý)' };
+    if (q.type === 'grouped_true_false' || q.type === 'true_false_items' || (q.subQuestions && q.subQuestions.length > 0)) {
+        const subCount = (q.subQuestions && q.subQuestions.length) || (q.items && q.items.length) || 4;
+        return { id: 'true_false', label: 'Đúng / Sai', fullLabel: `Đúng / Sai (${subCount} ý)` };
     }
-    if (q.type === 'drag_drop' || (q.pairs && q.pairs.length > 0)) {
+    if (q.type === 'drag_drop' || q.type === 'matching' || (q.pairs && q.pairs.length > 0)) {
         return { id: 'drag_drop', label: 'Kéo thả', fullLabel: 'Kéo thả (ghép cặp / sắp xếp)' };
     }
     if (q.type === 'true_false') {
@@ -5750,7 +5871,7 @@ function cleanQuestionText(text) {
 
 function cleanOptionText(text) {
     if (!text) return '';
-    return text.replace(/^[A-D]\.\s*/, '').trim();
+    return String(text).replace(/^[A-F]\.\s*/, '').trim();
 }
 
 function getQuestionExplanation(q) {
@@ -5868,6 +5989,25 @@ function openMockSubjectModal(e) {
                         <i class="fa-solid fa-arrow-right"></i>
                     </div>
                 </div>
+
+                <!-- Bí Cảnh 3: REQ -->
+                <div class="mock-choice-card mock-choice-req" onclick="startMockExam('req')" style="border: 2px solid #10b981; border-radius: 12px; padding: 14px 16px; background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%); cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+                    <div style="display: flex; align-items: center; gap: 14px;">
+                        <div style="width: 44px; height: 44px; border-radius: 12px; background: #059669; color: #ffffff; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; box-shadow: 0 4px 10px rgba(5,150,105,0.3);">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                        <div>
+                            <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 2px;">
+                                <span style="font-size: 10px; font-weight: 700; text-transform: uppercase; background: #d1fae5; color: #065f46; padding: 2px 7px; border-radius: 4px;">Thiên Cơ Pháp Điện</span>
+                            </div>
+                            <h4 style="font-size: 15px; font-weight: 700; color: #065f46; margin: 0;">Thi Bí Cảnh: Phân tích và quản lý yêu cầu</h4>
+                            <p style="font-size: 12px; color: #64748b; margin: 2px 0 0 0;">50 câu ngẫu nhiên từ kho dữ liệu 6 chủ đề (data/req)</p>
+                        </div>
+                    </div>
+                    <div style="color: #059669; font-size: 18px; padding-right: 4px;">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
             </div>
         `,
         actionText: 'Hủy bỏ',
@@ -5877,7 +6017,7 @@ function openMockSubjectModal(e) {
 window.openMockSubjectModal = openMockSubjectModal;
 
 function startMockExam(subjectId) {
-    const sub = (subjectId === 'lsd') ? 'lsd' : 'cnxhkh';
+    const sub = normalizeAppSubjectId(subjectId);
     try {
         localStorage.setItem('currentSubject', sub);
     } catch (e) {}
