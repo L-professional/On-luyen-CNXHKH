@@ -1,0 +1,720 @@
+[
+    {
+        "id": 1,
+        "type": "single",
+        "question": "Câu 1: Kỹ nghệ yêu cầu (Requirements Engineering) KHÔNG bao gồm hoạt động nào sau đây?",
+        "options": [
+            "A. Quản lý thay đổi yêu cầu (Requirement Change Management)",
+            "B. Đặc tả yêu cầu (Requirements Specification)",
+            "C. Thu thập yêu cầu (Elicitation)",
+            "D. Lập trình giao diện người dùng (UI Programming)"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 2,
+        "type": "single",
+        "question": "Câu 2: Hai mảng chính của Kỹ nghệ yêu cầu là gì?",
+        "options": [
+            "A. Đặc tả yêu cầu và Lập trình",
+            "B. Phát triển yêu cầu và Quản lý yêu cầu",
+            "C. Phân tích nghiệp vụ và Thiết kế hệ thống",
+            "D. Thu thập yêu cầu và Kiểm thử yêu cầu"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 3,
+        "type": "single",
+        "question": "Câu 3: Quy tắc 1:10:100 trong RE nói về điều gì?",
+        "options": [
+            "A. Số lượng yêu cầu tối đa cho dự án: nhỏ: vừa : lớn",
+            "B. Tỉ lệ chi phí sửa lỗi yêu cầu tăng dần qua các giai đoạn: phân tích : phát triển : triển khai",
+            "C. Tỉ lệ phân bổ thời gian cho ba pha: elicitation : analysis : specification",
+            "D. Tỉ lệ số lượng yêu cầu cần thu thập từ mỗi stakeholder tăng qua các giai đoạn: phân tích : thiết kế : lập trình"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 4,
+        "type": "single",
+        "question": "Câu 4: Trong mô hình Agile/Scrum, yêu cầu được quản lý chủ yếu dưới dạng _______?",
+        "options": [
+            "A. Fully-dressed Use Case",
+            "B. User story trong Product Backlog",
+            "C. Business Requirements Document (BRD)",
+            "D. Software Requirements Specification (SRS)"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 5,
+        "type": "single",
+        "question": "Câu 5: Yêu cầu phi chức năng (Non-functional Requirement) mô tả điều gì?",
+        "options": [
+            "A. Hệ thống do ai xây dựng, và khi nào xây dựng",
+            "B. Hệ thống phải làm gì",
+            "C. Hệ thống tốn bao nhiêu tiền xây dựng",
+            "D. Hệ thống phải như thế nào"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 6,
+        "type": "single",
+        "question": "Câu 6: Phát biểu nào mô tả ĐÚNG NHẤT mối quan hệ giữa ba mức yêu cầu: Mức yêu cầu nghiệp vụ (Business), mức yêu cầu người dùng (User), và mức yêu cầu hệ thống (System)?",
+        "options": [
+            "A. Mức User bắt buộc, hai mức còn lại tùy chọn",
+            "B. Mức Business chi tiết nhất, mức System khái quát nhất",
+            "C. Ba mức độc lập, không liên quan đến nhau",
+            "D. Mức Business khái quát nhất, và yêu cầu được cụ thể hóa dần qua mức User đến mức System"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 7,
+        "type": "single",
+        "question": "Câu 7: Xét yêu cầu: \"Hệ thống phải phản hồi trong vòng dưới 2 giây với 5.000 người dùng đồng thời\". Cho biết yêu cầu này thuộc loại nào trong FURPS+?",
+        "options": [
+            "A. Functionality",
+            "B. Reliability",
+            "C. Performance",
+            "D. Usability"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 8,
+        "type": "single",
+        "question": "Câu 8: Kỹ thuật Prompt Engineering mà \"Cung cấp 2–3 ví dụ về định dạng đầu ra mong muốn trong prompt\" được gọi là: ________?",
+        "options": [
+            "A. Chain-of-thought prompting",
+            "B. Role-based prompting",
+            "C. Few-shot prompting",
+            "D. Constraint-based prompting"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 9,
+        "type": "single",
+        "question": "Câu 9: Mối quan hệ giữa AI và RE được mô tả là: ________?",
+        "options": [
+            "A. Không có mối quan hệ nào",
+            "B. Một chiều: RE phục vụ AI",
+            "C. Hai chiều: AI cho RE và RE cho AI systems",
+            "D. Một chiều: AI phục vụ RE"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 17,
+        "type": "drag_drop",
+        "question": "Câu 17: Kéo/Thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: Chi phí để sửa một lỗi yêu cầu tăng theo cấp số nhân khi nó được phát hiện càng muộn. Quy tắc ___(1)___ minh họa cho điều này, cụ thể ___(2)____ .",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "1:10:100"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "1 (phân tích) : 10 (phát triển) : 100 (triển khai)"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "type": "drag_drop",
+        "question": "Câu 18: Hãy kéo / thả để ghép \"Loại yêu cầu\" với \"Câu hỏi mà nó trả lời\"?",
+        "pairs": [
+            {
+                "dropZone": "Business Requirements",
+                "dragItem": "Tại sao chúng ta xây dựng hệ thống này?"
+            },
+            {
+                "dropZone": "User Requirements",
+                "dragItem": "Người dùng cần làm gì với hệ thống?"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "type": "drag_drop",
+        "question": "Câu 19: Kéo/Thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: Prompt engineering là kỹ năng thiết kế câu lệnh đầu vào cho LLM để đạt được đầu ra mong muốn. Mô hình RICE bao gồm: R - Role, I - Instruction, C - ___(1)___, E - ___(2)___.",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Context"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Examples"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "type": "single",
+        "question": "Câu 20: Xét yêu cầu: \"Hệ thống phải sử dụng cơ sở dữ liệu PostgreSQL\". Hãy cho biết yêu cầu này thuộc loại nào?",
+        "options": [
+            "A. Ràng buộc thiết kế (Design Constraint)",
+            "B. Yêu cầu nghiệp vụ (Business Requirement)",
+            "C. Yêu cầu về khả dụng (Usability Requirement)",
+            "D. Yêu cầu chức năng (Functional Requirement)"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 21,
+        "type": "single",
+        "question": "Câu 21: Phát biểu nào là SAI về vai trò của trí tuệ nhân tạo (AI) trong kỹ nghệ yêu cầu (RE)?",
+        "options": [
+            "A. AI có thể phân tích sentiment từ phản hồi người dùng",
+            "B. AI có thể hỗ trợ phát hiện yêu cầu trùng lặp và xung đột",
+            "C. AI có thể thay thế hoàn toàn BA/RE trong mọi dự án lớn, kể cả các dự án cần độ bảo mật cao",
+            "D. AI có thể hỗ trợ sinh bản nháp SRS từ danh sách use case"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 22,
+        "type": "single",
+        "question": "Câu 22: Báo cáo CHAOS của Standish Group liên tục xếp yếu tố nào trong top nguyên nhân thất bại dự án?",
+        "options": [
+            "A. Phần cứng không đáp ứng",
+            "B. Thiếu ngân sách",
+            "C. Yêu cầu không đầy đủ",
+            "D. Lỗi lập trình"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 23,
+        "type": "drag_drop",
+        "question": "Câu 23: Kéo/Thả để ghép mô hình SDLC với cách tổ chức hoạt động RE trong mô hình đó:",
+        "pairs": [
+            {
+                "dropZone": "Agile/Scrum",
+                "dragItem": "RE khám phá dần các yêu cầu qua sprint, user story lưu trong backlog."
+            },
+            {
+                "dropZone": "RUP",
+                "dragItem": "RE tập trung ở pha Elaboration, dùng Use Case làm trung tâm."
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "type": "single",
+        "question": "Câu 24: Mô hình FURPS+ nhóm các yêu cầu phi chức năng thành bao nhiêu loại chính (không tính dấu \"+\")?",
+        "options": [
+            "A. 5 loại",
+            "B. 6 loại",
+            "C. 7 loại",
+            "D. 3 loại"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 25,
+        "type": "drag_drop",
+        "question": "Câu 25: Kéo/Thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: \"Yêu cầu nghiệp vụ (Business Requirements) trả lời câu hỏi: \"___(1)___\" và thường được thể hiện trong tài liệu ___(2)___\"",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Tại sao chúng ta xây dựng hệ thống này?"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "BRD (Business Requirements Document)"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "type": "single",
+        "question": "Câu 26: Mô hình RICE trong Prompt Engineering bao gồm những thành phần nào?",
+        "options": [
+            "A. Role, Instruction, Context, Examples",
+            "B. Requirement, Implementation, Code, Environment",
+            "C. Review, Inspect, Check, Evaluate",
+            "D. Request, Input, Control, Execute"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 27,
+        "type": "drag_drop",
+        "question": "Câu 27: Điền từ thích hợp vào các chỗ trống trong phát biểu sau: Mô hình EUROS+ phản ánh yêu cầu phi chức năng, với F – Functionality, U – Usability, R – ____ (1) ____, P – Performance, S – Supportability, và dấu “+” bao gồm các ____ (2) ____.",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Reliability"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Ràng buộc bổ sung (Design constraints, Implementation requirements, Interface requirements, Physical requirements)"
+            }
+        ]
+    },
+    {
+        "id": 101,
+        "type": "true_false",
+        "question": "Câu 10.1: Trong RUP, RE tập trung chủ yếu ở pha Construction.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 102,
+        "type": "true_false",
+        "question": "Câu 10.2: Trong DevOps, yêu cầu được kiểm chứng liên tục trong CI/CD pipeline.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 103,
+        "type": "true_false",
+        "question": "Câu 10.3: Trong Waterfall, toàn bộ RE được thực hiện ở giai đoạn đầu dự án.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 104,
+        "type": "true_false",
+        "question": "Câu 10.4: Trong Agile, yêu cầu được khám phá tăng dần qua từng sprint.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 111,
+        "type": "true_false",
+        "question": "Câu 11.1: \"Làm đúng ngay từ đầu\" có nghĩa là cố gắng dự đoán mọi thứ trong tương lai.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 112,
+        "type": "true_false",
+        "question": "Câu 11.2: Giao tiếp là trung tâm của RE — BA/RE là cầu nối giữa thế giới nghiệp vụ và kỹ thuật.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 113,
+        "type": "true_false",
+        "question": "Câu 11.3: Mỗi yêu cầu viết ra phải trả lời được câu hỏi: \"Làm thế nào để biết yêu cầu này đã được thực hiện đúng?\".",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 114,
+        "type": "true_false",
+        "question": "Câu 11.4: RE chỉ quan trọng trong mô hình Waterfall, không cần thiết trong Agile.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 121,
+        "type": "true_false",
+        "question": "Câu 12.1: LLM không thể đóng vai trò \"người phỏng vấn ảo\", không thể đặt câu hỏi thăm dò để làm rõ yêu cầu mơ hồ. Chỉ con người mới có thể làm điều này.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 122,
+        "type": "true_false",
+        "question": "Câu 12.2: LLM có khả năng phân loại tự động yêu cầu theo FURPS+, phát hiện xung đột và trùng lặp giữa các yêu cầu, đề xuất phân rã yêu cầu từ mức NEED xuống FEAT và UC theo Tháp yêu cầu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 123,
+        "type": "true_false",
+        "question": "Câu 12.3: AI có thể hỗ trợ phân tích tự động phản hồi người dùng từ nhiều kênh (app reviews, support tickets, mạng xã hội, khảo sát) để trích xuất các nhu cầu ẩn (latent needs) mà người dùng không phát biểu trực tiếp.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 124,
+        "type": "true_false",
+        "question": "Câu 12.4: AI không thể hỗ trợ phân tích tính khả thi và ước lượng độ phức tạp dựa trên dữ liệu lịch sử.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 131,
+        "type": "true_false",
+        "question": "Câu 13.1: LLM có thể mô phỏng \"góc nhìn stakeholder\" để kiểm tra xem một tập yêu cầu có bỏ sót nhu cầu của nhóm người dùng nào không.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 132,
+        "type": "true_false",
+        "question": "Câu 13.2: AI không thay thế được việc ra quyết định và phán đoán nghiệp vụ.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 133,
+        "type": "true_false",
+        "question": "Câu 13.3: LLM có thể sinh bản nháp SRS từ danh sách UC, viết user story theo chuẩn INVEST, tự động tạo acceptance criteria, và kiểm tra tính nhất quán giữa các phần của tài liệu đặc tả.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 134,
+        "type": "true_false",
+        "question": "Câu 13.4: AI không thể hỗ trợ kiểm tra tự động các tiêu chuẩn chất lượng (SMART, INVEST), phát hiện yêu cầu mơ hồ hoặc không kiểm chứng được.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 141,
+        "type": "true_false",
+        "question": "Câu 14.1: Jira chưa có tính năng nào tích hợp AI để sinh mô tả issue và gợi ý người được gán.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 142,
+        "type": "true_false",
+        "question": "Câu 14.2: Vai trò của người làm RE không biến mất — nó chuyển dịch: từ việc tự tay làm mọi thứ sang việc định hướng, kiểm chứng và ra quyết định dựa trên đầu ra do AI hỗ trợ.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 143,
+        "type": "true_false",
+        "question": "Câu 14.3: AI áp dụng trong RE hiện nay là công cụ hỗ trợ (augmentation), không phải thay thế (automation).",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 144,
+        "type": "true_false",
+        "question": "Câu 14.4: AI có thể dự đoán tác động của thay đổi yêu cầu (impact analysis), tự động phân loại và ưu tiên change request, phát hiện requirement bị \"mồ côi\" trong pipeline CI/CD.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 151,
+        "type": "true_false",
+        "question": "Câu 15.1: AI có thể \"đọc vị\" ngôn ngữ cơ thể của Stakeholder trong một buổi phỏng vấn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 152,
+        "type": "true_false",
+        "question": "Câu 15.2: AI có thể thay thế con người bằng việc ngồi với một stakeholder đang tức giận, lắng nghe và xoa dịu họ.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 153,
+        "type": "true_false",
+        "question": "Câu 15.3: AI không thể xây dựng lòng tin với khách hàng.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 154,
+        "type": "true_false",
+        "question": "Câu 15.4: Non-deterministic behavior nghĩa là cùng đầu vào LLM có thể cho đầu ra khác nhau.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 161,
+        "type": "true_false",
+        "question": "Câu 16.1: Một yêu cầu phát biểu tốt cần đạt được các tiêu chí: cần thiết, rõ ràng, kiểm chứng được và khả thi.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 162,
+        "type": "true_false",
+        "question": "Câu 16.2: Yêu cầu \"Giao diện phải thân thiện\" là một yêu cầu chức năng phát biểu tốt, không chứa từ ngữ gây mơ hồ.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 163,
+        "type": "true_false",
+        "question": "Câu 16.3: \"Hệ thống phải chạy nhanh\" là một yêu cầu được phát biểu tốt, rõ ràng, có thể nghiệm thu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 164,
+        "type": "true_false",
+        "question": "Câu 16.4: Mỗi yêu cầu nghiệp vụ thường được cụ thể hóa bởi một hoặc nhiều yêu cầu người dùng.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 281,
+        "type": "true_false",
+        "question": "Câu 28.1: Chi phí của lỗi yêu cầu giảm theo cấp số cộng theo thời gian – Do đó, đầu tư vào RE là khoản đầu tư KHÔNG hiệu quả nhất trong dự án phần mềm.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 282,
+        "type": "true_false",
+        "question": "Câu 28.2: AI hỗ trợ từ elicitation đến management yêu cầu; prompt engineering trở thành kỹ năng RE mới với BA. Vai trò của người làm RE trong kỷ nguyên AI là: tư duy phản biện, giao tiếp với con người, và làm chủ prompt engineering.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 283,
+        "type": "true_false",
+        "question": "Câu 28.3: Yêu cầu phần mềm được tổ chức thành ba mức (nghiệp vụ, người dùng, hệ thống) và hai bản chất (chức năng, phi chức năng – FURPS+). Mỗi yêu cầu cần đi kèm các thông tin về stakeholder, nguồn gốc, mức ưu tiên, phụ thuộc, tiêu chí chấp nhận và trạng thái.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 284,
+        "type": "true_false",
+        "question": "Câu 28.4: Kỹ nghệ yêu cầu là lĩnh vực nền tảng của công nghệ phần mềm, bao gồm phát triển yêu cầu (thu thập, phân tích, đặc tả, thẩm định) và quản lý yêu cầu (theo dõi, kiểm soát thay đổi, traceability).",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 2821,
+        "type": "true_false",
+        "question": "Câu 28.1: “Bây giờ hãy đọc lại SRS bạn vừa viết và kiểm tra xem có yêu cầu nào vi phạm tiêu chuẩn SMART không.” - Là câu hỏi hỏi AI thuộc loại Multi-step review prompting (kiểm tra nhiều bước).",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 2822,
+        "type": "true_false",
+        "question": "Câu 28.2: “Bạn là một Business Analyst giàu kinh nghiệm trong lĩnh vực ngân hàng. Hãy phân tích yêu cầu sau...” - Là câu hỏi hỏi AI thuộc loại Chain-of-thought prompting (chuỗi suy luận).",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 2823,
+        "type": "true_false",
+        "question": "Câu 28.3: “Viết use case cho chức năng đăng ký môn học. Mỗi use case không quá 200 từ. Chỉ sử dụng thuật ngữ tiếng Việt, trừ tên riêng.” - Là câu hỏi hỏi AI thuộc loại Constraint-based prompting (ràng buộc)",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 2824,
+        "type": "true_false",
+        "question": "Câu 28.4: “Hãy suy nghĩ từng bước: (1) xác định stakeholder của yêu cầu này, (2) phân tích xung đột lợi ích tiềm ẩn, (3) đề xuất giải pháp dung hòa.” - Là câu hỏi hỏi AI thuộc loại Role-based prompting (phân vai)",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    }
+]

@@ -1,0 +1,631 @@
+[
+    {
+        "id": 1,
+        "type": "single",
+        "question": "Câu 1: Mục tiêu cốt lõi của hoạt động Quản lý yêu cầu (Requirements Management) phần mềm là giải quyết vấn đề nào sau đây?",
+        "options": [
+            "A. Lựa chọn giải pháp kỹ thuật và nền tảng công nghệ phù hợp (\"Công nghệ nào là tốt nhất cho dự án?\")",
+            "B. Xác định các tính năng và chức năng hệ thống cần phải có (\"Hệ thống cần phải làm gì?\")",
+            "C. Duy trì sự đồng bộ và kiểm soát sự thay đổi thông tin yêu cầu giữa các bên liên quan (\"Làm sao đảm bảo mọi người đều biết yêu cầu hiện tại là gì?\")",
+            "D. Dự toán và kiểm soát nguồn lực tài chính của dự án (\"Ngân sách dự án là bao nhiêu?\")"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 2,
+        "type": "drag_drop",
+        "question": "Câu 2: Kéo/thả để ghép \"Câu hỏi được trả lời bởi RM\" với \"Hoạt động RM\" tương ứng ở vế trái?",
+        "pairs": [
+            {
+                "dropZone": "Traceability",
+                "dragItem": "Yêu cầu này liên quan đến NEED/FEAT nào?"
+            },
+            {
+                "dropZone": "Baselining",
+                "dragItem": "Chúng ta đã cam kết làm gì trong phiên bản này?"
+            },
+            {
+                "dropZone": "Status Tracking",
+                "dragItem": "Yêu cầu này đang ở đâu trong vòng đời?"
+            },
+            {
+                "dropZone": "Versioning",
+                "dragItem": "Yêu cầu này đã thay đổi như thế nào theo thời gian?"
+            },
+            {
+                "dropZone": "Prioritization",
+                "dragItem": "Yêu cầu nào cần làm trước?"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "type": "single",
+        "question": "Câu 3: Cho trước tình huống: Sau khi hoàn tất việc xem xét các yêu cầu cho Sprint 1, nhóm chốt chính thức tập yêu cầu làm cơ sở phát triển. Hoạt động quản lý yêu cầu nào nhóm thực hiện?",
+        "options": [
+            "A. Change Control",
+            "B. Baselining",
+            "C. Traceability",
+            "D. Versioning"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 5,
+        "type": "single",
+        "question": "Câu 5: Theo quy tắc kinh nghiệm, dự án có ≤ 30 yêu cầu và ≤ 5 người nên dùng công cụ quản lý yêu cầu nào?",
+        "options": [
+            "A. Jira",
+            "B. Excel/Google Sheets",
+            "C. DOORS Next",
+            "D. Azure DevOps"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 6,
+        "type": "single",
+        "question": "Câu 6: Công cụ nào có khả năng tích hợp nguyên bản (native integration) sâu nhất với Git?",
+        "options": [
+            "A. Jira",
+            "B. Trello",
+            "C. GitHub Issues & Projects",
+            "D. Notion"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 7,
+        "type": "single",
+        "question": "Câu 7: Dự án an toàn nghiêm ngặt (>500 yêu cầu, truy vết hai chiều, audit trail) nên dùng công cụ nào?",
+        "options": [
+            "A. Trello",
+            "B. Excel/Sheet",
+            "C. Notion",
+            "D. IBM DOORS / Siemens Polarion"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 8,
+        "type": "single",
+        "question": "Câu 8: 3 cấp độ tự động hóa trong Quản lý yêu cầu (từ thấp đến cao) là gì?",
+        "options": [
+            "A. Rule-based, AI-Assisted, AI-Autonomous",
+            "B. Basic, Pro, Enterprise",
+            "C. Local, Cloud, Hybrid",
+            "D. Manual, Semi-Auto, Full-Auto"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 11,
+        "type": "single",
+        "question": "Câu 11: Atlassian Intelligence trong Jira có thể làm gì?",
+        "options": [
+            "A. Tạo database schema",
+            "B. Tự động deploy code lên production",
+            "C. Tự động sinh mô tả issue từ tiêu đề",
+            "D. Thay thế hoàn toàn BA trong dự án"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 12,
+        "type": "drag_drop",
+        "question": "Câu 12: Với dự án TMS (12 người, 50–80 UC), công cụ RM được khuyến nghị là (1) (miễn phí, tích hợp Git) hoặc (2) (có ngân sách, workflow mạnh).",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "GitHub Issues & Projects"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Jira"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "type": "drag_drop",
+        "question": "Câu 13: Kéo/thả để ghép \"Đặc điểm nổi bật\" với \"Công cụ quản lý yêu cầu\" tương ứng ở vế trái?",
+        "pairs": [
+            {
+                "dropZone": "Jira",
+                "dragItem": "Workflow engine mạnh, Custom Fields đầy đủ, JQL"
+            },
+            {
+                "dropZone": "Trello",
+                "dragItem": "Cực kỳ dễ dùng, Kanban đơn giản, phù hợp nhóm nhỏ"
+            },
+            {
+                "dropZone": "Azure DevOps",
+                "dragItem": "ALM toàn diện, tích hợp CI/CD sâu"
+            },
+            {
+                "dropZone": "GitHub Issues",
+                "dragItem": "Tích hợp Git sâu, miễn phí, Issue Templates"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "type": "drag_drop",
+        "question": "Câu 14: Kéo/thả để ghép \"Jira Issue Type\" với \"Loại yêu cầu\" tương ứng trong Tháp yêu cầu?",
+        "pairs": [
+            {
+                "dropZone": "Change Request",
+                "dragItem": "Custom type \"Change Request\""
+            },
+            {
+                "dropZone": "SUPL",
+                "dragItem": "Task (label: non-functional)"
+            },
+            {
+                "dropZone": "NEED",
+                "dragItem": "Epic"
+            },
+            {
+                "dropZone": "UC",
+                "dragItem": "Story"
+            },
+            {
+                "dropZone": "FEAT",
+                "dragItem": "Story (label: feature)"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "type": "single",
+        "question": "Câu 15: RE Lead muốn kiểm tra mỗi FEAT có xuất phát từ NEED nào không bằng GitHub Copilot, nên dùng khả năng gì?",
+        "options": [
+            "A. Code Review",
+            "B. GitHub Actions",
+            "C. Tạo Pull Request",
+            "D. Phân tích và tóm tắt nội dung"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 16,
+        "type": "single",
+        "question": "Câu 16: Trong GitHub Issues, tính năng Labels chủ yếu phục vụ mục đích nào?",
+        "options": [
+            "A. Phân loại, nhóm và lọc các Issue (theo trạng thái, mức độ ưu tiên, loại công việc như bug, enhancement, documentation).",
+            "B. Phân quyền truy cập chi tiết và quản lý vai trò.",
+            "C. Lưu trữ và theo dõi lịch sử chỉnh sửa mã nguồn.",
+            "D. Tạo các nhánh làm việc riêng biệt."
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 17,
+        "type": "multiple",
+        "question": "Câu 17: Những phát biểu nào sau đây ĐÚNG về AI và Tự động hóa trong RM? (Chọn 2 đáp án đúng)",
+        "options": [
+            "A. Các mô hình ngôn ngữ lớn (LLM) có thể được ứng dụng để tự động phân loại và gán thẻ (labels/tags) cho các issue mới được tạo.",
+            "B. Cấp độ tự động hóa AI-Autonomous (Cấp độ 3) đã hoàn thiện và sẵn sàng để áp dụng thay thế con người trong mọi loại dự án phần mềm.",
+            "C. Công cụ Copilot for Issues có khả năng tự động tạo một issue hoàn chỉnh (bao gồm User Story, Acceptance Criteria, Label...) từ một mô tả ngắn ban đầu.",
+            "D. Kỹ thuật viết câu lệnh (Prompt Engineering) trong RM chỉ tập trung vào giai đoạn phân tích yêu cầu ban đầu."
+        ],
+        "correctAnswers": [
+            0,
+            2
+        ]
+    },
+    {
+        "id": 18,
+        "type": "single",
+        "question": "Câu 18: RE Lead muốn phát hiện các UC mô tả thiếu, Actor không rõ bằng GitHub Copilot nên yêu cầu _______ 25 UC?",
+        "options": [
+            "A. Phân tích và review nội dung",
+            "B. Deploy",
+            "C. Quản lý Repository",
+            "D. Chạy CI/CD"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 19,
+        "type": "single",
+        "question": "Câu 19: Có bao nhiêu hoạt động quản lý yêu cầu cốt lõi?",
+        "options": [
+            "A. 5 hoạt động",
+            "B. 6 hoạt động",
+            "C. 7 hoạt động",
+            "D. 9 hoạt động"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 20,
+        "type": "single",
+        "question": "Câu 20: Hoạt động quản lý yêu cầu nào ghi nhận và phân biệt các phiên bản v1.0 → v1.1 → v2.0 của REQ-LOGIN-01?",
+        "options": [
+            "A. Status Tracking (theo dõi trạng thái)",
+            "B. Baselining (chốt baseline)",
+            "C. Prioritization (ưu tiên)",
+            "D. Versioning (phiên bản hóa)"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 21,
+        "type": "drag_drop",
+        "question": "Câu 21: Kéo/thả các hoạt động RM vào (1) Baselining, (2) Status Tracking, (3) Prioritization.",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Baselining (chốt baseline)"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Status Tracking (theo dõi trạng thái)"
+            },
+            {
+                "dropZone": "Chỗ trống (3)",
+                "dragItem": "Prioritization (ưu tiên)"
+            }
+        ]
+    },
+    {
+        "id": 22,
+        "type": "single",
+        "question": "Câu 22: Trong Jira, để ánh xạ một Business Need lớn chia nhỏ qua nhiều Sprint, dùng Issue Type nào?",
+        "options": [
+            "A. Story",
+            "B. Task",
+            "C. Epic",
+            "D. Bug"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 23,
+        "type": "drag_drop",
+        "question": "Câu 23: Trong Jira, Custom Fields cho RE gồm: NEED ID, FEAT ID, (1), (2), và (3).",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Kano Category"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "MoSCoW Priority"
+            },
+            {
+                "dropZone": "Chỗ trống (3)",
+                "dragItem": "FURPS+ Type"
+            }
+        ]
+    },
+    {
+        "id": 26,
+        "type": "single",
+        "question": "Câu 26: GitHub Actions trong quản lý yêu cầu có thể dùng để làm gì?",
+        "options": [
+            "A. Tự động gán label, chuyển cột Kanban, kiểm tra traceability",
+            "B. Vẽ sơ đồ BPMN",
+            "C. Tạo GitHub Page",
+            "D. Viết SRS tự động"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 27,
+        "type": "single",
+        "question": "Câu 27: Trong Jira Workflow, Validator được dùng để làm gì?",
+        "options": [
+            "A. Tự động gán assignee sau khi chuyển trạng thái",
+            "B. Kiểm tra điều kiện trước khi cho phép chuyển trạng thái",
+            "C. Gửi email thông báo",
+            "D. Tạo báo cáo burndown chart"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 28,
+        "type": "drag_drop",
+        "question": "Câu 28: Ghép “Công cụ RM” phù hợp với “Đặc điểm” của dự án:",
+        "pairs": [
+            {
+                "dropZone": "≤ 30 req, ≤ 5 người",
+                "dragItem": "Excel/Google Sheets"
+            },
+            {
+                "dropZone": "30–100 req, 5–15 người",
+                "dragItem": "GitHub Issues, Trello"
+            },
+            {
+                "dropZone": "100–500+ req, 15–50+ người",
+                "dragItem": "Jira, Azure DevOps"
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "type": "drag_drop",
+        "question": "Câu 29: Ghép “Tính năng AI” với “Công cụ RM” tương ứng:",
+        "pairs": [
+            {
+                "dropZone": "AI-Generated Issue Description",
+                "dragItem": "Jira (Atlassian Intelligence)"
+            },
+            {
+                "dropZone": "Copilot sinh issue từ mô tả ngắn",
+                "dragItem": "GitHub (Copilot for Issues)"
+            }
+        ]
+    },
+    {
+        "id": 41,
+        "type": "true_false",
+        "question": "Câu 4.1: Versioning và Baselining là hai tên gọi khác nhau cho cùng một hoạt động.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 42,
+        "type": "true_false",
+        "question": "Câu 4.2: Khi tạo v1.2, Baseline RB-01 tự động trở thành v1.2.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 43,
+        "type": "true_false",
+        "question": "Câu 4.3: Versioning ghi nhận v1.1 → v1.2; Baseline RB-01 vẫn giữ nguyên như một mốc tham chiếu của trạng thái đã được chốt trước đó.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 44,
+        "type": "true_false",
+        "question": "Câu 4.4: Versioning tạo Baseline RB-01, còn Baselining tạo ra v1.2.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 91,
+        "type": "true_false",
+        "question": "Câu 9.1: GitHub Issues hỗ trợ tính năng Issue Templates giúp chuẩn hóa việc nhập yêu cầu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 92,
+        "type": "true_false",
+        "question": "Câu 9.2: GitHub Projects hỗ trợ đầy đủ tất cả các tính năng và Custom Fields phức tạp tương đương với Jira.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 93,
+        "type": "true_false",
+        "question": "Câu 9.3: Kết hợp Task list, Cross-reference (#12) và Wiki trong GitHub Issues cho phép thiết lập ma trận truy xuất (Traceability).",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 94,
+        "type": "true_false",
+        "question": "Câu 9.4: GitHub Projects cung cấp giao diện Kanban board trực quan giúp theo dõi trạng thái công việc.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 101,
+        "type": "true_false",
+        "question": "Câu 10.1: Jira cho phép tạo Custom Fields để lưu NEED ID, Kano, MoSCoW.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 102,
+        "type": "true_false",
+        "question": "Câu 10.2: JQL có thể dùng để truy vấn, phát hiện UC chưa liên kết với FEAT.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 103,
+        "type": "true_false",
+        "question": "Câu 10.3: Jira Workflow hỗ trợ Conditions, Validators và Post Functions.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 104,
+        "type": "true_false",
+        "question": "Câu 10.4: Jira Cloud Free Plan không giới hạn số lượng người dùng.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 241,
+        "type": "true_false",
+        "question": "Câu 24.1: AI-Generated Issue Description tự động sinh mô tả từ tiêu đề và ngữ cảnh.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 242,
+        "type": "true_false",
+        "question": "Câu 24.2: AI Summarization tóm tắt comment dài thành 2–3 câu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 243,
+        "type": "true_false",
+        "question": "Câu 24.3: Smart Assignee Suggestions phân tích lịch sử assignee để gợi ý người phù hợp.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 244,
+        "type": "true_false",
+        "question": "Câu 24.4: AI-Powered Search chuyển câu hỏi ngôn ngữ tự nhiên thành JQL.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 251,
+        "type": "true_false",
+        "question": "Câu 25.1: Gợi ý assign UC Đăng ký môn học cho BA Nguyễn Văn A là Smart Assignee Suggestions.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 252,
+        "type": "true_false",
+        "question": "Câu 25.2: Phân tích 3 UC kéo dài qua 2 sprint là AI Sprint Insights.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 253,
+        "type": "true_false",
+        "question": "Câu 25.3: Gõ tiêu đề UC-DK-05 sinh User Story/AC/Main Flow là AI-Generated Issue Description.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 254,
+        "type": "true_false",
+        "question": "Câu 25.4: BA có thể tự xây dựng quy trình AI cho RM bằng cách gọi LLM API từ GitHub Actions hoặc Jira Automation.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    }
+]

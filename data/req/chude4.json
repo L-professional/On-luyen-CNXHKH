@@ -1,0 +1,483 @@
+[
+    {
+        "id": 1,
+        "type": "single",
+        "question": "Câu 1: Theo chuẩn kỹ thuật phân rã yêu cầu, mô hình Cây tính năng (Feature Tree) tiêu chuẩn thường được cấu trúc thành 3 tầng từ trên xuống dưới. Tên gọi đúng của 3 tầng này là gì?",
+        "options": [
+            "A. Tầng Epics => Tầng User Story => Tầng Task",
+            "B. Tầng Nghiệp vụ (Business) => Tầng Người dùng (User) => Tầng Kỹ thuật (Technical).",
+            "C. Tầng Nhu cầu nghiệp vụ (Business) => Tầng Tính năng (L2: Feature) => Tầng Tính năng con (L3: Sub-feature).",
+            "D. Tầng Yêu cầu (Requirement) => Tầng Thiết kế (Design) => Tầng Kiểm thử (Test Case)."
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 2,
+        "type": "single",
+        "question": "Câu 2: Trong Feature Dependency Mapping, “A không thể hoạt động nếu B chưa hoàn thành” thuộc loại phụ thuộc nào?",
+        "options": [
+            "A. Soft Dependency",
+            "B. Optional Dependence",
+            "C. Data Dependency",
+            "D. Hard Dependency"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 3,
+        "type": "drag_drop",
+        "question": "Câu 3: Kéo/thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau: Kano Model chia tính năng thành 5 loại: Basic - đương nhiên phải có, Performance - __(1)__, Delighter - __(2)__, Indifferent - không khác biệt, và Reverse - __(3)__.",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "đầu tư tỉ lệ thuận với hài lòng"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "người dùng không đòi hỏi nhưng có sẽ rất thích"
+            },
+            {
+                "dropZone": "Chỗ trống (3)",
+                "dragItem": "càng có càng khó chịu, cần tránh"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "type": "single",
+        "question": "Câu 4: Actor chính (Primary Actor) trong Use Case là gì?",
+        "options": [
+            "A. Người/vai trò tham gia hỗ trợ hệ thống hoàn thành UC",
+            "B. Người kiểm thử UC",
+            "C. Người/vai trò khởi động UC để đạt được mục tiêu",
+            "D. Hệ thống bên ngoài được hệ thống hiện thời gọi đến"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 5,
+        "type": "single",
+        "question": "Câu 5: Fully-Dressed UC khác Summary UC ở điểm nào?",
+        "options": [
+            "A. Có thêm tên UC và Actor",
+            "B. Có thêm đầy đủ các luồng sự kiện: Main Flow, Alternative Flows, Exception Flows",
+            "C. Có thêm mức ưu tiên MoSCoW",
+            "D. Có thêm ngày tạo và người tạo"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 6,
+        "type": "single",
+        "question": "Câu 6: Forward Gap Analysis trả lời câu hỏi gì?",
+        "options": [
+            "A. Nhóm stakeholder nào chưa có UC phục vụ?",
+            "B. Mỗi UC có truy vết ngược được về NEED không?",
+            "C. Loại FURPS+ nào chưa có SUPL?",
+            "D. Mỗi NEED đã được phân rã thành ít nhất một FEAT chưa?"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 7,
+        "type": "single",
+        "question": "Câu 7: Trong Kano Model, tính năng “Gợi ý lộ trình môn học bằng AI” cho TMS thuộc loại nào?",
+        "options": [
+            "A. Performance (One-dimensional)",
+            "B. Delighter (Attractive)",
+            "C. Basic (Must-be)",
+            "D. Indifferent"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 8,
+        "type": "single",
+        "question": "Câu 8: Exception Flow trong Fully-Dressed UC mô tả điều gì?",
+        "options": [
+            "A. Các biến thể của luồng chính nhưng vẫn đạt được mục tiêu",
+            "B. Các yêu cầu phi chức năng gắn với UC",
+            "C. Điều kiện phải đúng trước khi UC bắt đầu",
+            "D. Các tình huống không đạt được mục tiêu và cách xử lý tình huống"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 9,
+        "type": "drag_drop",
+        "question": "Câu 9: Hãy kéo “Hướng phân tích lỗ hổng” và thả vào đúng “Rủi ro/Lỗ hổng” thực tế của dự án:",
+        "pairs": [
+            {
+                "dropZone": "Một nhóm người dùng bị bỏ sót, dẫn đến hệ thống xây xong nhưng thiếu hẳn nhóm chức năng phục vụ Ban Kế toán.",
+                "dragItem": "Stakeholder Coverage Analysis: Phân tích Độ phủ Stakeholder: Stakeholder -> Requirement"
+            },
+            {
+                "dropZone": "Lập trình viên tự ý thêm tính năng dư thừa mà không xuất phát từ bất kỳ Yêu cầu Kinh doanh (BR) nào của khách hàng.",
+                "dragItem": "Backward Traceability: Truy vết ngược: Code/Use Case -> Requirement"
+            },
+            {
+                "dropZone": "Bỏ sót Yêu cầu Phi chức năng (NFR Gap), khiến hệ thống tuy chạy đúng logic nhưng bị sập mạng khi có 1.000 người dùng truy cập cùng lúc.",
+                "dragItem": "FURPS+ / NFR Coverage Analysis: Phân tích độ phủ yêu cầu phi chức năng"
+            },
+            {
+                "dropZone": "Yêu cầu của khách hàng bị bỏ sót, không được chuyển hóa thành Use Case hay mã nguồn trong quá trình phát triển.",
+                "dragItem": "Forward Traceability: Truy vết xuôi: Requirement -> Use Case/Code/Test Case"
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "type": "single",
+        "question": "Câu 11: Kỹ thuật Chain-of-Thought prompting yêu cầu AI phân rã UC có đặc điểm gì?",
+        "options": [
+            "A. Cung cấp 2–3 ví dụ mẫu trước khi yêu cầu",
+            "B. Gán vai trò cụ thể cho LLM",
+            "C. Đặt ràng buộc về độ dài và định dạng của prompt",
+            "D. Yêu cầu LLM suy nghĩ từng bước trước khi đưa ra kết luận"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 12,
+        "type": "single",
+        "question": "Câu 12: Kỹ thuật Multi-Perspective Review trong AI-assisted gap detection là gì?",
+        "options": [
+            "A. Yêu cầu LLM review từ nhiều góc nhìn khác nhau (Sinh viên, Bảo mật, Vận hành)",
+            "B. Dùng LLM để tự động sửa lỗi",
+            "C. Dùng một LLM review nhiều lần",
+            "D. Dùng nhiều LLM review cùng một danh sách UC/SUPL"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 13,
+        "type": "drag_drop",
+        "question": "Câu 13: Trong Kỹ nghệ yêu cầu hỗ trợ bởi AI (AI-Assisted RE), hãy kéo các Kỹ thuật Prompting thả vào đúng Bài toán phân tích yêu cầu tương ứng:",
+        "pairs": [
+            {
+                "dropZone": "Phát hiện Lỗ hổng / Bỏ sót Yêu cầu (Gap Analysis): Yêu cầu AI đóng nhiều vai trò khác nhau (End-user, Security Admin, Auditor, Tester) cùng review tài liệu để chỉ ra các điểm mâu thuẫn hoặc yêu cầu bị bỏ sót.",
+                "dragItem": "Multi-Perspective - Phân tích đa góc nhìn/đa vai trò"
+            },
+            {
+                "dropZone": "Phân loại Yêu cầu Phi chức năng theo chuẩn FURPS+: Yêu cầu AI phân loại danh sách câu hỏi phi chức năng và bắt buộc trả về đúng cấu trúc dữ liệu mảng JSON để nạp thẳng vào ma trận kiểm thử tự động.",
+                "dragItem": "Structured Output Prompting (JSON + Constraint) - Ràng buộc định dạng đầu ra có cấu trúc"
+            },
+            {
+                "dropZone": "Sinh Kịch bản Use Case chi tiết từ FEAT: Yêu cầu AI phân tích từng bước logic (Pre-condition -> Basic Flow -> Alternative Flow -> Post-condition) để tránh bỏ sót các trường hợp ngoại lệ.",
+                "dragItem": "Chain-of-Thought (Lập luận suy nghĩ theo từng bước)"
+            },
+            {
+                "dropZone": "Khám phá Tính năng (FEAT) từ Nhu cầu (NEED): Yêu cầu AI đóng vai Chuyên gia giải pháp để xuất các FEAT giải quyết triệt để NEED, đồng thời KHÔNG việc đề xuất tên công nghệ/ngôn ngữ lập trình cụ thể.",
+                "dragItem": "Role-based Prompting, kết hợp Negative Constraint - Gán vai trò + Giới hạn cấm"
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "type": "drag_drop",
+        "question": "Câu 14: Kéo/thả để ghép “Câu hỏi gợi ý xác định SUPL” với loại FURPS+?",
+        "pairs": [
+            {
+                "dropZone": "Performance (P)",
+                "dragItem": "Thời gian phản hồi? Số user truy cập đồng thời?"
+            },
+            {
+                "dropZone": "Reliability (R)",
+                "dragItem": "Uptime? Khả năng phục hồi sau sự cố?"
+            },
+            {
+                "dropZone": "Supportability (S)",
+                "dragItem": "Khả năng bảo trì, mở rộng, cấu hình?"
+            },
+            {
+                "dropZone": "Interface (+)",
+                "dragItem": "Giao tiếp với hệ thống ngoài qua giao thức gì?"
+            },
+            {
+                "dropZone": "Usability (U)",
+                "dragItem": "Người dùng mới mất bao lâu để học cách sử dụng hệ thống?"
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "type": "multiple",
+        "question": "Câu 15: LLM có thể hỗ trợ những tình huống nào dưới đây? (Chọn 3 phương án đúng)",
+        "options": [
+            "A. Sau khi đã có danh sách UC và SUPL, câu hỏi quan trọng nhất là: “Có gì bị thiếu không?” Đây là lúc AI có thể đóng vai trò “người phản biện” (devil's advocate) — cố tình tìm những gì bạn đã bỏ lỡ.",
+            "B. Từ một FEAT (vd: “Đăng ký môn học trực tuyến”), bạn cần xác định các UC — ai làm gì, trình tự ra sao, có những exception flow nào. Đây là công việc tốn thời gian nhất trong phân rã yêu cầu. LLM có thể tạo ra bản nháp UC có cấu trúc từ mô tả FEAT.",
+            "C. Dự án bị cắt 30% ngân sách, buộc phải loại bỏ các tính năng để kịp deadline ra mắt thị trường. LLM có thể ra quyết định và tự động chốt Phạm vi dự án dựa trên Ngân sách & Nguồn lực thực tế (thực trạng năng lực đội ngũ: dev yếu hay mạnh, văn hóa doanh nghiệp, tình hình tài chính thực sự hay chiến lược cạnh tranh sống còn của công ty).",
+            "D. Bạn có 30 SUPL được viết dưới dạng văn bản tự do. Phân loại thủ công từng SUPL vào 9 loại FURPS+ là công việc tốn thời gian và dễ sai. LLM có thể làm việc này trong vài giây với độ chính xác cao."
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            3
+        ]
+    },
+    {
+        "id": 16,
+        "type": "single",
+        "question": "Câu 16: Trong mô hình Tháp Yêu cầu (Requirements Pyramid), tầng Tính năng Sản phẩm (Features - FEAT) đóng vai trò giải quyết câu hỏi cốt lõi nào sau đây?",
+        "options": [
+            "A. \"Doanh nghiệp cần giải quyết bài toán gì và tại sao lại đầu tư dự án này?\"",
+            "B. \"Hệ thống cần cung cấp những khả năng / dịch vụ gì để đáp ứng nhu cầu đó?\"",
+            "C. \"Hệ thống phải thực hiện từng bước chi tiết ra sao để hoàn thành tác vụ?\"",
+            "D. \"Hệ thống cần đạt được các chỉ số chất lượng nào về hiệu năng và độ an toàn không thay đổi?\""
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 17,
+        "type": "drag_drop",
+        "question": "Câu 17: Kéo/thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau: Feature Tree có 3 tầng: Tầng 1: __(1)__ (gốc cây), Tầng 2: __(2)__ (nhánh lớn, mỗi nhánh tương ứng một module/epic), Tầng 3: __(3)__ (nhánh con, đủ cụ thể để viết UC).",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "NEED"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "FEAT chính"
+            },
+            {
+                "dropZone": "Chỗ trống (3)",
+                "dragItem": "Sub-FEAT"
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "type": "single",
+        "question": "Câu 18: SUPL (Supplementary Requirements) thường được phân loại theo mô hình nào?",
+        "options": [
+            "A. INVEST",
+            "B. SMART",
+            "C. MoSCoW",
+            "D. FURPS+"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 19,
+        "type": "drag_drop",
+        "question": "Câu 19: Kéo/thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: 4 ứng dụng chính của AI trong phân tích yêu cầu chi tiết: __(1)__ từ NEED, __(2)__ từ FEAT (Summary + Fully-Dressed), (3) Phát hiện UC/SUPL bị thiếu (Gap Detection), __(4)__ theo FURPS+.",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Brainstorm FEAT"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Sinh UC"
+            },
+            {
+                "dropZone": "Chỗ trống (4)",
+                "dragItem": "Phân loại SUPL"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "type": "single",
+        "question": "Câu 20: Trong Kano Model, loại tính năng nào khi thiếu người dùng sẽ rất không hài lòng, nhưng có thì cũng không hài lòng hơn (vì người dùng coi đó là hiển nhiên)?",
+        "options": [
+            "A. Performance (One-dimensional)",
+            "B. Basic (Must-be)",
+            "C. Indifferent (Không khác biệt)",
+            "D. Delighter (Attractive)"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 21,
+        "type": "single",
+        "question": "Câu 21: Stakeholder Gap Analysis kiểm tra điều gì?",
+        "options": [
+            "A. Có NEED nào không có FEAT không?",
+            "B. Có bao nhiêu SUPL cho mỗi loại FURPS+?",
+            "C. Mỗi nhóm người dùng đã có ít nhất một UC/FEAT phục vụ chưa?",
+            "D. Có UC nào không truy vết được về NEED không?"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 22,
+        "type": "drag_drop",
+        "question": "Câu 22: Kéo/thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: 4 hướng Gap Analysis trong traceability là: __(1)__ (truy vết xuôi), __(2)__ (truy vết ngược), __(3)__ (độ phủ stakeholder), và __(4)__ (độ phủ yêu cầu phi chức năng).",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "Forward"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "Backward"
+            },
+            {
+                "dropZone": "Chỗ trống (3)",
+                "dragItem": "Stakeholder Coverage"
+            },
+            {
+                "dropZone": "Chỗ trống (4)",
+                "dragItem": "FURPS+ Coverage"
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "type": "drag_drop",
+        "question": "Câu 23: Trong quản lý và truy xuất nguồn gốc yêu cầu (Requirements Traceability), hãy kéo các Câu hỏi kiểm tra chất lượng thả vào đúng Hướng Phân tích Lỗ hổng (Gap Analysis Direction) tương ứng:",
+        "pairs": [
+            {
+                "dropZone": "Backward Traceability Analysis (Phân tích Truy vết ngược)",
+                "dragItem": "\"Liệu mọi Kịch bản Sử dụng (Use Case - UC) hay Mã nguồn hiện tại có giải thích được lý do tồn tại bằng cách chỉ ngược về Nhu cầu gốc (NEED) hay không?\""
+            },
+            {
+                "dropZone": "NFR Coverage Analysis (Phân tích Độ phủ Yêu cầu Phi chức năng)",
+                "dragItem": "\"Liệu từng loại chất lượng theo FURPS+ (Hiệu năng, Độ tin cậy, Khả năng bảo trì...) đã có các Yêu cầu bổ sung (SUPL) tương ứng để đo lường hay chưa?\""
+            },
+            {
+                "dropZone": "Stakeholder Coverage Analysis (Phân tích Độ phủ Stakeholder)",
+                "dragItem": "\"Liệu đã có đủ các Use Case để phục vụ và giải quyết điểm đau cho tất cả các nhóm Stakeholder được liệt kê trong danh sách dự án hay chưa?\""
+            },
+            {
+                "dropZone": "Forward Traceability Analysis (Phân tích Truy vết xuôi)",
+                "dragItem": "\"Liệu mọi Nhu cầu Kinh doanh (NEED) đầu vào đã được chuyển hóa thành ít nhất một Tính năng (FEAT) cụ thể trong giải pháp hay chưa?\""
+            }
+        ]
+    },
+    {
+        "id": 24,
+        "type": "drag_drop",
+        "question": "Câu 24: Kéo/thả để ghép “định nghĩa” với phần “Full-Dressed UC” tương ứng ở vế trái?",
+        "pairs": [
+            {
+                "dropZone": "Trigger",
+                "dragItem": "Sự kiện kích hoạt UC"
+            },
+            {
+                "dropZone": "Alternative Flows",
+                "dragItem": "Biến thể của luồng chính, vẫn đạt mục tiêu"
+            },
+            {
+                "dropZone": "Exception Flows",
+                "dragItem": "Tình huống không đạt mục tiêu và cách xử lý"
+            },
+            {
+                "dropZone": "Main Success Scenario",
+                "dragItem": "Chuỗi các bước trong điều kiện lý tưởng"
+            },
+            {
+                "dropZone": "Post-conditions",
+                "dragItem": "Những điều phải đúng sau khi UC thành công"
+            }
+        ]
+    },
+    {
+        "id": 25,
+        "type": "single",
+        "question": "Câu 25: Khi một UC KHÔNG truy vết được về NEED hay FEAT nào đó, đó là dấu hiệu của: ____?",
+        "options": [
+            "A. Stakeholder chưa được phỏng vấn",
+            "B. Thiếu test case",
+            "C. Thiếu yêu cầu quan trọng (GAP)",
+            "D. Gold plating – chức năng không ai yêu cầu"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 26,
+        "type": "multiple",
+        "question": "Câu 26: Khi thẩm định và phân tích danh sách FEAT do LLM đề xuất, Business Analyst (BA) cần đánh giá đầu ra dựa trên những tiêu chí kỹ thuật nào sau đây? (Chọn 4 phương án đúng)",
+        "options": [
+            "A. Tính không trùng lặp: Có FEAT nào thực chất là cùng một thứ nhưng được đặt tên khác nhau không?",
+            "B. Tính khả thi: FEAT có nằm trong phạm vi ngân sách và thời gian của dự án không?",
+            "C. Ảo giác (hallucination): Có FEAT nào do LLM tự suy diễn/sáng tạo dựa trên tri thức chung trên mạng nhưng hoàn toàn không thể áp dụng cho bối cảnh vận hành đặc thù của hệ thống TMS?",
+            "D. Tốc độ phản hồi: Đánh giá danh sách FEAT dựa trên tốc độ phản hồi (latency) của mô hình LLM, số lượng từ (word count) trong câu trả lời và mức độ hoàn thành đúng 100% về mặt lập trình kỹ thuật của từng tính năng.",
+            "E. Tính phù hợp: FEAT có thực sự giải quyết NEED đã nêu không? Có FEAT nào \"hay nhưng không liên quan\" không?"
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            2,
+            4
+        ]
+    },
+    {
+        "id": 101,
+        "type": "true_false",
+        "question": "Câu 10.1: FURPS+ Gap Analysis phát hiện loại yêu cầu phi chức năng nào chưa có SUPL.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 102,
+        "type": "true_false",
+        "question": "Câu 10.2: Traceability matrix giúp trả lời câu hỏi “UC này phục vụ NEED nào?”",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 103,
+        "type": "true_false",
+        "question": "Câu 10.3: Backward traceability kiểm tra mỗi NEED đã có FEAT chưa.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 104,
+        "type": "true_false",
+        "question": "Câu 10.4: Traceability là việc “làm một lần rồi để đấy”, không cần duy trì liên tục để tiết kiệm thời gian và công sức, vì chúng khá ổn định.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    }
+]

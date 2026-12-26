@@ -1,0 +1,501 @@
+[
+    {
+        "id": 1,
+        "type": "single",
+        "question": "Câu 1: Tháp yêu cầu (Requirements Pyramid) gồm mấy tầng yêu cầu?",
+        "options": [
+            "A. 3 tầng",
+            "B. 4 tầng",
+            "C. 6 tầng",
+            "D. 5 tầng"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 2,
+        "type": "single",
+        "question": "Câu 2: Forward traceability (truy vết yêu cầu xuôi) đảm bảo điều gì?",
+        "options": [
+            "A. Không yêu cầu nào bị bỏ sót trong quá trình phân rã.",
+            "B. Mọi stakeholder đều đồng ý với yêu cầu.",
+            "C. Mọi developer đều hiểu yêu cầu.",
+            "D. Không có dòng code nào lặp, hoặc thừa."
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 3,
+        "type": "single",
+        "question": "Câu 3: Tầng nào trong tháp yêu cầu trả lời câu hỏi \"Tại sao chúng ta cần hệ thống này?\"",
+        "options": [
+            "A. UC & SUPL — Ca sử dụng & Yêu cầu bổ sung.",
+            "B. FEAT — Tính năng sản phẩm.",
+            "C. Design & Code — Thiết kế và Lập trình.",
+            "D. NEED — Nhu cầu / Yêu cầu nghiệp vụ."
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 4,
+        "type": "single",
+        "question": "Câu 4: Kỹ thuật \"Hỏi ngược\" được dùng để làm gì?",
+        "options": [
+            "A. Phân biệt Problem (vấn đề) với Solution (giải pháp).",
+            "B. Xác nhận ngân sách dự án.",
+            "C. Kiểm tra tính đúng đắn của giải pháp.",
+            "D. Đánh giá năng lực của developer và của customer."
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 5,
+        "type": "single",
+        "question": "Câu 5: Trong một buổi phỏng vấn stakeholder, tỉ lệ thời gian lý tưởng stakeholder nên nói là: ______ ?",
+        "options": [
+            "A. 30–40%",
+            "B. 70–80%",
+            "C. 90–95%",
+            "D. 50–60%"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 6,
+        "type": "single",
+        "question": "Câu 6: Với kỹ thuật Brainstorming, hai pha chính trong phiên làm việc cần tiến hành là gì?",
+        "options": [
+            "A. Phân tích và Tổng hợp",
+            "B. Thu thập và Đặc tả",
+            "C. Đề xuất và Phê duyệt",
+            "D. Phân kỳ (Divergent) và Hội tụ (Convergent)"
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 7,
+        "type": "single",
+        "question": "Câu 7: Trong MoSCoW, chữ \"M\" viết tắt của từ nào?",
+        "options": [
+            "A. Maybe — Có thể làm",
+            "B. Mandatory — Bắt buộc",
+            "C. Must have — Bắt buộc phải có",
+            "D. Most important — Quan trọng nhất"
+        ],
+        "correctAnswers": [
+            2
+        ]
+    },
+    {
+        "id": 8,
+        "type": "single",
+        "question": "Câu 8: Design Thinking (lấy con người làm trung tâm) thường bắt đầu bằng câu hỏi nào?",
+        "options": [
+            "A. \"Chúng ta nên xây dựng cái gì?\"",
+            "B. \"Ngân sách dự án mà khách hàng cần chi trả là bao nhiêu?\"",
+            "C. \"Công nghệ nào là tốt nhất với người dùng?\"",
+            "D. \"Người dùng của chúng ta là ai và họ đang gặp vấn đề gì?\""
+        ],
+        "correctAnswers": [
+            3
+        ]
+    },
+    {
+        "id": 9,
+        "type": "single",
+        "question": "Câu 9: Tầng cao nhất và trừu tượng nhất của tháp yêu cầu là: ______?",
+        "options": [
+            "A. Design / Code / Test",
+            "B. NEED — Yêu cầu nghiệp vụ",
+            "C. UC & SUPL — Ca sử dụng & Yêu cầu bổ sung",
+            "D. FEAT — Tính năng sản phẩm"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 10,
+        "type": "multiple",
+        "question": "Câu 10: Cho trước tình huống: Yêu cầu không chỉ được thể hiện qua lời nói, mà còn qua cảm xúc. Khi một người dùng viết: \"Tôi GHÉT cái cách mà app này cứ mỗi lần cập nhật là mất hết dữ liệu đã lưu!!!\" — bạn không cần NLP để biết họ đang tức giận. Nhưng khi bạn có 50.000 bình luận, việc đọc từng cái một là không khả thi. Trong RE, Sentiment Analysis (phân tích cảm xúc) có thể giúp bạn giải quyết 50.000 bình luận này như thế nào? (chọn 3 đáp án đúng)",
+        "options": [
+            "A. Xác định điểm đau ưu tiên cao: Không phải mọi phàn nàn đều có mức độ nghiêm trọng như nhau. Một tính năng bị thiếu có thể nhận được những bình luận \"trung tính\" (\"có thì tốt, không có cũng được\"), trong khi một lỗi gây mất dữ liệu sẽ tạo ra phản ứng \"cực kỳ tiêu cực\". Sentiment analysis giúp phân biệt hai loại này.",
+            "B. So sánh cảm xúc giữa các nhóm người dùng: Có phải người dùng iOS hài lòng hơn người dùng Android? Người dùng mới bối rối hơn người dùng lâu năm? Phát hiện này có thể dẫn đến các NEED về tối ưu nền tảng cụ thể.",
+            "C. Sentiment Analysis phân tích và trả về kết quả tối ưu, đặc biệt với các bình luận bằng tiếng Việt. Do đó, với dữ liệu tiếng Việt, ĐỘ CHÍNH XÁC sẽ cao hơn, đặc biệt là với sắc thái mỉa mai, châm điếm (ví dụ: \"Hay thật đấy, app sập đúng lúc đang thanh toán\", \"Hài thật đấy, đang là, việc bình thường mà lại hiện thông báo lỗi đúng lúc căng thẳng đang tăng\")",
+            "D. Theo dõi sự thay đổi cảm xúc theo thời gian: Sau khi phát hành bản cập nhật, sentiment của người dùng về một tính năng cụ thể thay đổi như thế nào? Tốt lên hay xấu đi? Đây là tín hiệu sớm cho thấy yêu cầu đã được thực hiện đúng hay chưa."
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            3
+        ]
+    },
+    {
+        "id": 11,
+        "type": "multiple",
+        "question": "Câu 11: Cho trước tình huống: Một trong những công việc tốn thời gian nhất sau mỗi buổi phỏng vấn là chép biên bản. Một buổi phỏng vấn 45 phút có thể mất 2–3 giờ để BA chép lại đầy đủ, chưa tính đến thời gian tóm tắt, trích xuất yêu cầu, phát hiện mâu thuẫn, ... Sau khi có bản transcript, LLM có thể giúp BA làm gì? (Chọn 3 đáp án đúng)",
+        "options": [
+            "A. Tóm tắt: “Đây là bản ghi phỏng vấn 45 phút với Trưởng phòng Đào tạo. Hãy tóm tắt thành 5–7 điểm chính liên quan đến yêu cầu hệ thống.”",
+            "B. KHÔNG THỂ phát hiện mâu thuẫn: “Đây là bản ghi của 3 buổi phỏng vấn với 3 stakeholder khác nhau. Hãy xác định những điểm mà các stakeholder có ý kiến trái ngược nhau.” => Là câu hỏi mà AI thường cho ra kết quả không chính xác.",
+            "C. Trích xuất NEED: “Từ bản ghi này, hãy trích xuất tất cả các NEED được đề cập. Với mỗi NEED, trích dẫn nguyên văn câu nói của stakeholder (kèm timestamp nếu có).”",
+            "D. Soạn câu hỏi follow-up: “Từ bản ghi này, hãy đề xuất 5 câu hỏi follow-up mà tôi nên hỏi trong buổi phỏng vấn tiếp theo để làm rõ những điểm còn mơ hồ.”"
+        ],
+        "correctAnswers": [
+            0,
+            2,
+            3
+        ]
+    },
+    {
+        "id": 121,
+        "type": "true_false",
+        "question": "Câu 12.1: Tầng NEED trả lời câu hỏi \"Tại sao chúng ta cần hệ thống này?\"",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 122,
+        "type": "true_false",
+        "question": "Câu 12.2: Tầng FEAT mô tả cách thức / giải pháp hệ thống thực hiện tính năng.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 123,
+        "type": "true_false",
+        "question": "Câu 12.3: Traceability cho phép truy vết yêu cầu hai chiều: forward và backward",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 124,
+        "type": "true_false",
+        "question": "Câu 12.4: Backward traceability giúp ngăn chặn gold plating — tự thêm tính năng không được yêu cầu vào hệ thống.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 131,
+        "type": "true_false",
+        "question": "Câu 13.1: \"Thời gian xử lý và trả về kết quả khi người dùng 'Thanh toán' không vượt quá 1.5 giây trong điều kiện vận hành bình thường.\" - là một NEED được khám phá thủ công từ phỏng vấn, không phải từ việc phân tích dữ liệu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 132,
+        "type": "true_false",
+        "question": "Câu 13.2: \"Theo dõi đơn hàng theo thời gian thực\" - là một NEED được khám phá từ dữ liệu, không phải từ phỏng vấn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 141,
+        "type": "true_false",
+        "question": "Câu 14.1: \"Hãy đóng vai một sinh viên năm nhất chưa quen với quy trình đăng ký tín chỉ. Liệt kê 10 điều bạn mong đợi ở một hệ thống đăng ký môn học lý tưởng.\" - Là một prompt yêu cầu LLM phân loại các NEED và loại bỏ những yêu cầu không cần thiết.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 142,
+        "type": "true_false",
+        "question": "Câu 14.2: \"Tôi sắp phỏng vấn Trưởng phòng Đào tạo về nhu cầu xây dựng hệ thống quản lý đào tạo. Hãy đề xuất 10 câu hỏi phỏng vấn bán cấu trúc, tập trung vào các điểm đau trong quy trình hiện tại.\" – Là một Prompt yêu cầu LLM sinh bộ câu hỏi gợi ý trước khi bạn phỏng vấn một stakeholder.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 143,
+        "type": "true_false",
+        "question": "Câu 14.3: \"Đây là danh sách NEED cho hệ thống TMS. Hãy phân tích và cho biết: (a) nhóm stakeholder nào bị bỏ sót? (b) loại yêu cầu nào (FURPS+) chưa được đề cập? (c) có tình huống ngoại lệ nào chưa được xét đến không?\" - Là một prompt yêu cầu LLM phát hiện các yêu cầu bị bỏ sót (gap analysis) từ danh sách NEED sơ bộ bạn đã cung cấp.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 144,
+        "type": "true_false",
+        "question": "Câu 14.4: \"Chúng tôi đang xây dựng hệ thống quản lý đào tạo cho một trường đại học 10.000 sinh viên. Hãy đề xuất 15 nhu cầu (NEED) mà hệ thống này cần giải quyết, phân loại theo stakeholder: sinh viên, giảng viên, phòng đào tạo, ban giám hiệu.\" - Là một prompt yêu cầu LLM đóng vai một stakeholder cụ thể và liệt kê mong đợi của họ.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 151,
+        "type": "true_false",
+        "question": "Câu 15.1: LLM có xu hướng đưa ra câu trả lời \"an toàn\" và \"hợp lý\" — nó hiếm khi thách thức các giả định của bạn. Do đó, khi thu thập, phân tích yêu cầu đừng chỉ hỏi \"Tôi có bỏ sót gì không?\" — hãy yêu cầu LLM đóng vai trò phản biện: \"Hãy đóng vai một stakeholder khó tính và chỉ trích danh sách NEED này.\"",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 152,
+        "type": "true_false",
+        "question": "Câu 15.2: LLM ngày nay có đầy đủ các kiến thức miền cụ thể, nó thông minh đến mức bạn không cần phải cung cấp kiến thức miền cho nó, LLM vẫn có thể suy luận ra kiến thức miền cụ thể chính xác nhất mà bạn không cần kiểm chứng, hay xác thực.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 153,
+        "type": "true_false",
+        "question": "Câu 15.3: LLM không bao giờ \"bịa\" ra các yêu cầu trong ngữ cảnh của bạn. Do đó, bạn yên tâm không cần phải kiểm chứng các đề xuất từ LLM với stakeholder thật.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 154,
+        "type": "true_false",
+        "question": "Câu 15.4: LLM biết về \"hệ thống quản lý đào tạo nói chung\", nhưng không biết quy chế đào tạo tín chỉ cụ thể của một Trường Đại học. Những NEED liên quan đến quy định đặc thù phải đến từ stakeholder thật.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 161,
+        "type": "true_false",
+        "question": "Câu 16.1: LLM có thể thay thế hoàn toàn việc phỏng vấn stakeholder thật.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 162,
+        "type": "true_false",
+        "question": "Câu 16.2: NLP có thể tự động trích xuất feature request từ hàng nghìn app reviews.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 163,
+        "type": "true_false",
+        "question": "Câu 16.3: Khi dùng LLM cho elicitation, nên chạy cùng prompt với 2–3 LLM khác nhau và so sánh kết quả.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 164,
+        "type": "true_false",
+        "question": "Câu 16.4: LLM có xu hướng \"Phản biện quá mức\" và thường xuyên thách thức giả định của người dùng, điều này khiến người dùng không thoải mái.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 171,
+        "type": "true_false",
+        "question": "Câu 17.1: Trong tháp yêu cầu, tầng NEED gồm các \"Nhu cầu /yêu cầu nghiệp vụ\" nhằm trả lời câu hỏi “Tại sao chúng ta cần hệ thống này? Vấn đề gì đang cần được giải quyết?”",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 172,
+        "type": "true_false",
+        "question": "Câu 17.2: Trong tháp yêu cầu, tầng FEAT — các nhóm chức năng chính mà hệ thống cần cung cấp, và là tầng CAO NHẤT trong Tháp yêu cầu.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 173,
+        "type": "true_false",
+        "question": "Câu 17.3: Trong tháp yêu cầu, tầng FEAT trả lời câu hỏi: “Hệ thống cần có những khả năng gì để giải quyết vấn đề đã nêu ở tầng trên trong Tháp yêu cầu?”",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ]
+    },
+    {
+        "id": 174,
+        "type": "true_false",
+        "question": "Câu 17.4: Một FEAT có thể sinh ra nhiều NEED. Ngược lại, một NEED thường chỉ phục vụ cho một hoặc một vài FEAT.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ]
+    },
+    {
+        "id": 18,
+        "type": "drag_drop",
+        "question": "Câu 18: Kéo/thả để ghép \"Mô tả\" với \"Loại phụ thuộc FEAT\" ở vế trái?",
+        "pairs": [
+            {
+                "dropZone": "Data Dependency",
+                "dragItem": "A và B dùng chung dữ liệu, nếu thay đổi schema sẽ ảnh hưởng đến cả hai"
+            },
+            {
+                "dropZone": "Soft Dependency",
+                "dragItem": "A có thể chạy không cần B, nhưng trải nghiệm kém hơn"
+            },
+            {
+                "dropZone": "Hard Dependency",
+                "dragItem": "A không thể hoạt động nếu B chưa hoàn thành"
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "type": "drag_drop",
+        "question": "Câu 19: Kéo/Thả thông tin thích hợp vào các chỗ trống trong phát biểu sau: Sentiment Analysis trong elicitation giúp xác định ____(1)____ của người dùng từ dữ liệu phi cấu trúc. Hạn chế chính khi dùng với tiếng Việt là ____(2)____ do hầu hết các công cụ được huấn luyện trên tiếng Anh; các sắc thái như mỉa mai dễ bị phân loại sai.thời gian chậm bị sắc thái, nét mặt",
+        "pairs": [
+            {
+                "dropZone": "Chỗ trống (1)",
+                "dragItem": "điểm đau (pain points)"
+            },
+            {
+                "dropZone": "Chỗ trống (2)",
+                "dragItem": "độ chính xác thấp hơn"
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "type": "single",
+        "question": "B. Phỏng vấn bán cấu trúc (Semistructured)",
+        "options": [
+            "C. Phỏng vấn có cấu trúc (Structured)",
+            "D. Phỏng vấn nhóm (Group interview)",
+            "Câu 21: Giả sử bạn vừa hoàn thành một buổi workshop RE với 10 stakeholder. Bạn có 4 giờ ghi âm, 150 sticky notes, và một bảng trắng đầy chữ. Trước đây, bạn thường dành 2-3 ngày để nghe lại băng ghi âm và chép biên bản, gõ lại từng sticky note vào Excel, phân loại thủ công yêu cầu, và tổng hợp viết thành báo cáo. Hiện tại, AI có thể làm gì để hỗ trợ bạn?",
+            "Sinh viên chọn 3 phương án đúng nhất"
+        ],
+        "correctAnswers": []
+    },
+    {
+        "id": 21,
+        "type": "multiple",
+        "question": "A. AI có thể thay bạn làm hết các công việc này, đồng thời bạn đánh giá, và ra quyết định khi cần thiết. Do kết quả đầu ra của AI có thể xem là \"sự thật\" mà không cần kiểm chứng. B. AI có thể phân tích kết quả buổi workshop để trích rút các yêu cầu, và phân loại yêu cầu một cách nhanh chóng.",
+        "options": [
+            "C. AI có thể hỗ trợ bạn phân tích phản hồi người dùng ở quy mô lớn bằng NLP.",
+            "D. LLM có thể giúp bạn khám phá và brainstorm yêu cầu, phân tích cảm xúc (sentiment analysis) để xác định điểm đau, dịch và tóm tắt kết quả phỏng vấn, ghi âm và tổng hợp thành báo cáo.",
+            "Câu 22: Cho trước tình huống:",
+            "\"Mỗi ngày, người dùng để lại hàng triệu đánh giá trên các kho ứng dụng, gửi hàng nghìn support tickets, và thảo luận sôi nổi trên mạng xã hội về sản phẩm của bạn. Đây là nguồn tài nguyên dữ liệu giàu giá trị để khám phá yêu cầu – nhưng là nguồn tài nguyên chưa được khai phá, vì dữ liệu quá lớn và phi cấu trúc để con người có thể đọc và phân tích thủ công.\""
+        ],
+        "correctAnswers": [
+            0,
+            1
+        ]
+    },
+    {
+        "id": 22,
+        "type": "multiple",
+        "question": "Trong bối cảnh RE, NLP (Natural Language Processing – NLP) có thể giải quyết tình huống này như thế nào? Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+            "A. Phân loại yêu cầu: NLP có thể tự động gắn nhãn cho mỗi phản hồi theo loại (functional, performance, usability, security...) – tương tự như phân loại FURPS+",
+            "B. Phát hiện mẫu hình (pattern detection): Khi 500 người dùng cùng phàn nàn về cùng một vấn đề nhưng bằng những cách diễn đạt khác nhau, NLP có thể nhóm chúng lại và cảnh báo: \"Có một cụm phàn nàn lớn về tốc độ tải trang trong 2 tuần gần đây.\"",
+            "C. Trích xuất yêu cầu tiềm năng: Từ hàng nghìn app reviews, NLP có thể tự động xác định những câu có chứa \"feature request\" (\"Tôi ước gì app có...\", \"Sẽ tốt hơn nếu...\") hoặc \"bug report\" (\"App bị crash khi...\", \"Không thể đăng nhập được...\").",
+            "D. KHÔNG/KHÓ theo dõi sự thoái hóa theo thời gian: Có phải người dùng đang ngày càng từ chối sử dụng một tính năng đã cũ? Hay một tính năng phát triển gần đây có thể bị loại trong phát hành tiếp theo? NLP thường phát hiện như xu hướng và đưa ra quyết định hành động không đáng tin cậy, độ chính xác < 10%."
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            2
+        ]
+    }
+]
