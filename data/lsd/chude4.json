@@ -1,47 +1,880 @@
 [
     {
-        "id": 401,
+        "id": 1,
         "type": "single",
-        "question": "Câu 1: Đại hội đại biểu toàn quốc lần thứ mấy của Đảng (12/1986) đã đề ra đường lối đổi mới toàn diện đất nước?",
+        "question": "Câu 1: Sau 1954, Cương lĩnh của Trung ương Đảng đã xác định chủ trương chuyển miền Bắc sang giai đoạn mới khi:",
         "options": [
-            "A. Đại hội VI",
-            "B. Đại hội V",
-            "C. Đại hội VII",
-            "D. Đại hội VIII"
+            "A. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+            "B. Kết thúc cách mạng dân chủ tư sản, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+            "C. Kết thúc cuộc cách mạng xã hội chủ nghĩa, mở đầu cuộc cách mạng dân tộc dân chủ nhân dân",
+            "D. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cách mạng dân chủ tư sản"
         ],
         "correctAnswers": [
             0
         ],
-        "explanation": "Đại hội VI (12/1986) của Đảng đã khởi xướng đường lối đổi mới toàn diện, nhìn thẳng vào sự thật, đánh giá đúng sự thật và nói rõ sự thật."
+        "explanation": "Sau năm 1954, miền Bắc hoàn toàn giải phóng, kết thúc cuộc cách mạng dân tộc dân chủ nhân dân và chuyển sang giai đoạn mở đầu cuộc cách mạng xã hội chủ nghĩa."
     },
     {
-        "id": 402,
+        "id": 2,
         "type": "single",
-        "question": "Câu 2: Ba chương trình kinh tế lớn được Đại hội VI (12/1986) của Đảng xác định tập trung thực hiện là:",
+        "question": "Câu 2: Sau ngày hiệp định Giơnevơ (7/1954) được ký kết, đặc điểm lớn nhất của cách mạng Việt Nam là:",
         "options": [
-            "A. Lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu",
-            "B. Công nghiệp nặng, khai khoáng và dầu khí",
-            "C. Cơ khí hóa, điện khí hóa và thủy lợi hóa",
-            "D. Giao thông vận tải, bưu chính và viễn thông"
+            "A. Cả nước tiến lên con đường chủ nghĩa xã hội",
+            "B. Miền Nam đi theo con đường chủ nghĩa xã hội",
+            "C. Miền Bắc bị đế quốc Mỹ xâm lược",
+            "D. Đất nước bị chia cắt làm hai miền, có hai chế độ chính trị khác nhau"
         ],
         "correctAnswers": [
-            0
+            3
         ],
-        "explanation": "Đại hội VI xác định nhiệm vụ trước mắt là tập trung vào 3 chương trình kinh tế lớn: Lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu."
+        "explanation": "Sau Hiệp định Giơnevơ (7/1954), đặc điểm lớn nhất và độc đáo nhất của cách mạng Việt Nam là đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị - xã hội khác nhau."
     },
     {
-        "id": 403,
+        "id": 3,
         "type": "single",
-        "question": "Câu 3: 'Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội' được Đảng thông qua lần đầu tiên tại Đại hội nào?",
+        "question": "Câu 3: Mặt trận dân tộc giải phóng miền Nam Việt Nam ra đời khi nào?",
         "options": [
-            "A. Đại hội VII (1991)",
-            "B. Đại hội VI (1986)",
-            "C. Đại hội VIII (1996)",
-            "D. Đại hội IX (2001)"
+            "A. 1965",
+            "B. 1945",
+            "C. 1954",
+            "D. 1960"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 tại xã Tân Lập, huyện Châu Thành (nay thuộc tỉnh Tây Ninh), sau thắng lợi của phong trào Đồng Khởi."
+    },
+    {
+        "id": 4,
+        "type": "single",
+        "question": "Câu 4: Hiệp định Giơnevơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương đã quy định:",
+        "options": [
+            "A. Pháp công nhận sự tồn tại của nhà nước phong kiến Việt Nam, chế độ phong kiến mới do vua Bảo Đại là người đứng đầu",
+            "B. Pháp công nhận Việt Nam, Lào, Campuchia là 3 nước tự do và cam kết ko can thiệp vào công việc của các nước này",
+            "C. Nước Mỹ thay chân nước Pháp tiếp quản miền Nam Việt Nam, xây dựng chế độ mới ở miền Nam Việt Nam",
+            "D. Pháp và các nước tham dự Hội nghị cam kết tôn trọng các quyền cơ bản của Việt Nam, Lào và Campuchia là độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào nội bộ của các nước đó"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Hiệp định Giơnevơ (21/7/1954) quy định các nước tham dự Hội nghị cam kết tôn trọng các quyền dân tộc cơ bản của Việt Nam, Lào, Campuchia là độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của các nước đó."
+    },
+    {
+        "id": 5,
+        "type": "single",
+        "question": "Câu 5: Đại hội đại biểu toàn quốc lần thứ III (9/1960) của Đảng Cộng sản đã đưa ra đường lối chiến lược chung của cách mạng cả nước là:",
+        "options": [
+            "A. Tiến hành đồng thời và kết hợp chặt chẽ hai chiến lược cách mạng: Cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+            "B. Cách mạng tư sản dân quyền và thổ địa cách mạng",
+            "C. Tiến hành ba cuộc cách mạng: Cách mạng về quan hệ sản xuất, cách mạng khoa học kỹ thuật và cách mạng về tư tưởng văn hóa",
+            "D. Cách mạng dân tộc dân chủ nhân dân"
         ],
         "correctAnswers": [
             0
         ],
-        "explanation": "Cương lĩnh 1991 được thông qua tại Đại hội VII của Đảng, xác định mô hình và phương hướng đi lên CNXH ở Việt Nam."
+        "explanation": "Đại hội III (9/1960) xác định đường lối chung là tiến hành đồng thời và kết hợp chặt chẽ hai chiến lược cách mạng khác nhau ở hai miền: cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam."
+    },
+    {
+        "id": 6,
+        "type": "single",
+        "question": "Câu 6: Năm 1960, Đại hội đại biểu toàn quốc lần thứ III của Đảng đã xác định mục tiêu trước mắt của cả nước là:",
+        "options": [
+            "A. Giải phóng miền Nam, hòa bình, thống nhất Tổ quốc",
+            "B. Giải phóng miền Bắc, hòa bình, thống nhất Tổ quốc",
+            "C. Giải phóng hai miền Nam – Bắc",
+            "D. Xây dựng chủ nghĩa xã hội ở miền Nam"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đại hội III (9/1960) xác định nhiệm vụ chung của cả nước là thực hiện hòa bình, thống nhất Tổ quốc, giải phóng miền Nam, hoàn thành độc lập và dân chủ trong cả nước."
+    },
+    {
+        "id": 7,
+        "type": "single",
+        "question": "Câu 7: Sự kiện chiến lược “Vịnh Bắc Bộ” ngày 5/8/1964 của đế quốc Mỹ nhằm mục đích gì?",
+        "options": [
+            "A. Lấy cớ dùng hải quân và không quân đánh phá miền Bắc Việt Nam, thực hiện chiến tranh phá hoại lần thứ nhất",
+            "B. Đánh phá vào miền Trung của Việt Nam",
+            "C. Đánh phá phong trào cách mạng ở miền Nam Việt Nam",
+            "D. Đánh vào bệnh viện Bạch Mai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Mỹ dựng lên sự kiện Vịnh Bắc Bộ (8/1964) để lấy cớ mở cuộc chiến tranh phá hoại bằng không quân và hải quân lần thứ nhất đối với miền Bắc Việt Nam."
+    },
+    {
+        "id": 8,
+        "type": "single",
+        "question": "Câu 8: Câu nói: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa, Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập tự do” được Chủ tịch Hồ Chí Minh nói trong bài viết nào?",
+        "options": [
+            "A. Bản Di chúc của Chủ tịch Hồ Chí Minh",
+            "B. Thư chúc Tết (1/1/1969)",
+            "C. Lời kêu gọi kháng chiến chống Mỹ (17/7/1966)",
+            "D. Lời kêu gọi toàn quốc kháng chiến (19/12/1946)"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Câu nói bất hủ “Không có gì quý hơn độc lập, tự do” được Chủ tịch Hồ Chí Minh nêu ra trong Lời kêu gọi đồng bào và chiến sĩ cả nước ngày 17/7/1966."
+    },
+    {
+        "id": 9,
+        "type": "single",
+        "question": "Câu 9: Khẩu hiệu “Thóc không thiếu một cân, quân không thiếu một người” dùng để chỉ hoạt động nào sau đây:",
+        "options": [
+            "A. Sự gian khổ của miền Bắc khi chống lại chiến tranh phá hoại của đế quốc Mỹ",
+            "B. Sự chi viện của miền Nam cho miền Bắc chống chiến tranh phá hoại của đế quốc Mỹ",
+            "C. Miền Bắc chống phá thực dân Pháp xâm lược",
+            "D. Sự chi viện của hậu phương miền Bắc đối với tiền tuyến miền Nam trong những năm kháng chiến chống Mỹ"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Khẩu hiệu “Thóc không thiếu một cân, quân không thiếu một người” thể hiện tinh thần chi viện toàn diện sức người, sức của của hậu phương lớn miền Bắc cho tiền tuyến lớn miền Nam."
+    },
+    {
+        "id": 10,
+        "type": "single",
+        "question": "Câu 10: Đế quốc Mỹ buộc phải chấm dứt không điều kiện đánh phá miền Bắc bằng không quân và hải quân vào thời gian nào?",
+        "options": [
+            "A. 1966",
+            "B. 1965",
+            "C. 1967",
+            "D. 1968"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Sau thắng lợi của quân dân hai miền trong năm 1968, ngày 1/11/1968, Mỹ buộc phải tuyên bố chấm dứt không điều kiện việc ném bom, bắn phá miền Bắc Việt Nam."
+    },
+    {
+        "id": 11,
+        "type": "single",
+        "question": "Câu 11: Khẩu hiệu: “Thần tốc, thần tốc hơn nữa, táo bạo táo bạo hơn nữa, tranh thủ từng giờ, từng phút xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng” xuất hiện trong chiến dịch nào?",
+        "options": [
+            "A. Chiến dịch Huế - Đà Nẵng",
+            "B. Chiến dịch Hồ Chí Minh",
+            "C. Chiến dịch Tây Nguyên",
+            "D. Chiến dịch Điện Biên Phủ"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Mệnh lệnh lịch sử của Đại tướng Võ Nguyên Giáp ngày 7/4/1975 được ban hành trong quá trình chuẩn bị và mở màn Chiến dịch Hồ Chí Minh lịch sử."
+    },
+    {
+        "id": 12,
+        "type": "single",
+        "question": "Câu 12: Chiến dịch nào là chiến dịch mở đầu cho cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
+        "options": [
+            "A. Chiến dịch Huế - Đà Nẵng",
+            "B. Chiến dịch Hồ Chí Minh",
+            "C. Chiến dịch Tây Nguyên",
+            "D. Chiến dịch Điện Biên Phủ"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Chiến dịch Tây Nguyên (mở đầu bằng trận then chốt đánh Buôn Ma Thuột ngày 10/3/1975) là chiến dịch mở màn cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975."
+    },
+    {
+        "id": 13,
+        "type": "single",
+        "question": "Câu 13: Vì sao nói thắng lợi của phong trào “Đồng Khởi” (1960) là bước nhảy vọt có ý nghĩa lịch sử của cách mạng miền Nam?",
+        "options": [
+            "A. Vì đã làm lung lay tận gốc chính quyền của Việt Nam Cộng hòa",
+            "B. Vì đã chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
+            "C. Vì đã đánh dấu sự thất bại hoàn toàn của đế quốc Mỹ ở miền Nam Việt Nam",
+            "D. Vì đã đánh bại âm mưu xâm lược của đế quốc Mỹ"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Thắng lợi của phong trào Đồng Khởi (1959 - 1960) đánh dấu bước nhảy vọt có ý nghĩa lịch sử, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+    },
+    {
+        "id": 14,
+        "type": "single",
+        "question": "Câu 14: Bài học kinh nghiệm lãnh đạo nào của Đảng trong thời kỳ 1954-1975 có thể vận dụng trong giai đoạn hiện nay?",
+        "options": [
+            "A. Giương cao ngọn cờ độc lập dân tộc và thực hiện xây dựng hai miền Nam Bắc với các chế độ khác nhau",
+            "B. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+            "C. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội nhằm phát huy sức mạnh toàn dân đánh Mỹ, cả nước đánh Mỹ",
+            "D. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Bài học lớn hàng đầu của thời kỳ 1954 - 1975 là giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội để huy động sức mạnh toàn dân tộc kết hợp sức mạnh thời đại."
+    },
+    {
+        "id": 15,
+        "type": "single",
+        "question": "Câu 15: Chọn câu trả lời đúng và đầy đủ nhất: Bài học kinh nghiệm của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đối với cách mạng Việt Nam hiện nay là:",
+        "options": [
+            "A. Hết sức coi trọng công tác xây dựng Đảng, xây dựng lực lượng cách mạng ở miền Nam và lực lượng chiến đấu trong cả nước",
+            "B. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc",
+            "C. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+            "D. Coi trọng công tác xây dựng Đảng ở từng miền Bắc – Trung - Nam"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Trong tổng kết cuộc kháng chiến chống Mỹ và Đại thắng mùa Xuân 1975, bài học quan trọng là hết sức coi trọng công tác xây dựng Đảng và xây dựng lực lượng cách mạng vững mạnh trong cả nước."
+    },
+    {
+        "id": 16,
+        "type": "single",
+        "question": "Câu 16: Sau 7/1954 Đảng ta xác định kẻ thù trực tiếp của nhân dân Việt Nam là:",
+        "options": [
+            "A. Chế độ Thực dân phong kiến",
+            "B. Thực dân Pháp",
+            "C. Phát xít Nhật",
+            "D. Đế quốc Mỹ"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Sau tháng 7/1954, đế quốc Mỹ hất cẳng Pháp và trực tiếp can thiệp sâu vào miền Nam, trở thành kẻ thù trực tiếp của nhân dân Việt Nam."
+    },
+    {
+        "id": 17,
+        "type": "single",
+        "question": "Câu 17: Sau 1954 Đế quốc Mỹ với âm mưu biến miền Nam Việt Nam thành:",
+        "options": [
+            "A. Thành trì của chủ nghĩa xã hội",
+            "B. Tay sai của thực dân Pháp",
+            "C. Thuộc địa kiểu mới của đế quốc Mỹ",
+            "D. Căn cứ địa cách mạng của Pháp"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Âm mưu chiến lược của đế quốc Mỹ sau năm 1954 là chia cắt lâu dài Việt Nam, biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ ở Đông Nam Á."
+    },
+    {
+        "id": 18,
+        "type": "single",
+        "question": "Câu 18: Ai là người soạn thảo: “Đề cương đường lối cách mạng Việt Nam ở miền Nam” (8/1956)?",
+        "options": [
+            "A. Phạm Hùng",
+            "B. Lê Duẩn",
+            "C. Phạm Văn Đồng",
+            "D. Trường Chinh"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Tháng 8/1956, đồng chí Lê Duẩn (khi đó là Bí thư Xứ ủy Nam Bộ) đã soạn thảo bản “Đề cương đường lối cách mạng Việt Nam ở miền Nam”."
+    },
+    {
+        "id": 19,
+        "type": "single",
+        "question": "Câu 19: Đảng Cộng sản phát động cuộc kháng chiến chống đế quốc Mỹ trên phạm vi toàn quốc bắt đầu từ năm nào?",
+        "options": [
+            "A. 1968",
+            "B. 1973",
+            "C. 1970",
+            "D. 1965"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Năm 1965, trước việc Mỹ ồ ạt đưa quân viễn chinh vào miền Nam và leo thang đánh phá miền Bắc, Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) đã phát động cuộc kháng chiến chống Mỹ, cứu nước trên phạm vi cả nước."
+    },
+    {
+        "id": 20,
+        "type": "single",
+        "question": "Câu 20: Đường lối Cách mạng xã hội chủ nghĩa ở miền Bắc được thông qua tại Đại hội Đảng lần thứ mấy?",
+        "options": [
+            "A. Đại hội đại biểu toàn quốc lần thứ V (3/1982)",
+            "B. Đại hội đại biểu toàn quốc lần thứ III (9/1960)",
+            "C. Đại hội đại biểu toàn quốc lần thứ IV (12/1976)",
+            "D. Đại hội đại biểu toàn quốc lần thứ II (2/1951)"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) đã thông qua đường lối chung của cách mạng cả nước và đường lối cách mạng XHCN ở miền Bắc."
+    },
+    {
+        "id": 21,
+        "type": "single",
+        "question": "Câu 21: Đế quốc Mỹ đã quyết định đưa quân viễn chinh Mỹ và quân các nước đồng minh vào chiến trường miền Nam trong chiến lược chiến tranh nào?",
+        "options": [
+            "A. Chiến lược chiến tranh đơn phương",
+            "B. Chiến lược Việt Nam hóa chiến tranh",
+            "C. Chiến lược chiến tranh đặc biệt",
+            "D. Chiến lược chiến tranh cục bộ"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Từ giữa năm 1965, Mỹ chuyển sang chiến lược “Chiến tranh cục bộ”, ồ ạt đưa quân viễn chinh Mỹ và quân các nước đồng minh vào trực tiếp tham chiến ở miền Nam."
+    },
+    {
+        "id": 22,
+        "type": "single",
+        "question": "Câu 22: Quân dân miền Bắc đã đập tan cuộc tập kích chiến lược bằng B52 trên bầu trời Hà Nội tạo nên trận “Điện Biên Phủ trên không” vào thời gian nào?",
+        "options": [
+            "A. 1970",
+            "B. 1971",
+            "C. 1972",
+            "D. 1973"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Trong 12 ngày đêm cuối tháng 12/1972 (18–29/12/1972), quân dân miền Bắc đã đập tan cuộc tập kích chiến lược đường không bằng B-52 của Mỹ, làm nên chiến thắng “Điện Biên Phủ trên không”."
+    },
+    {
+        "id": 23,
+        "type": "single",
+        "question": "Câu 23: Cuộc kháng chiến nào của Việt Nam đã làm thất bại âm mưu và thủ đoạn của chủ nghĩa đế quốc tiến công vào chủ nghĩa xã hội và cách mạng thế giới?",
+        "options": [
+            "A. Kháng chiến chống Mỹ",
+            "B. Kháng chiến chống thực dân Pháp",
+            "C. Kháng chiến chống phát xít Nhật",
+            "D. Kháng chiến chống quân Nguyên – Mông"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) đã làm thất bại âm mưu tiến công của chủ nghĩa đế quốc vào hệ thống XHCN và phong trào cách mạng thế giới."
+    },
+    {
+        "id": 24,
+        "type": "single",
+        "question": "Câu 24: Thắng lợi nào của cách mạng Việt Nam đã mở ra kỷ nguyên mới cho dân tộc: kỷ nguyên cả nước hòa bình, thống nhất, cùng đi lên chủ nghĩa xã hội?",
+        "options": [
+            "A. Chiến dịch Điện Biên Phủ 1954",
+            "B. Tổng tiến công và nổi dậy mùa xuân 1975",
+            "C. Thắng lợi cách mạng Tháng Tám 1945",
+            "D. Chiến tranh cục bộ năm 1968"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Đại thắng mùa Xuân năm 1975 đã kết thúc vẻ vang cuộc kháng chiến chống Mỹ, cứu nước, mở ra kỷ nguyên cả nước hòa bình, độc lập, thống nhất, cùng đi lên chủ nghĩa xã hội."
+    },
+    {
+        "id": 25,
+        "type": "single",
+        "question": "Câu 25: Hiệp định Pari về chấm dứt chiến tranh lập lại hòa bình ở Việt Nam được ký khi nào?",
+        "options": [
+            "A. 1973",
+            "B. 1972",
+            "C. 1974",
+            "D. 1971"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký kết chính thức ngày 27/1/1973."
+    },
+    {
+        "id": 26,
+        "type": "single",
+        "question": "Câu 26: Lá cờ chiến thắng đã được cắm trên Dinh Độc Lập vào ngày tháng năm nào?",
+        "options": [
+            "A. 30/4/1975",
+            "B. 1/5/1975",
+            "C. 1/6/1975",
+            "D. 2/9/1975"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "11 giờ 30 phút ngày 30/4/1975, lá cờ của Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam tung bay trên nóc Dinh Độc Lập, đánh dấu Chiến dịch Hồ Chí Minh toàn thắng."
+    },
+    {
+        "id": 27,
+        "type": "single",
+        "question": "Câu 27: Miền Bắc được lập lại hòa bình sau sự kiện nào?",
+        "options": [
+            "A. Hiệp định Pari được kí kết (27/1/1973)",
+            "B. “Điện biên phủ trên không” (12/1972)",
+            "C. “Tổng tiến công nổi dậy tết Mậu Thân (31/1/1968)",
+            "D. Giải phóng hoàn toàn miền Nam thống nhất đất nước (30/4/1975)"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Hiệp định Paris (27/1/1973) buộc Mỹ phải rút hết quân viễn chinh khỏi miền Nam và chấm dứt mọi hoạt động chiến tranh đối với miền Bắc, miền Bắc hoàn toàn lập lại hòa bình."
+    },
+    {
+        "id": 28,
+        "type": "multiple",
+        "question": "Câu 28: Sau ngày Hiệp định Giơnevơ được ký kết (7/1954) tình hình đất nước ta là: (Chọn 02 đáp án đúng)",
+        "options": [
+            "A. Cả nước được hoàn thống nhất và độc lập",
+            "B. Miền Nam trở thành thuộc địa kiểu mới của đế quốc Mỹ",
+            "C. Miền Bắc phát triển theo chế độ tư bản chủ nghĩa",
+            "D. Miền Bắc được hoàn toàn giải phóng phát triển theo con đường xã hội chủ nghĩa"
+        ],
+        "correctAnswers": [
+            1,
+            3
+        ],
+        "explanation": "Sau Hiệp định Giơnevơ (7/1954), miền Bắc được hoàn toàn giải phóng và bước vào thời kỳ quá độ lên CNXH; trong khi đó miền Nam bị Mỹ - Diệm biến thành thuộc địa kiểu mới."
+    },
+    {
+        "id": 29,
+        "type": "multiple",
+        "question": "Câu 29: Những thuận lợi trong nước sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+        "options": [
+            "A. Nhân dân cả nước có ý chí độc lập thống nhất đất nước",
+            "B. Kinh tế miền Bắc nghèo nàn lạc hậu",
+            "C. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+            "D. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau"
+        ],
+        "correctAnswers": [
+            0,
+            2
+        ],
+        "explanation": "Thuận lợi trong nước sau năm 1954 là miền Bắc hoàn toàn giải phóng, trở thành căn cứ địa hậu phương lớn cho cả nước, và nhân dân cả nước có ý chí kiên cường đấu tranh giành độc lập, thống nhất."
+    },
+    {
+        "id": 30,
+        "type": "multiple",
+        "question": "Câu 30: Những khó khăn trong nước sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+        "options": [
+            "A. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau",
+            "B. Đất nước thống nhất, hoàn toàn độc lập",
+            "C. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+            "D. Đế quốc Mỹ trở thành kẻ thù trực tiếp của nhân dân Việt Nam"
+        ],
+        "correctAnswers": [
+            0,
+            3
+        ],
+        "explanation": "Khó khăn cơ bản sau năm 1954 là đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị khác nhau và đế quốc Mỹ trực tiếp can thiệp, trở thành kẻ thù chính của nhân dân ta."
+    },
+    {
+        "id": 31,
+        "type": "multiple",
+        "question": "Câu 31: Chọn 03 đáp án đúng về đường lối chung của cách mạng Việt Nam giai đoạn 1961 - 1965 là:",
+        "options": [
+            "A. Đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc",
+            "B. Thực hiện thống nhất nước nhà, hoàn thành độc lập và dân chủ trong cả nước",
+            "C. Tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+            "D. Xây dựng chủ nghĩa xã hội ở miền Nam, hoàn thành cuộc cách mạng dân chủ nhân dân ở miền Bắc"
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            2
+        ],
+        "explanation": "Đại hội III (9/1960) xác định đường lối chung 1961 - 1965 gồm: đẩy mạnh cách mạng XHCN ở miền Bắc, tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam và thực hiện hòa bình thống nhất nước nhà."
+    },
+    {
+        "id": 321,
+        "type": "true_false",
+        "question": "Câu 32.1: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Phát triển nền kinh tế - xã hội ở miền Nam.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Sau 1954, miền Bắc mới được giải phóng nên nhiệm vụ phục hồi, phát triển kinh tế - xã hội được đặt ra ở miền Bắc."
+    },
+    {
+        "id": 322,
+        "type": "true_false",
+        "question": "Câu 32.2: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Miền Bắc hàn gắn vết thương chiến tranh, phục hồi kinh tế quốc dân, ổn định đời sống nhân dân.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Nghị quyết Bộ Chính trị (9/1954) xác định nhiệm vụ trước mắt của miền Bắc là hàn gắn vết thương chiến tranh, khôi phục kinh tế quốc dân và ổn định đời sống nhân dân."
+    },
+    {
+        "id": 323,
+        "type": "true_false",
+        "question": "Câu 32.3: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Tăng cường và mở rộng hoạt động quan hệ quốc tế.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Đảng chủ trương tăng cường đoàn kết và mở rộng quan hệ quốc tế nhằm tranh thủ sự ủng hộ của bạn bè thế giới."
+    },
+    {
+        "id": 324,
+        "type": "true_false",
+        "question": "Câu 32.4: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Đưa miền Nam tiến hành xây dựng chủ nghĩa xã hội.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Sau 1954, miền Nam còn dưới ách thống trị của Mỹ - Diệm nên nhiệm vụ là đấu tranh giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân."
+    },
+    {
+        "id": 331,
+        "type": "true_false",
+        "question": "Câu 33.1: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Xây dựng chế độ xã hội tư bản chủ nghĩa.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Miền Bắc tiến lên chủ nghĩa xã hội, không đi theo con đường tư bản chủ nghĩa."
+    },
+    {
+        "id": 332,
+        "type": "true_false",
+        "question": "Câu 33.2: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cuộc cách mạng xã hội chủ nghĩa.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Miền Bắc hoàn toàn giải phóng đánh dấu việc kết thúc cách mạng dân tộc dân chủ nhân dân và mở đầu thời kỳ quá độ lên CNXH ở miền Bắc."
+    },
+    {
+        "id": 333,
+        "type": "true_false",
+        "question": "Câu 33.3: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Kết thúc cách mạng xã hội chủ nghĩa, tiến tới cuộc cách mạng dân tộc dân chủ nhân dân.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Đây là nhận định đảo ngược hoàn toàn tiến trình cách mạng ở miền Bắc sau 1954."
+    },
+    {
+        "id": 334,
+        "type": "true_false",
+        "question": "Câu 33.4: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Xây dựng chế độ chủ nghĩa xã hội ở miền Nam.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Năm 1954, miền Nam chưa được giải phóng, nhiệm vụ của miền Nam là cách mạng dân tộc dân chủ nhân dân."
+    },
+    {
+        "id": 341,
+        "type": "true_false",
+        "question": "Câu 34.1: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thực hiện hòa bình, thống nhất nước nhà.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Đại hội III xác định cách mạng ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thống nhất đất nước."
+    },
+    {
+        "id": 342,
+        "type": "true_false",
+        "question": "Câu 34.2: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng xã hội chủ nghĩa ở miền Bắc có nhiệm vụ xây dựng tiềm lực và bảo vệ căn cứ địa của cả nước, hậu thuẫn cho cách mạng miền Nam.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Cách mạng XHCN ở miền Bắc giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và là hậu phương lớn vững chắc cho miền Nam."
+    },
+    {
+        "id": 343,
+        "type": "true_false",
+        "question": "Câu 34.3: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng xã hội chủ nghĩa ở miền Nam, tiến tới thống nhất đất nước.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Miền Nam tiến hành cách mạng dân tộc dân chủ nhân dân, không phải cách mạng XHCN."
+    },
+    {
+        "id": 344,
+        "type": "true_false",
+        "question": "Câu 34.4: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng chủ nghĩa xã hội trên toàn lãnh thổ Việt Nam, hướng tới mục tiêu dân giàu nước mạnh.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Giai đoạn 1961 - 1965 đất nước còn chia cắt, hai miền thực hiện hai chiến lược cách mạng khác nhau."
+    },
+    {
+        "id": 35,
+        "type": "single",
+        "question": "Câu 35: Điền từ còn thiếu vào chỗ trống để hoàn thiện câu nói sau trong Lời kêu gọi của chủ tịch Hồ Chí Minh, ngày 17/7/1966: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn _________”",
+        "options": [
+            "A. Tổ quốc xã hội chủ nghĩa",
+            "B. Con người",
+            "C. Tổ quốc Việt Nam",
+            "D. Độc lập, tự do"
+        ],
+        "correctAnswers": [
+            3
+        ],
+        "explanation": "Trong Lời kêu gọi ngày 17/7/1966, Chủ tịch Hồ Chí Minh khẳng định chân lý bất hủ: “Không có gì quý hơn độc lập, tự do!”."
+    },
+    {
+        "id": 36,
+        "type": "single",
+        "question": "Câu 36: Điền những từ còn thiếu vào chỗ trống để hoàn thiện câu nói trong Thư chúc mừng năm mới (1969) của chủ tịch Hồ Chí Minh: “Vì độc lập, vì tự do, đánh cho Mỹ _________, đánh cho ngụy _________”",
+        "options": [
+            "A. Chết, run",
+            "B. Chạy, sợ",
+            "C. Cút, nhào"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Trong Thư chúc mừng năm mới Xuân Kỷ Dậu (1/1/1969), Chủ tịch Hồ Chí Minh viết: “Vì độc lập, vì tự do, đánh cho Mỹ cút, đánh cho ngụy nhào!”."
+    },
+    {
+        "id": 37,
+        "type": "single",
+        "question": "Câu 37: Trong quá trình chỉ đạo thực tiễn của Đảng Cộng sản cần tránh những biểu hiện nào?",
+        "options": [
+            "A. Tin vào tương lai tươi sáng",
+            "B. Lạc quan vào thành công",
+            "C. Biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội",
+            "D. Tin tưởng vào thành công của cách mạng"
+        ],
+        "correctAnswers": [
+            2
+        ],
+        "explanation": "Trong chỉ đạo thực tiễn, Đảng luôn nhắc nhở phải xuất phát từ thực tế khách quan, tránh tư tưởng nóng vội, chủ quan, duy ý chí."
+    },
+    {
+        "id": 38,
+        "type": "single",
+        "question": "Câu 38: Chủ trương xuyên suốt quá trình lãnh đạo của Đảng Cộng sản Việt Nam trong cuộc kháng chiến chống Mỹ cứu nước và trong giai đoạn hiện nay là:",
+        "options": [
+            "A. Xây dựng chế độ xã hội mới",
+            "B. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội",
+            "C. Giương cao tinh thần đấu tranh chống giặc nội xâm",
+            "D. Xây dựng chính quyền nhân dân"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội là sợi chỉ đỏ xuyên suốt đường lối cách mạng của Đảng từ khi thành lập đến nay."
+    },
+    {
+        "id": 39,
+        "type": "single",
+        "question": "Câu 39: Thắng lợi vĩ đại của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đã kết thúc cuộc cách mạng:",
+        "options": [
+            "A. Cách mạng tư sản trên phạm vi cả nước",
+            "B. Cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước",
+            "C. Cách mạng vô sản trên phạm vi cả nước",
+            "D. Cách mạng xã hội chủ nghĩa trên phạm vi cả nước"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Đại thắng mùa Xuân năm 1975 đã kết thúc thắng lợi cuộc cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước, thống nhất Tổ quốc."
+    },
+    {
+        "id": 40,
+        "type": "multiple",
+        "question": "Câu 40: Đại hội lần thứ III (1960) của Đảng xác định đường lối chiến lược chung của cách mạng Việt Nam trong giai đoạn 1960 - 1965 là: (Chọn 02 đáp án)",
+        "options": [
+            "A. Cách mạng dân tộc dân chủ nhân dân ở miền Bắc",
+            "B. Cách mạng xã hội chủ nghĩa ở miền Nam",
+            "C. Cách mạng xã hội chủ nghĩa ở miền Bắc",
+            "D. Cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+        ],
+        "correctAnswers": [
+            2,
+            3
+        ],
+        "explanation": "Đại hội III (9/1960) đề ra hai chiến lược cách mạng song song: cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam."
+    },
+    {
+        "id": 41,
+        "type": "multiple",
+        "question": "Câu 41: Đại hội III (1960) đã đề ra đường lối chung trong thời kỳ quá độ lên chủ nghĩa xã hội ở miền Bắc là: (Chọn 03 đáp án đúng)",
+        "options": [
+            "A. Đoàn kết toàn dân, phát huy truyền thống yêu nước, lao động cần cù của nhân dân",
+            "B. Xây dựng cuộc sống ấm no, hạnh phúc ở miền Bắc",
+            "C. Đoàn kết với các nước xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc",
+            "D. Phát triển nền kinh tế tư bản chủ nghĩa ở miền Bắc"
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            2
+        ],
+        "explanation": "Đường lối chung thời kỳ quá độ lên CNXH ở miền Bắc gồm: đoàn kết toàn dân, phát huy truyền thống yêu nước và lao động cần cù; đoàn kết với các nước XHCN; đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc lên CNXH, xây dựng cuộc sống ấm no, hạnh phúc."
+    },
+    {
+        "id": 415,
+        "type": "multiple",
+        "question": "Câu 41b: Chọn 03 đáp án đúng về những phong trào thực hiện nghị quyết của Đảng và theo Lời kêu gọi của chủ tịch Hồ Chí Minh giai đoạn 1965 – 1968:",
+        "options": [
+            "A. Phong trào “nhắm thẳng quân thù mà bắn”",
+            "B. Phong trào “Tay cày, tay súng”",
+            "C. Phong trào “Ba sẵn sàng”",
+            "D. Phong trào “Thanh niên làm theo lời Bác”"
+        ],
+        "correctAnswers": [
+            0,
+            1,
+            2
+        ],
+        "explanation": "Trong giai đoạn 1965 - 1968, nhiều phong trào thi đua yêu nước sôi nổi đã được phát động như: “Ba sẵn sàng”, “Tay cày, tay súng”, “Nhắm thẳng quân thù mà bắn”, “Ba đảm đang”, “Tay búa, tay súng”..."
+    },
+    {
+        "id": 421,
+        "type": "true_false",
+        "question": "Câu 42.1: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Bắc là tiền tuyến lớn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Trong kháng chiến chống Mỹ, miền Bắc là hậu phương lớn, còn miền Nam là tiền tuyến lớn."
+    },
+    {
+        "id": 422,
+        "type": "true_false",
+        "question": "Câu 42.2: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Nam là hậu phương lớn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Miền Nam là tiền tuyến lớn trực tiếp chiến đấu chống đế quốc Mỹ xâm lược."
+    },
+    {
+        "id": 423,
+        "type": "true_false",
+        "question": "Câu 42.3: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Nam là tiền tuyến lớn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Miền Nam là tiền tuyến lớn của cả nước trong cuộc kháng chiến chống Mỹ, cứu nước."
+    },
+    {
+        "id": 424,
+        "type": "true_false",
+        "question": "Câu 42.4: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Bắc là hậu phương lớn.",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Miền Bắc là hậu phương lớn, chi viện sức người, sức của cho tiền tuyến miền Nam."
+    },
+    {
+        "id": 431,
+        "type": "true_false",
+        "question": "Câu 43.1: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Quyết tâm đánh thắng giặc Mỹ xâm lược\".",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Nhân dân miền Bắc hăng hái thi đua sản xuất và chiến đấu với tinh thần “Quyết tâm đánh thắng giặc Mỹ xâm lược”."
+    },
+    {
+        "id": 432,
+        "type": "true_false",
+        "question": "Câu 43.2: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Vì chủ nghĩa xã hội\".",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Tinh thần chiến đấu của nhân dân miền Bắc gắn liền với mục tiêu bảo vệ miền Bắc xã hội chủ nghĩa."
+    },
+    {
+        "id": 433,
+        "type": "true_false",
+        "question": "Câu 43.3: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Đấu tranh vì giai cấp công – nông\".",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            1
+        ],
+        "explanation": "Sai. Đây là cuộc kháng chiến mang tính chất toàn dân tộc vì độc lập, tự do và thống nhất đất nước, không chỉ riêng cho một giai cấp."
+    },
+    {
+        "id": 434,
+        "type": "true_false",
+        "question": "Câu 43.4: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Tất cả vì miền Nam ruột thịt\".",
+        "options": [
+            "Đúng",
+            "Sai"
+        ],
+        "correctAnswers": [
+            0
+        ],
+        "explanation": "Đúng. Khẩu hiệu “Tất cả vì miền Nam ruột thịt” thể hiện tình cảm và trách nhiệm chi viện hết lòng của hậu phương miền Bắc."
+    },
+    {
+        "id": 44,
+        "type": "drag_drop",
+        "question": "Câu 44: Kéo thả đáp án đúng vào cột dưới đây: Sau năm 1954 tình hình đất nước Việt Nam có những thuận lợi và khó khăn là:",
+        "pairs": [
+            {
+                "dropZone": "Những thuận lợi của Việt Nam sau 1954",
+                "dragItem": "Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước"
+            },
+            {
+                "dropZone": "Những thuận lợi của Việt Nam sau 1954",
+                "dragItem": "Thế và lực của cách mạng đã lớn mạnh hơn trước sau chín năm kháng chiến"
+            },
+            {
+                "dropZone": "Những khó khăn của Việt Nam sau 1954",
+                "dragItem": "Đất nước chia làm hai miền, có chế độ chính trị khác nhau"
+            },
+            {
+                "dropZone": "Những khó khăn của Việt Nam sau 1954",
+                "dragItem": "Kinh tế miền Bắc nghèo nàn, lạc hậu"
+            }
+        ],
+        "explanation": "Sau năm 1954, thuận lợi là miền Bắc hoàn toàn giải phóng và thế, lực cách mạng đã lớn mạnh; khó khăn là đất nước bị chia cắt làm hai miền và kinh tế miền Bắc nghèo nàn, lạc hậu."
     }
 ]

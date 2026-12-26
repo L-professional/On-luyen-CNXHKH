@@ -1362,978 +1362,2532 @@ window.DATA_LSD = {
     ],
     "3": [
         {
-                "id": 1,
-                "type": "single",
-                "question": "Câu 1: Tình hình nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 được ví như:",
-                "options": [
-                        "A. Trứng nước",
-                        "B. Nước sôi lửa nóng",
-                        "C. Ngàn cân treo sợi tóc",
-                        "D. Nước sôi lửa bỏng"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Sau Cách mạng Tháng Tám năm 1945, nước Việt Nam Dân chủ Cộng hòa đứng trước muôn vàn khó khăn, thử thách nghiêm trọng (giặc đói, giặc dốt, giặc ngoại xâm), vận mệnh đất nước được ví như 'ngàn cân treo sợi tóc'."
-        },
-        {
-                "id": 2,
-                "type": "single",
-                "question": "Câu 2: Chọn câu trả lời đúng và đầy đủ nhất: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh xác định nhiệm vụ trước mắt là:",
-                "options": [
-                        "A. Diệt giặc dốt",
-                        "B. Diệt giặc đói, diệt giặc dốt, diệt giặc ngoại xâm",
-                        "C. Diệt giặc đói",
-                        "D. Diệt giặc ngoại xâm"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Ngày 3/9/1945, trong phiên họp đầu tiên của Chính phủ lâm thời, Chủ tịch Hồ Chí Minh xác định ba nhiệm vụ lớn trước mắt là diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm."
-        },
-        {
-                "id": 3,
-                "type": "single",
-                "question": "Câu 3: Chỉ thị Kháng chiến kiến quốc của Ban chấp hành Trung ương Đảng ra đời năm nào?",
-                "options": [
-                        "A. 1947",
-                        "B. 1946",
-                        "C. 1945",
-                        "D. 1948"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Ngày 25/11/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị Kháng chiến kiến quốc, vạch ra đường lối chiến lược và sách lược của cách mạng Việt Nam sau ngày độc lập."
-        },
-        {
-                "id": 4,
-                "type": "single",
-                "question": "Câu 4: Để củng cố chính quyền, Nhà nước Việt Nam tổ chức cuộc bầu cử toàn quốc lần đầu tiên vào năm nào?",
-                "options": [
-                        "A. 1954",
-                        "B. 1946",
-                        "C. 1945",
-                        "D. 1975"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Ngày 06/01/1946, cuộc Tổng tuyển cử bầu Quốc hội khóa I - cuộc bầu cử toàn quốc đầu tiên trong lịch sử dân tộc Việt Nam đã diễn ra thắng lợi vẻ vang."
-        },
-        {
-                "id": 5,
-                "type": "single",
-                "question": "Câu 5: Những nhiệm vụ trước mắt được Đảng xác định trong bản Chỉ thị kháng chiến kiến quốc ngày 25/11/1945 là:",
-                "options": [
-                        "A. Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống của nhân dân",
-                        "B. Mở lớp học các cấp",
-                        "C. Đánh đuổi quân Tưởng",
-                        "D. Hòa hoãn với thực dân Pháp"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Chỉ thị Kháng chiến kiến quốc xác định 4 nhiệm vụ trước mắt: củng cố chính quyền cách mạng, chống thực dân Pháp xâm lược, bài trừ nội phản và cải thiện đời sống cho nhân dân."
-        },
-        {
-                "id": 6,
-                "type": "single",
-                "question": "Câu 6: Chọn câu trả lời đúng và đầy đủ nhất: Cách mạng Việt Nam giai đoạn từ 1945 -1947 với nội dung cơ bản của đường lối kháng chiến là:",
-                "options": [
-                        "A. Dựa trên sức mạnh toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
-                        "B. Kháng chiến trường kỳ",
-                        "C. Lâu dài, toàn diện",
-                        "D. Kháng chiến toàn dân"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Nội dung cơ bản cốt lõi của đường lối kháng chiến chống thực dân Pháp xâm lược là: toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính."
-        },
-        {
-                "id": 7,
-                "type": "single",
-                "question": "Câu 7: Ai đã được cử làm Tư lệnh kiêm Bí thư Đảng ủy chiến dịch Điện Biên Phủ?",
-                "options": [
-                        "A. Võ Nguyên Giáp",
-                        "B. Phạm Văn Đồng",
-                        "C. Nguyễn Chí Thanh",
-                        "D. Văn Tiến Dũng"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đại tướng Võ Nguyên Giáp được Bộ Chính trị và Chủ tịch Hồ Chí Minh giao trọng trách làm Tổng Tư lệnh kiêm Bí thư Đảng ủy mặt trận Điện Biên Phủ."
-        },
-        {
-                "id": 8,
-                "type": "single",
-                "question": "Câu 8: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định xã hội Việt Nam gồm 3 tính chất, đó là:",
-                "options": [
-                        "A. Phong kiến, dân tộc, dân chủ",
-                        "B. Dân tộc, dân chủ, xã hội chủ nghĩa",
-                        "C. Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến",
-                        "D. Thuộc địa, dân chủ, xã hội chủ nghĩa"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Chính cương Đảng Lao động Việt Nam (Đại hội II, 2/1951) xác định xã hội Việt Nam lúc bấy giờ có ba tính chất: dân chủ nhân dân, một phần thuộc địa và nửa phong kiến."
-        },
-        {
-                "id": 9,
-                "type": "single",
-                "question": "Câu 9: Cuộc chiến đấu mở đầu cho cuộc kháng chiến chống Pháp của quân và dân ta tại Hà Nội diễn ra trong bao nhiêu ngày?",
-                "options": [
-                        "A. 90 ngày đêm",
-                        "B. 12 ngày đêm",
-                        "C. 30 ngày đêm",
-                        "D. 60 ngày đêm"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Cuộc chiến đấu mở đầu toàn quốc kháng chiến ở Thủ đô Hà Nội diễn ra trong 60 ngày đêm (từ 19/12/1946 đến 17/02/1947), hoàn thành xuất sắc nhiệm vụ giam chân địch trong thành phố."
-        },
-        {
-                "id": 10,
-                "type": "single",
-                "question": "Câu 10: Đại hội đại biểu toàn toàn quốc lần thứ II (2/1951), đã thông qua bản Chính cương của Đảng lao động Việt Nam do ai soạn thảo:",
-                "options": [
-                        "A. Trường Chinh",
-                        "B. Võ Nguyên Giáp",
-                        "C. Lê Duẩn",
-                        "D. Chủ tịch Hồ Chí Minh"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Bản Chính cương của Đảng Lao động Việt Nam do Tổng Bí thư Trường Chinh soạn thảo và trình bày tại Đại hội đại biểu toàn quốc lần thứ II (tháng 2/1951)."
-        },
-        {
-                "id": 11,
-                "type": "single",
-                "question": "Câu 11: Cuộc kháng chiến chống Pháp giai đoạn 1951 -1954 nhằm giải quyết mâu thuẫn:",
-                "options": [
-                        "A. Nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược",
-                        "B. Giai cấp công nhân với giai cấp nông dân",
-                        "C. Giai cấp công nhân với giai cấp tư sản",
-                        "D. Nhân dân Việt Nam với giai cấp tư sản"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Mâu thuẫn chủ yếu của xã hội Việt Nam lúc bấy giờ là mâu thuẫn giữa toàn thể nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược và tay sai phản động."
-        },
-        {
-                "id": 12,
-                "type": "single",
-                "question": "Câu 12: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định động lực của cách mạng gồm 4 giai cấp, tầng lớp đó là:",
-                "options": [
-                        "A. Nông dân, tư sản, tiểu tư sản, địa chủ phong kiến",
-                        "B. Công nhân, nông dân, trí thức, địa chủ phong kiến",
-                        "C. Công nhân, trí thức, địa chủ phong kiến, tư sản",
-                        "D. Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Chính cương năm 1951 xác định động lực của cách mạng Việt Nam gồm 4 giai cấp, tầng lớp: công nhân, nông dân, tiểu tư sản và tư sản dân tộc."
-        },
-        {
-                "id": 13,
-                "type": "single",
-                "question": "Câu 13: Miền Bắc bắt đầu tiến lên chủ nghĩa xã hội từ năm bao nhiêu?",
-                "options": [
-                        "A. 1945",
-                        "B. 1986",
-                        "C. 1954",
-                        "D. 1975"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Năm 1954, sau khi cuộc kháng chiến chống Pháp kết thúc thắng lợi với Hiệp định Genève, miền Bắc hoàn toàn giải phóng và bắt đầu bước vào thời kỳ quá độ tiến lên chủ nghĩa xã hội."
-        },
-        {
-                "id": 14,
-                "type": "single",
-                "question": "Câu 14: Trong giai đoạn hiện nay, để bảo vệ thành quả của các cuộc cách mạng, đất nước ta cần đặt dưới sự lãnh đạo của:",
-                "options": [
-                        "A. Nhà nước xã hội chủ nghĩa",
-                        "B. Giai cấp nông dân",
-                        "C. Giai cấp công nhân",
-                        "D. Đảng Cộng sản"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam là nhân tố quyết định mọi thắng lợi của cách mạng và giữ gìn vững chắc thành quả cách mạng của đất nước."
-        },
-        {
-                "id": 15,
-                "type": "single",
-                "question": "Câu 15: Bài học kinh nghiệm nào của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay?",
-                "options": [
-                        "A. Cần có tầng lớp trí thức lãnh đạo cách mạng",
-                        "B. Phải luôn thực hiện kháng chiến trường kỳ",
-                        "C. Đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu",
-                        "D. Cần có giai cấp nông dân lên lãnh đạo"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Đề ra đường lối đúng đắn, sáng tạo, xuất phát từ thực tiễn khách quan của đất nước là bài học có ý nghĩa lịch sử sâu sắc và giá trị hiện thực lâu bền."
-        },
-        {
-                "id": 16,
-                "type": "single",
-                "question": "Câu 16: Một trong những khó khăn, thách thức đối với nước Việt Nam Dân chủ Cộng Hòa sau Cách mạng tháng Tám năm 1945 là:",
-                "options": [
-                        "A. Khoảng 95% dân số mù chữ",
-                        "B. Tình trạng vi phạm pháp luật, vượt biên trái phép diễn ra phổ biến",
-                        "C. Thực dân Pháp quay trở lại xâm lược miền Bắc Việt Nam",
-                        "D. Chủ nghĩa xã hội rơi vào khủng hoảng ở nhiều nước xã hội chủ nghĩa"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Hậu quả của chính sách ngu dân dưới thời thực dân phong kiến đã khiến khoảng 95% dân số Việt Nam mù chữ, làm nảy sinh nạn 'giặc dốt' đe dọa sự phát triển của quốc gia."
-        },
-        {
-                "id": 17,
-                "type": "multiple",
-                "question": "Câu 17: Sau 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách mà Đảng, Chính phủ và chủ tịch Hồ Chí Minh chỉ ra là: (Chọn 2 đáp án đúng)",
-                "options": [
-                        "A. Chống lại phong kiến, phản động",
-                        "B. Chống đế quốc Mỹ",
-                        "C. Chống giặc nội phản",
-                        "D. Chống giặc đói, đẩy lùi nạn đói"
-                ],
-                "correctAnswers": [
-                        2,
-                        3
-                ],
-                "explanation": "Sau ngày 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách được Đảng và Hồ Chủ tịch chỉ ra là chống giặc đói, đẩy lùi nạn đói và chống/bài trừ giặc nội phản bảo vệ chính quyền cách mạng non trẻ."
-        },
-        {
-                "id": 18,
-                "type": "single",
-                "question": "Câu 18: Kẻ thù chính của Cách mạng Việt Nam được xác định trong Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 là:",
-                "options": [
-                        "A. Thực dân Anh xâm lược",
-                        "B. Giặc đói và giặc dốt",
-                        "C. Thực dân Pháp xâm lược",
-                        "D. Tưởng giới thạch và tay sai"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 nêu rõ: Kẻ thù chính của ta lúc này là thực dân Pháp xâm lược, phải tập trung ngọn lửa đấu tranh vào chúng."
-        },
-        {
-                "id": 19,
-                "type": "single",
-                "question": "Câu 19: Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng ra hoạt động công khai và quyết định đổi tên thành:",
-                "options": [
-                        "A. Hội nghiên cứu Chủ nghĩa Mác- Lê nin",
-                        "B. Đảng Cộng sản Việt Nam",
-                        "C. Đảng Cộng sản Đông Dương",
-                        "D. Đảng Lao động Việt Nam"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Đại hội II (2/1951) đã quyết định đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam."
-        },
-        {
-                "id": 20,
-                "type": "single",
-                "question": "Câu 20: Phương châm “Đánh chắc, tiến chắc” và “đánh chắc thắng” xuất hiện trong chiến dịch nào sau đây:",
-                "options": [
-                        "A. Chiến dịch Điện Biên Phủ",
-                        "B. Chiến dịch Hồ Chí Minh",
-                        "C. Chiến dịch Biên giới",
-                        "D. Chiến dịch Việt Bắc"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Trong chiến dịch Điện Biên Phủ (1954), phương châm tác chiến đã được thay đổi từ 'đánh nhanh, thắng nhanh' sang 'đánh chắc, tiến chắc' (đánh chắc thắng)."
-        },
-        {
-                "id": 21,
-                "type": "single",
-                "question": "Câu 21: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định nền tảng của cách mạng là:",
-                "options": [
-                        "A. Giai cấp nông dân, phong kiến và lao động trí óc",
-                        "B. Giai cấp công nhân, giai cấp nông dân, lao động trí óc",
-                        "C. Giai cấp công nhân, tầng lớp trí thức và phong kiến",
-                        "D. Giai cấp nông dân, giai cấp tư sản, lao động trí óc"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Chính cương năm 1951 xác định nền tảng của cách mạng gồm công nhân, nông dân và lao động trí óc."
-        },
-        {
-                "id": 22,
-                "type": "single",
-                "question": "Câu 22: Mục tiêu của cuộc cách mạng Đông Dương năm 1945 là:",
-                "options": [
-                        "A. Dân tộc giải phóng",
-                        "B. Giải phóng dân cày",
-                        "C. Giải phóng giai cấp nông dân",
-                        "D. Xây dựng chủ nghĩa xã hội"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Mục tiêu trực tiếp, cấp bách hàng đầu của cách mạng Đông Dương năm 1945 là giải phóng dân tộc, giành độc lập tự do cho Tổ quốc."
-        },
-        {
-                "id": 23,
-                "type": "single",
-                "question": "Câu 23: Kết quả của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ là:",
-                "options": [
-                        "A. Thành lập nhà nước Việt Nam dân chủ cộng hòa",
-                        "B. Thành lập Đảng Cộng sản Việt Nam",
-                        "C. Giải phóng hoàn toàn miền Nam",
-                        "D. Giải phóng hoàn toàn miền Bắc"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Thắng lợi của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ (1945 - 1954) đã giải phóng hoàn toàn miền Bắc, chấm dứt ách thống trị của thực dân Pháp tại miền Bắc."
-        },
-        {
-                "id": 24,
-                "type": "single",
-                "question": "Câu 24: Nhiệm vụ chính của cách mạng Việt Nam giai đoạn 1951-1954 là đánh đuổi:",
-                "options": [
-                        "A. Giai cấp tư sản",
-                        "B. Bọn phong kiến phản động",
-                        "C. Giai cấp công nhân",
-                        "D. Đế quốc Pháp xâm lược"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Nhiệm vụ trọng tâm hàng đầu của cách mạng giai đoạn 1951 - 1954 là đánh đuổi đế quốc Pháp xâm lược và bọn can thiệp Mỹ, giải phóng dân tộc."
-        },
-        {
-                "id": 25,
-                "type": "single",
-                "question": "Câu 25: Những thuận lợi cơ bản của nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 là:",
-                "options": [
-                        "A. Kinh tế ổn định",
-                        "B. Phong trào cách mạng trong nước phát triển mạnh mẽ",
-                        "C. Việt Nam trở thành quốc gia độc lập tự do",
-                        "D. Hệ thống chính quyền dày dặn kinh nghiệm quản lý"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Thuận lợi cơ bản nhất là Việt Nam đã trở thành quốc gia độc lập, tự do; nhân dân giành được quyền làm chủ đất nước, quyết tâm bảo vệ thành quả cách mạng."
-        },
-        {
-                "id": 26,
-                "type": "single",
-                "question": "Câu 26: Ngay sau khi chiến dịch Điện Biên Phủ kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh ở Đông Dương đã diễn ra tại đâu:",
-                "options": [
-                        "A. Giơnevơ",
-                        "B. New York",
-                        "C. Postdam",
-                        "D. Pari"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Hội nghị Giơnevơ (Genève, Thụy Sĩ) năm 1954 đã khai mạc và ký kết Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương."
-        },
-        {
-                "id": 27,
-                "type": "single",
-                "question": "Câu 27: Bài học kinh nghiệm nào của Đảng trong lãnh đạo khánh chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay",
-                "options": [
-                        "A. Luôn đề cao vai trò lãnh đạo của Nhà nước",
-                        "B. Luôn phát triển giai cấp nông dân đông đảo nhất trong xã hội",
-                        "C. Luôn coi trọng công tác xây dựng, chỉnh đốn Đảng",
-                        "D. Luôn đề cao vai trò lãnh đạo của giai cấp công nhân"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Công tác xây dựng, chỉnh đốn Đảng, nâng cao phẩm chất và năng lực của đội ngũ cán bộ, đảng viên là bài học kinh nghiệm then chốt áp dụng xuyên suốt đến ngày nay."
-        },
-        {
-                "id": 28,
-                "type": "single",
-                "question": "Câu 28: Cuộc cách mạng nào đã đưa Việt Nam bước sang kỷ nguyên mới – Kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
-                "options": [
-                        "A. Cách mạng Xô viết Nghệ Tĩnh",
-                        "B. Cách mạng giải phóng miền Nam",
-                        "C. Cách mạng tháng Tám",
-                        "D. Chiến dịch Điện Biên Phủ"
-                ],
-                "correctAnswers": [
-                        2
-                ],
-                "explanation": "Cách mạng Tháng Tám năm 1945 đã mở ra kỷ nguyên mới trong lịch sử dân tộc: kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội."
-        },
-        {
-                "id": 29,
-                "type": "single",
-                "question": "Câu 29: Vận dụng kiến thức đã được học, em hãy cho biết chiến dịch nào đã đưa cuộc kháng chiến chống thực dân Pháp của nhân dân ta từ thế bị động chuyển sang thế chủ động trên chiến trường:",
-                "options": [
-                        "A. Chiến dịch Việt Bắc",
-                        "B. Chiến dịch Điện Biên Phủ",
-                        "C. Chiến dịch Quang Trung",
-                        "D. Chiến dịch Biên Giới"
-                ],
-                "correctAnswers": [
-                        3
-                ],
-                "explanation": "Chiến dịch Biên giới Thu Đông 1950 thắng lợi đã đưa cuộc kháng chiến của ta chuyển từ thế bị động sang thế chủ động tiến công trên chiến trường chính Bắc Bộ."
-        },
-        {
-                "id": 30,
-                "type": "single",
-                "question": "Câu 30: Hiệp ước Trùng Khánh (Hiệp ước Hoa – Pháp) ký ngày 28/2/1946 có nội dung gì tác động đến cách mạng Việt Nam?",
-                "options": [
-                        "A. Quân Pháp đưa quân đội ra Bắc vĩ tuyến 16 thay thế cho quân Tưởng làm nhiệm vụ giải giáp quân đội Nhật",
-                        "B. Quân Tưởng cho 20.000 quân vào giải giáp quân đội Nhật từ vĩ tuyến 16 trở vào Nam",
-                        "C. Đưa quân đội Pháp vào xâm chiếm Việt Nam",
-                        "D. Quân Tưởng và quân Pháp cùng thực hiện nhiệm vụ giải giáp quân đội Nhật"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Hiệp ước Hoa - Pháp (28/2/1946) cho phép quân Pháp ra miền Bắc thay thế quân Tưởng giải giáp quân đội Nhật, nhằm câu kết cùng bóp chết chính quyền cách mạng Việt Nam."
-        },
-        {
-                "id": 31,
-                "type": "multiple",
-                "question": "Câu 31: Những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
-                "options": [
-                        "A. Đảng Cộng sản Việt Nam trở thành Đảng lãnh đạo cách mạng trên cả nước",
-                        "B. Nền kinh tế Việt Nam phát triển mạnh mẽ",
-                        "C. Việt Nam trở thành quốc gia độc lập, tự do",
-                        "D. Việt Nam đối diện với các giặc đói, giặc dốt và giặc ngoại xâm"
-                ],
-                "correctAnswers": [
-                        0,
-                        2
-                ],
-                "explanation": "Thuận lợi của Việt Nam sau Cách mạng Tháng Tám: Đảng ta trở thành Đảng cầm quyền lãnh đạo cách mạng trên phạm vi cả nước; Việt Nam trở thành một quốc gia độc lập, tự do."
-        },
-        {
-                "id": 32,
-                "type": "multiple",
-                "question": "Câu 32: Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là (chọn 3 phương án đúng nhất):",
-                "options": [
-                        "A. Kháng chiến lâu dài",
-                        "B. Kháng chiến toàn dân",
-                        "C. Kháng chiến kiên chớp nhoáng",
-                        "D. Kháng chiến toàn diện"
-                ],
-                "correctAnswers": [
-                        0,
-                        1,
-                        3
-                ],
-                "explanation": "Đường lối kháng chiến của Đảng xác định phương châm: Kháng chiến toàn dân, Kháng chiến toàn diện, Kháng chiến lâu dài (trường kỳ) và Dựa vào sức mình là chính."
-        },
-        {
-                "id": 33,
-                "type": "multiple",
-                "question": "Câu 33: Những khó khăn của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
-                "options": [
-                        "A. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
-                        "B. Các nước trên thế giới hầu hết công nhận sự tồn tại của Nhà nước Việt Nam dân chủ cộng hòa",
-                        "C. Việt Nam nhận được sự viện trợ và giúp đỡ của bạn bè trên thế giới",
-                        "D. Không có nước nào ủng hộ lập trường độc lập và công nhận pháp lý của Nhà nước Việt Nam dân chủ cộng hòa"
-                ],
-                "correctAnswers": [
-                        0,
-                        3
-                ],
-                "explanation": "Sau Cách mạng Tháng Tám, hệ thống chính quyền cách mạng còn rất non trẻ, thiếu kinh nghiệm, đồng thời chưa có nước nào công nhận địa vị pháp lý hay đặt quan hệ ngoại giao với Nhà nước ta."
-        },
-        {
-                "id": 34,
-                "type": "multiple",
-                "question": "Câu 34: Hãy chọn 02 đáp án đúng về kinh nghiệm nổi bật của Đảng trong lãnh đạo hai năm 1945 – 1946 (chọn 2 phương án đúng nhất):",
-                "options": [
-                        "A. Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần đoàn kết toàn dân",
-                        "B. Ổn định nền văn hóa xã hội chủ nghĩa",
-                        "C. Xây dựng nền kinh tế xã hội chủ nghĩa",
-                        "D. Phát triển thực lực cách mạng"
-                ],
-                "correctAnswers": [
-                        0,
-                        3
-                ],
-                "explanation": "Hai năm 1945 - 1946, kinh nghiệm nổi bật của Đảng là phát huy đại đoàn kết toàn dân tộc và tranh thủ từng ngày hòa hoãn để phát triển thực lực cách mạng về mọi mặt."
-        },
-        {
-                "id": 35,
-                "type": "multiple",
-                "question": "Câu 35: Tình hình Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
-                "options": [
-                        "A. Việt Nam trở thành quốc gia độc lập, tự do",
-                        "B. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
-                        "C. Kinh tế phát triển về mọi mặt",
-                        "D. Nền văn hóa xã hội ngày càng ổn định và phát triển"
-                ],
-                "correctAnswers": [
-                        0,
-                        1
-                ],
-                "explanation": "Sau Cách mạng Tháng Tám năm 1945, Việt Nam đã trở thành quốc gia độc lập, tự do nhưng chính quyền cách mạng mới thiết lập còn rất non trẻ, thiếu thốn về nhiều mặt."
-        },
-        {
-                "id": 36,
-                "type": "multiple",
-                "question": "Câu 36: Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn diện là (chọn 2 phương án đúng nhất):",
-                "options": [
-                        "A. Đánh địch trên mọi mặt trận",
-                        "B. Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất, tinh thần trong nhân dân phục vụ kháng chiến",
-                        "C. Tập trung đánh địch trên mặt trận chính trị",
-                        "D. Động viên và đánh địch trên mặt trận ngoại giao"
-                ],
-                "correctAnswers": [
-                        0,
-                        1
-                ],
-                "explanation": "Kháng chiến toàn diện là đánh địch trên tất cả các mặt trận (quân sự, chính trị, kinh tế, văn hóa, ngoại giao) và động viên, phát huy mọi tiềm năng, sức mạnh của toàn dân tộc."
-        },
-        {
-                "id": 371,
-                "type": "true_false",
-                "question": "Câu 37.1: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Khẩn trương xây dựng một xã hội dân giàu nước mạnh, dân chủ, công bằng, văn minh.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Nhiệm vụ trước mắt năm 1945 là diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm."
-        },
-        {
-                "id": 372,
-                "type": "true_false",
-                "question": "Câu 37.2: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Đây là ba nhiệm vụ lớn, cấp bách hàng đầu được Hồ Chủ tịch nêu ra trong phiên họp đầu tiên ngày 3/9/1945."
-        },
-        {
-                "id": 373,
-                "type": "true_false",
-                "question": "Câu 37.3: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Thực hiện xây dựng đất nước theo chủ nghĩa tư bản.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Nước ta đi theo con đường độc lập dân tộc gắn liền với chủ nghĩa xã hội, không theo chủ nghĩa tư bản."
-        },
-        {
-                "id": 374,
-                "type": "true_false",
-                "question": "Câu 37.4: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Tiêu diệt đế quốc Mỹ xâm lược.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Năm 1945 kẻ thù chính xâm lược là thực dân Pháp, chưa phải đế quốc Mỹ."
-        },
-        {
-                "id": 381,
-                "type": "true_false",
-                "question": "Câu 38.1: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Đảng Cộng sản trở thành Đảng cầm quyền lãnh đạo cách mạng trong cả nước.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Cách mạng Tháng Tám thành công đưa Đảng trở thành Đảng cầm quyền lãnh đạo toàn dân."
-        },
-        {
-                "id": 382,
-                "type": "true_false",
-                "question": "Câu 38.2: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Các hủ tục lạc hậu, thói hư, tật xấu, tệ nạn xã hội chưa được khắc phục.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Tồn tại hủ tục lạc hậu, thói hư tật xấu là tàn dư cũ và là khó khăn, không phải thuận lợi."
-        },
-        {
-                "id": 383,
-                "type": "true_false",
-                "question": "Câu 38.3: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Hình thành hệ thống chính quyền cách mạng với bộ máy thống nhất từ cấp trung ương đến cơ sở, ra sức phục vụ lợi ích của Tổ quốc, nhân dân.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Hệ thống chính quyền cách mạng được thành lập thống nhất từ trung ương đến địa phương phục vụ nhân dân."
-        },
-        {
-                "id": 384,
-                "type": "true_false",
-                "question": "Câu 38.4: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Hệ thống chính quyền cách mạng mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Chính quyền non trẻ, thiếu thốn, yếu kém là khó khăn, không phải thuận lợi."
-        },
-        {
-                "id": 391,
-                "type": "true_false",
-                "question": "Câu 39.1: Nội dung đường lối kháng chiến chống thực dân Pháp: Kháng chiến dựa vào sức mình là chính.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Dựa vào sức mình là chính là một trong những nguyên tắc cốt lõi của đường lối kháng chiến."
-        },
-        {
-                "id": 392,
-                "type": "true_false",
-                "question": "Câu 39.2: Nội dung đường lối kháng chiến chống thực dân Pháp: Chỉ tiến hành kháng chiến trên lĩnh vực văn hóa.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Kháng chiến phải tiến hành toàn diện trên tất cả các lĩnh vực: quân sự, chính trị, kinh tế, văn hóa, ngoại giao."
-        },
-        {
-                "id": 393,
-                "type": "true_false",
-                "question": "Câu 39.3: Nội dung đường lối kháng chiến chống thực dân Pháp: Kêu gọi tất cả các giai cấp tham gia vào cuộc kháng chiến.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Thực hiện kháng chiến toàn dân, hiệu triệu mọi giai tầng, 'bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ'."
-        },
-        {
-                "id": 394,
-                "type": "true_false",
-                "question": "Câu 39.4: Nội dung đường lối kháng chiến chống thực dân Pháp: Tiến hành kháng chiến toàn dân, toàn diện lâu dài.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Đường lối kháng chiến xác định: toàn dân, toàn diện, trường kỳ (lâu dài) và tự lực cánh sinh."
-        },
-        {
-                "id": 401,
-                "type": "true_false",
-                "question": "Câu 40.1: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Xóa bỏ cơ chế tập trung quan liêu, bao cấp.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Xóa bỏ cơ chế tập trung quan liêu bao cấp là chủ trương trong công cuộc Đổi mới từ năm 1986."
-        },
-        {
-                "id": 402,
-                "type": "true_false",
-                "question": "Câu 40.2: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Khẩn trương xây dựng, củng cố chính quyền cách mạng.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Củng cố chính quyền cách mạng là nhiệm vụ hàng đầu trong 4 nhiệm vụ trước mắt của Chỉ thị."
-        },
-        {
-                "id": 403,
-                "type": "true_false",
-                "question": "Câu 40.3: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Chống giặc đói, đẩy lùi nạn đói là nhiệm vụ lớn, quan trọng, cấp bách lúc bấy giờ.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Giải quyết nạn đói, cải thiện đời sống nhân dân là nhiệm vụ cấp bách sống còn lúc bấy giờ."
-        },
-        {
-                "id": 404,
-                "type": "true_false",
-                "question": "Câu 40.4: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Củng cố và xây dựng Nhà nước phong kiến.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Cách mạng đã xóa bỏ chế độ phong kiến, xây dựng Nhà nước Việt Nam Dân chủ Cộng hòa."
-        },
-        {
-                "id": 411,
-                "type": "true_false",
-                "question": "Câu 41.1: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Đánh đổ thực dân Pháp xâm lược, giành nền độc lập, tự do, thống nhất hoàn toàn.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Mục tiêu hàng đầu là đánh đổ thực dân Pháp xâm lược, bảo vệ nền độc lập, tự do, thống nhất đất nước."
-        },
-        {
-                "id": 412,
-                "type": "true_false",
-                "question": "Câu 41.2: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Vì nền tự do dân chủ và góp phần bảo vệ hòa bình thế giới.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        0
-                ],
-                "explanation": "Đúng. Cuộc kháng chiến chính nghĩa của nhân dân ta vì độc lập tự do dân chủ và đóng góp vào hòa bình thế giới."
-        },
-        {
-                "id": 413,
-                "type": "true_false",
-                "question": "Câu 41.3: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Xây dựng chế độ Tư bản chủ nghĩa.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Mục tiêu của cách mạng Việt Nam không phải là xây dựng chế độ tư bản chủ nghĩa."
-        },
-        {
-                "id": 414,
-                "type": "true_false",
-                "question": "Câu 41.4: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Xây dựng nền kinh tế xã hội chủ nghĩa.",
-                "options": [
-                        "Đúng",
-                        "Sai"
-                ],
-                "correctAnswers": [
-                        1
-                ],
-                "explanation": "Sai. Giai đoạn 1945-1946 tập trung kháng chiến kiến quốc, giữ vững chính quyền, chưa đặt ra xây dựng nền kinh tế XHCN."
-        },
-        {
-                "id": 42,
-                "type": "drag_drop",
-                "question": "Câu 42: Kéo thả các nội dung sau đây vào cột phương châm kháng chiến tương ứng:",
-                "pairs": [
-                        {
-                                "dropZone": "Kháng chiến lâu dài",
-                                "dragItem": "Tranh thủ chớp thời cơ thúc đẩy cuộc kháng chiến có bước nhảy vọt về chất"
-                        },
-                        {
-                                "dropZone": "Kháng chiến lâu dài",
-                                "dragItem": "Lấy thời gian là lực lượng vật chất chuyển hóa yếu thành mạnh"
-                        },
-                        {
-                                "dropZone": "Kháng chiến toàn dân",
-                                "dragItem": "Động viên toàn dân tích cực tham gia kháng chiến"
-                        },
-                        {
-                                "dropZone": "Kháng chiến toàn dân",
-                                "dragItem": "Đem toàn bộ sức dân, tài dân, lực dân"
-                        }
-                ],
-                "explanation": "Kháng chiến lâu dài là lấy thời gian để chuyển hóa lực lượng từ yếu thành mạnh, chớp thời cơ tạo bước nhảy vọt về chất. Kháng chiến toàn dân là đem toàn bộ sức dân, tài dân, lực dân và động viên toàn dân tích cực tham gia kháng chiến."
-        },
-        {
-                "id": 43,
-                "type": "drag_drop",
-                "question": "Câu 43: Kéo thả các nội dung sau đây vào cột phương châm kháng chiến tương ứng:",
-                "pairs": [
-                        {
-                                "dropZone": "Kháng chiến toàn dân",
-                                "dragItem": "Đem toàn bộ sức dân, tài dân, lực dân"
-                        },
-                        {
-                                "dropZone": "Kháng chiến toàn dân",
-                                "dragItem": "Động viên toàn dân tích cực tham gia kháng chiến"
-                        },
-                        {
-                                "dropZone": "Kháng chiến toàn diện",
-                                "dragItem": "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần"
-                        },
-                        {
-                                "dropZone": "Kháng chiến toàn diện",
-                                "dragItem": "Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao"
-                        }
-                ],
-                "explanation": "Kháng chiến toàn dân là đem toàn bộ sức dân, tài dân, lực dân và động viên toàn dân tích cực tham gia kháng chiến. Kháng chiến toàn diện là đánh địch trên mọi lĩnh vực (quân sự, chính trị, kinh tế, văn hóa, ngoại giao...) và huy động mọi tiềm năng, sức mạnh, nguồn lực vật chất, tinh thần của toàn thể dân tộc."
-        },
-        {
-                "id": 44,
-                "type": "drag_drop",
-                "question": "Câu 44: Kéo thả các biện pháp sau đây vào cột nhiệm vụ tương ứng:",
-                "pairs": [
-                        {
-                                "dropZone": "Chống giặc đói, đẩy lùi nạn đói",
-                                "dragItem": "Lập hũ gạo tiết kiệm"
-                        },
-                        {
-                                "dropZone": "Chống giặc đói, đẩy lùi nạn đói",
-                                "dragItem": "Tăng gia sản xuất ngay"
-                        },
-                        {
-                                "dropZone": "Chống giặc dốt, xóa nạn mù chữ",
-                                "dragItem": "Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ"
-                        },
-                        {
-                                "dropZone": "Chống giặc dốt, xóa nạn mù chữ",
-                                "dragItem": "Phát động phong trào bình dân học vụ"
-                        }
-                ],
-                "explanation": "Để chống giặc đói, Đảng và Hồ Chủ tịch phát động: 'Tăng gia sản xuất ngay', lập 'Hũ gạo tiết kiệm'. Để chống giặc dốt: phát động phong trào bình dân học vụ, toàn dân xây dựng nếp sống mới, đời sống văn hóa mới đẩy lùi tệ nạn hủ tục."
-        }
-],
-    "4": [
-        {
-            "id": 401,
+            "id": 1,
             "type": "single",
-            "question": "Câu 1: Đại hội đại biểu toàn quốc lần thứ mấy của Đảng (12/1986) đã đề ra đường lối đổi mới toàn diện đất nước?",
+            "question": "Câu 1: Tình hình nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 được ví như:",
             "options": [
-                "A. Đại hội VI",
-                "B. Đại hội V",
-                "C. Đại hội VII",
-                "D. Đại hội VIII"
+                "A. Trứng nước",
+                "B. Nước sôi lửa nóng",
+                "C. Ngàn cân treo sợi tóc",
+                "D. Nước sôi lửa bỏng"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Sau Cách mạng Tháng Tám năm 1945, nước Việt Nam Dân chủ Cộng hòa đứng trước muôn vàn khó khăn, thử thách nghiêm trọng (giặc đói, giặc dốt, giặc ngoại xâm), vận mệnh đất nước được ví như 'ngàn cân treo sợi tóc'."
+        },
+        {
+            "id": 2,
+            "type": "single",
+            "question": "Câu 2: Chọn câu trả lời đúng và đầy đủ nhất: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh xác định nhiệm vụ trước mắt là:",
+            "options": [
+                "A. Diệt giặc dốt",
+                "B. Diệt giặc đói, diệt giặc dốt, diệt giặc ngoại xâm",
+                "C. Diệt giặc đói",
+                "D. Diệt giặc ngoại xâm"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Ngày 3/9/1945, trong phiên họp đầu tiên của Chính phủ lâm thời, Chủ tịch Hồ Chí Minh xác định ba nhiệm vụ lớn trước mắt là diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm."
+        },
+        {
+            "id": 3,
+            "type": "single",
+            "question": "Câu 3: Chỉ thị Kháng chiến kiến quốc của Ban chấp hành Trung ương Đảng ra đời năm nào?",
+            "options": [
+                "A. 1947",
+                "B. 1946",
+                "C. 1945",
+                "D. 1948"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Ngày 25/11/1945, Ban Thường vụ Trung ương Đảng ra Chỉ thị Kháng chiến kiến quốc, vạch ra đường lối chiến lược và sách lược của cách mạng Việt Nam sau ngày độc lập."
+        },
+        {
+            "id": 4,
+            "type": "single",
+            "question": "Câu 4: Để củng cố chính quyền, Nhà nước Việt Nam tổ chức cuộc bầu cử toàn quốc lần đầu tiên vào năm nào?",
+            "options": [
+                "A. 1954",
+                "B. 1946",
+                "C. 1945",
+                "D. 1975"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Ngày 06/01/1946, cuộc Tổng tuyển cử bầu Quốc hội khóa I - cuộc bầu cử toàn quốc đầu tiên trong lịch sử dân tộc Việt Nam đã diễn ra thắng lợi vẻ vang."
+        },
+        {
+            "id": 5,
+            "type": "single",
+            "question": "Câu 5: Những nhiệm vụ trước mắt được Đảng xác định trong bản Chỉ thị kháng chiến kiến quốc ngày 25/11/1945 là:",
+            "options": [
+                "A. Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống của nhân dân",
+                "B. Mở lớp học các cấp",
+                "C. Đánh đuổi quân Tưởng",
+                "D. Hòa hoãn với thực dân Pháp"
             ],
             "correctAnswers": [
                 0
             ],
-            "explanation": "Đại hội VI (12/1986) của Đảng đã khởi xướng đường lối đổi mới toàn diện, nhìn thẳng vào sự thật, đánh giá đúng sự thật và nói rõ sự thật."
+            "explanation": "Chỉ thị Kháng chiến kiến quốc xác định 4 nhiệm vụ trước mắt: củng cố chính quyền cách mạng, chống thực dân Pháp xâm lược, bài trừ nội phản và cải thiện đời sống cho nhân dân."
+        },
+        {
+            "id": 6,
+            "type": "single",
+            "question": "Câu 6: Chọn câu trả lời đúng và đầy đủ nhất: Cách mạng Việt Nam giai đoạn từ 1945 -1947 với nội dung cơ bản của đường lối kháng chiến là:",
+            "options": [
+                "A. Dựa trên sức mạnh toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
+                "B. Kháng chiến trường kỳ",
+                "C. Lâu dài, toàn diện",
+                "D. Kháng chiến toàn dân"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Nội dung cơ bản cốt lõi của đường lối kháng chiến chống thực dân Pháp xâm lược là: toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính."
+        },
+        {
+            "id": 7,
+            "type": "single",
+            "question": "Câu 7: Ai đã được cử làm Tư lệnh kiêm Bí thư Đảng ủy chiến dịch Điện Biên Phủ?",
+            "options": [
+                "A. Võ Nguyên Giáp",
+                "B. Phạm Văn Đồng",
+                "C. Nguyễn Chí Thanh",
+                "D. Văn Tiến Dũng"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đại tướng Võ Nguyên Giáp được Bộ Chính trị và Chủ tịch Hồ Chí Minh giao trọng trách làm Tổng Tư lệnh kiêm Bí thư Đảng ủy mặt trận Điện Biên Phủ."
+        },
+        {
+            "id": 8,
+            "type": "single",
+            "question": "Câu 8: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định xã hội Việt Nam gồm 3 tính chất, đó là:",
+            "options": [
+                "A. Phong kiến, dân tộc, dân chủ",
+                "B. Dân tộc, dân chủ, xã hội chủ nghĩa",
+                "C. Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến",
+                "D. Thuộc địa, dân chủ, xã hội chủ nghĩa"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Chính cương Đảng Lao động Việt Nam (Đại hội II, 2/1951) xác định xã hội Việt Nam lúc bấy giờ có ba tính chất: dân chủ nhân dân, một phần thuộc địa và nửa phong kiến."
+        },
+        {
+            "id": 9,
+            "type": "single",
+            "question": "Câu 9: Cuộc chiến đấu mở đầu cho cuộc kháng chiến chống Pháp của quân và dân ta tại Hà Nội diễn ra trong bao nhiêu ngày?",
+            "options": [
+                "A. 90 ngày đêm",
+                "B. 12 ngày đêm",
+                "C. 30 ngày đêm",
+                "D. 60 ngày đêm"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Cuộc chiến đấu mở đầu toàn quốc kháng chiến ở Thủ đô Hà Nội diễn ra trong 60 ngày đêm (từ 19/12/1946 đến 17/02/1947), hoàn thành xuất sắc nhiệm vụ giam chân địch trong thành phố."
+        },
+        {
+            "id": 10,
+            "type": "single",
+            "question": "Câu 10: Đại hội đại biểu toàn toàn quốc lần thứ II (2/1951), đã thông qua bản Chính cương của Đảng lao động Việt Nam do ai soạn thảo:",
+            "options": [
+                "A. Trường Chinh",
+                "B. Võ Nguyên Giáp",
+                "C. Lê Duẩn",
+                "D. Chủ tịch Hồ Chí Minh"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Bản Chính cương của Đảng Lao động Việt Nam do Tổng Bí thư Trường Chinh soạn thảo và trình bày tại Đại hội đại biểu toàn quốc lần thứ II (tháng 2/1951)."
+        },
+        {
+            "id": 11,
+            "type": "single",
+            "question": "Câu 11: Cuộc kháng chiến chống Pháp giai đoạn 1951 -1954 nhằm giải quyết mâu thuẫn:",
+            "options": [
+                "A. Nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược",
+                "B. Giai cấp công nhân với giai cấp nông dân",
+                "C. Giai cấp công nhân với giai cấp tư sản",
+                "D. Nhân dân Việt Nam với giai cấp tư sản"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Mâu thuẫn chủ yếu của xã hội Việt Nam lúc bấy giờ là mâu thuẫn giữa toàn thể nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược và tay sai phản động."
+        },
+        {
+            "id": 12,
+            "type": "single",
+            "question": "Câu 12: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định động lực của cách mạng gồm 4 giai cấp, tầng lớp đó là:",
+            "options": [
+                "A. Nông dân, tư sản, tiểu tư sản, địa chủ phong kiến",
+                "B. Công nhân, nông dân, trí thức, địa chủ phong kiến",
+                "C. Công nhân, trí thức, địa chủ phong kiến, tư sản",
+                "D. Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Chính cương năm 1951 xác định động lực của cách mạng Việt Nam gồm 4 giai cấp, tầng lớp: công nhân, nông dân, tiểu tư sản và tư sản dân tộc."
+        },
+        {
+            "id": 13,
+            "type": "single",
+            "question": "Câu 13: Miền Bắc bắt đầu tiến lên chủ nghĩa xã hội từ năm bao nhiêu?",
+            "options": [
+                "A. 1945",
+                "B. 1986",
+                "C. 1954",
+                "D. 1975"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Năm 1954, sau khi cuộc kháng chiến chống Pháp kết thúc thắng lợi với Hiệp định Genève, miền Bắc hoàn toàn giải phóng và bắt đầu bước vào thời kỳ quá độ tiến lên chủ nghĩa xã hội."
+        },
+        {
+            "id": 14,
+            "type": "single",
+            "question": "Câu 14: Trong giai đoạn hiện nay, để bảo vệ thành quả của các cuộc cách mạng, đất nước ta cần đặt dưới sự lãnh đạo của:",
+            "options": [
+                "A. Nhà nước xã hội chủ nghĩa",
+                "B. Giai cấp nông dân",
+                "C. Giai cấp công nhân",
+                "D. Đảng Cộng sản"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam là nhân tố quyết định mọi thắng lợi của cách mạng và giữ gìn vững chắc thành quả cách mạng của đất nước."
+        },
+        {
+            "id": 15,
+            "type": "single",
+            "question": "Câu 15: Bài học kinh nghiệm nào của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay?",
+            "options": [
+                "A. Cần có tầng lớp trí thức lãnh đạo cách mạng",
+                "B. Phải luôn thực hiện kháng chiến trường kỳ",
+                "C. Đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu",
+                "D. Cần có giai cấp nông dân lên lãnh đạo"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Đề ra đường lối đúng đắn, sáng tạo, xuất phát từ thực tiễn khách quan của đất nước là bài học có ý nghĩa lịch sử sâu sắc và giá trị hiện thực lâu bền."
+        },
+        {
+            "id": 16,
+            "type": "single",
+            "question": "Câu 16: Một trong những khó khăn, thách thức đối với nước Việt Nam Dân chủ Cộng Hòa sau Cách mạng tháng Tám năm 1945 là:",
+            "options": [
+                "A. Khoảng 95% dân số mù chữ",
+                "B. Tình trạng vi phạm pháp luật, vượt biên trái phép diễn ra phổ biến",
+                "C. Thực dân Pháp quay trở lại xâm lược miền Bắc Việt Nam",
+                "D. Chủ nghĩa xã hội rơi vào khủng hoảng ở nhiều nước xã hội chủ nghĩa"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Hậu quả của chính sách ngu dân dưới thời thực dân phong kiến đã khiến khoảng 95% dân số Việt Nam mù chữ, làm nảy sinh nạn 'giặc dốt' đe dọa sự phát triển của quốc gia."
+        },
+        {
+            "id": 17,
+            "type": "multiple",
+            "question": "Câu 17: Sau 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách mà Đảng, Chính phủ và chủ tịch Hồ Chí Minh chỉ ra là: (Chọn 2 đáp án đúng)",
+            "options": [
+                "A. Chống lại phong kiến, phản động",
+                "B. Chống đế quốc Mỹ",
+                "C. Chống giặc nội phản",
+                "D. Chống giặc đói, đẩy lùi nạn đói"
+            ],
+            "correctAnswers": [
+                2,
+                3
+            ],
+            "explanation": "Sau ngày 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách được Đảng và Hồ Chủ tịch chỉ ra là chống giặc đói, đẩy lùi nạn đói và chống/bài trừ giặc nội phản bảo vệ chính quyền cách mạng non trẻ."
+        },
+        {
+            "id": 18,
+            "type": "single",
+            "question": "Câu 18: Kẻ thù chính của Cách mạng Việt Nam được xác định trong Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 là:",
+            "options": [
+                "A. Thực dân Anh xâm lược",
+                "B. Giặc đói và giặc dốt",
+                "C. Thực dân Pháp xâm lược",
+                "D. Tưởng giới thạch và tay sai"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 nêu rõ: Kẻ thù chính của ta lúc này là thực dân Pháp xâm lược, phải tập trung ngọn lửa đấu tranh vào chúng."
+        },
+        {
+            "id": 19,
+            "type": "single",
+            "question": "Câu 19: Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng ra hoạt động công khai và quyết định đổi tên thành:",
+            "options": [
+                "A. Hội nghiên cứu Chủ nghĩa Mác- Lê nin",
+                "B. Đảng Cộng sản Việt Nam",
+                "C. Đảng Cộng sản Đông Dương",
+                "D. Đảng Lao động Việt Nam"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Đại hội II (2/1951) đã quyết định đưa Đảng ra hoạt động công khai với tên gọi Đảng Lao động Việt Nam."
+        },
+        {
+            "id": 20,
+            "type": "single",
+            "question": "Câu 20: Phương châm “Đánh chắc, tiến chắc” và “đánh chắc thắng” xuất hiện trong chiến dịch nào sau đây:",
+            "options": [
+                "A. Chiến dịch Điện Biên Phủ",
+                "B. Chiến dịch Hồ Chí Minh",
+                "C. Chiến dịch Biên giới",
+                "D. Chiến dịch Việt Bắc"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Trong chiến dịch Điện Biên Phủ (1954), phương châm tác chiến đã được thay đổi từ 'đánh nhanh, thắng nhanh' sang 'đánh chắc, tiến chắc' (đánh chắc thắng)."
+        },
+        {
+            "id": 21,
+            "type": "single",
+            "question": "Câu 21: Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định nền tảng của cách mạng là:",
+            "options": [
+                "A. Giai cấp nông dân, phong kiến và lao động trí óc",
+                "B. Giai cấp công nhân, giai cấp nông dân, lao động trí óc",
+                "C. Giai cấp công nhân, tầng lớp trí thức và phong kiến",
+                "D. Giai cấp nông dân, giai cấp tư sản, lao động trí óc"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Chính cương năm 1951 xác định nền tảng của cách mạng gồm công nhân, nông dân và lao động trí óc."
+        },
+        {
+            "id": 22,
+            "type": "single",
+            "question": "Câu 22: Mục tiêu của cuộc cách mạng Đông Dương năm 1945 là:",
+            "options": [
+                "A. Dân tộc giải phóng",
+                "B. Giải phóng dân cày",
+                "C. Giải phóng giai cấp nông dân",
+                "D. Xây dựng chủ nghĩa xã hội"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Mục tiêu trực tiếp, cấp bách hàng đầu của cách mạng Đông Dương năm 1945 là giải phóng dân tộc, giành độc lập tự do cho Tổ quốc."
+        },
+        {
+            "id": 23,
+            "type": "single",
+            "question": "Câu 23: Kết quả của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ là:",
+            "options": [
+                "A. Thành lập nhà nước Việt Nam dân chủ cộng hòa",
+                "B. Thành lập Đảng Cộng sản Việt Nam",
+                "C. Giải phóng hoàn toàn miền Nam",
+                "D. Giải phóng hoàn toàn miền Bắc"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Thắng lợi của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ (1945 - 1954) đã giải phóng hoàn toàn miền Bắc, chấm dứt ách thống trị của thực dân Pháp tại miền Bắc."
+        },
+        {
+            "id": 24,
+            "type": "single",
+            "question": "Câu 24: Nhiệm vụ chính của cách mạng Việt Nam giai đoạn 1951-1954 là đánh đuổi:",
+            "options": [
+                "A. Giai cấp tư sản",
+                "B. Bọn phong kiến phản động",
+                "C. Giai cấp công nhân",
+                "D. Đế quốc Pháp xâm lược"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Nhiệm vụ trọng tâm hàng đầu của cách mạng giai đoạn 1951 - 1954 là đánh đuổi đế quốc Pháp xâm lược và bọn can thiệp Mỹ, giải phóng dân tộc."
+        },
+        {
+            "id": 25,
+            "type": "single",
+            "question": "Câu 25: Những thuận lợi cơ bản của nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 là:",
+            "options": [
+                "A. Kinh tế ổn định",
+                "B. Phong trào cách mạng trong nước phát triển mạnh mẽ",
+                "C. Việt Nam trở thành quốc gia độc lập tự do",
+                "D. Hệ thống chính quyền dày dặn kinh nghiệm quản lý"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Thuận lợi cơ bản nhất là Việt Nam đã trở thành quốc gia độc lập, tự do; nhân dân giành được quyền làm chủ đất nước, quyết tâm bảo vệ thành quả cách mạng."
+        },
+        {
+            "id": 26,
+            "type": "single",
+            "question": "Câu 26: Ngay sau khi chiến dịch Điện Biên Phủ kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh ở Đông Dương đã diễn ra tại đâu:",
+            "options": [
+                "A. Giơnevơ",
+                "B. New York",
+                "C. Postdam",
+                "D. Pari"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Hội nghị Giơnevơ (Genève, Thụy Sĩ) năm 1954 đã khai mạc và ký kết Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương."
+        },
+        {
+            "id": 27,
+            "type": "single",
+            "question": "Câu 27: Bài học kinh nghiệm nào của Đảng trong lãnh đạo khánh chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay",
+            "options": [
+                "A. Luôn đề cao vai trò lãnh đạo của Nhà nước",
+                "B. Luôn phát triển giai cấp nông dân đông đảo nhất trong xã hội",
+                "C. Luôn coi trọng công tác xây dựng, chỉnh đốn Đảng",
+                "D. Luôn đề cao vai trò lãnh đạo của giai cấp công nhân"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Công tác xây dựng, chỉnh đốn Đảng, nâng cao phẩm chất và năng lực của đội ngũ cán bộ, đảng viên là bài học kinh nghiệm then chốt áp dụng xuyên suốt đến ngày nay."
+        },
+        {
+            "id": 28,
+            "type": "single",
+            "question": "Câu 28: Cuộc cách mạng nào đã đưa Việt Nam bước sang kỷ nguyên mới – Kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+            "options": [
+                "A. Cách mạng Xô viết Nghệ Tĩnh",
+                "B. Cách mạng giải phóng miền Nam",
+                "C. Cách mạng tháng Tám",
+                "D. Chiến dịch Điện Biên Phủ"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Cách mạng Tháng Tám năm 1945 đã mở ra kỷ nguyên mới trong lịch sử dân tộc: kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội."
+        },
+        {
+            "id": 29,
+            "type": "single",
+            "question": "Câu 29: Vận dụng kiến thức đã được học, em hãy cho biết chiến dịch nào đã đưa cuộc kháng chiến chống thực dân Pháp của nhân dân ta từ thế bị động chuyển sang thế chủ động trên chiến trường:",
+            "options": [
+                "A. Chiến dịch Việt Bắc",
+                "B. Chiến dịch Điện Biên Phủ",
+                "C. Chiến dịch Quang Trung",
+                "D. Chiến dịch Biên Giới"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Chiến dịch Biên giới Thu Đông 1950 thắng lợi đã đưa cuộc kháng chiến của ta chuyển từ thế bị động sang thế chủ động tiến công trên chiến trường chính Bắc Bộ."
+        },
+        {
+            "id": 30,
+            "type": "single",
+            "question": "Câu 30: Hiệp ước Trùng Khánh (Hiệp ước Hoa – Pháp) ký ngày 28/2/1946 có nội dung gì tác động đến cách mạng Việt Nam?",
+            "options": [
+                "A. Quân Pháp đưa quân đội ra Bắc vĩ tuyến 16 thay thế cho quân Tưởng làm nhiệm vụ giải giáp quân đội Nhật",
+                "B. Quân Tưởng cho 20.000 quân vào giải giáp quân đội Nhật từ vĩ tuyến 16 trở vào Nam",
+                "C. Đưa quân đội Pháp vào xâm chiếm Việt Nam",
+                "D. Quân Tưởng và quân Pháp cùng thực hiện nhiệm vụ giải giáp quân đội Nhật"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Hiệp ước Hoa - Pháp (28/2/1946) cho phép quân Pháp ra miền Bắc thay thế quân Tưởng giải giáp quân đội Nhật, nhằm câu kết cùng bóp chết chính quyền cách mạng Việt Nam."
+        },
+        {
+            "id": 31,
+            "type": "multiple",
+            "question": "Câu 31: Những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+            "options": [
+                "A. Đảng Cộng sản Việt Nam trở thành Đảng lãnh đạo cách mạng trên cả nước",
+                "B. Nền kinh tế Việt Nam phát triển mạnh mẽ",
+                "C. Việt Nam trở thành quốc gia độc lập, tự do",
+                "D. Việt Nam đối diện với các giặc đói, giặc dốt và giặc ngoại xâm"
+            ],
+            "correctAnswers": [
+                0,
+                2
+            ],
+            "explanation": "Thuận lợi của Việt Nam sau Cách mạng Tháng Tám: Đảng ta trở thành Đảng cầm quyền lãnh đạo cách mạng trên phạm vi cả nước; Việt Nam trở thành một quốc gia độc lập, tự do."
+        },
+        {
+            "id": 32,
+            "type": "multiple",
+            "question": "Câu 32: Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là (chọn 3 phương án đúng nhất):",
+            "options": [
+                "A. Kháng chiến lâu dài",
+                "B. Kháng chiến toàn dân",
+                "C. Kháng chiến kiên chớp nhoáng",
+                "D. Kháng chiến toàn diện"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                3
+            ],
+            "explanation": "Đường lối kháng chiến của Đảng xác định phương châm: Kháng chiến toàn dân, Kháng chiến toàn diện, Kháng chiến lâu dài (trường kỳ) và Dựa vào sức mình là chính."
+        },
+        {
+            "id": 33,
+            "type": "multiple",
+            "question": "Câu 33: Những khó khăn của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+            "options": [
+                "A. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+                "B. Các nước trên thế giới hầu hết công nhận sự tồn tại của Nhà nước Việt Nam dân chủ cộng hòa",
+                "C. Việt Nam nhận được sự viện trợ và giúp đỡ của bạn bè trên thế giới",
+                "D. Không có nước nào ủng hộ lập trường độc lập và công nhận pháp lý của Nhà nước Việt Nam dân chủ cộng hòa"
+            ],
+            "correctAnswers": [
+                0,
+                3
+            ],
+            "explanation": "Sau Cách mạng Tháng Tám, hệ thống chính quyền cách mạng còn rất non trẻ, thiếu kinh nghiệm, đồng thời chưa có nước nào công nhận địa vị pháp lý hay đặt quan hệ ngoại giao với Nhà nước ta."
+        },
+        {
+            "id": 34,
+            "type": "multiple",
+            "question": "Câu 34: Hãy chọn 02 đáp án đúng về kinh nghiệm nổi bật của Đảng trong lãnh đạo hai năm 1945 – 1946 (chọn 2 phương án đúng nhất):",
+            "options": [
+                "A. Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần đoàn kết toàn dân",
+                "B. Ổn định nền văn hóa xã hội chủ nghĩa",
+                "C. Xây dựng nền kinh tế xã hội chủ nghĩa",
+                "D. Phát triển thực lực cách mạng"
+            ],
+            "correctAnswers": [
+                0,
+                3
+            ],
+            "explanation": "Hai năm 1945 - 1946, kinh nghiệm nổi bật của Đảng là phát huy đại đoàn kết toàn dân tộc và tranh thủ từng ngày hòa hoãn để phát triển thực lực cách mạng về mọi mặt."
+        },
+        {
+            "id": 35,
+            "type": "multiple",
+            "question": "Câu 35: Tình hình Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+            "options": [
+                "A. Việt Nam trở thành quốc gia độc lập, tự do",
+                "B. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+                "C. Kinh tế phát triển về mọi mặt",
+                "D. Nền văn hóa xã hội ngày càng ổn định và phát triển"
+            ],
+            "correctAnswers": [
+                0,
+                1
+            ],
+            "explanation": "Sau Cách mạng Tháng Tám năm 1945, Việt Nam đã trở thành quốc gia độc lập, tự do nhưng chính quyền cách mạng mới thiết lập còn rất non trẻ, thiếu thốn về nhiều mặt."
+        },
+        {
+            "id": 36,
+            "type": "multiple",
+            "question": "Câu 36: Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn diện là (chọn 2 phương án đúng nhất):",
+            "options": [
+                "A. Đánh địch trên mọi mặt trận",
+                "B. Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất, tinh thần trong nhân dân phục vụ kháng chiến",
+                "C. Tập trung đánh địch trên mặt trận chính trị",
+                "D. Động viên và đánh địch trên mặt trận ngoại giao"
+            ],
+            "correctAnswers": [
+                0,
+                1
+            ],
+            "explanation": "Kháng chiến toàn diện là đánh địch trên tất cả các mặt trận (quân sự, chính trị, kinh tế, văn hóa, ngoại giao) và động viên, phát huy mọi tiềm năng, sức mạnh của toàn dân tộc."
+        },
+        {
+            "id": 371,
+            "type": "true_false",
+            "question": "Câu 37.1: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Khẩn trương xây dựng một xã hội dân giàu nước mạnh, dân chủ, công bằng, văn minh.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Nhiệm vụ trước mắt năm 1945 là diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm."
+        },
+        {
+            "id": 372,
+            "type": "true_false",
+            "question": "Câu 37.2: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đây là ba nhiệm vụ lớn, cấp bách hàng đầu được Hồ Chủ tịch nêu ra trong phiên họp đầu tiên ngày 3/9/1945."
+        },
+        {
+            "id": 373,
+            "type": "true_false",
+            "question": "Câu 37.3: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Thực hiện xây dựng đất nước theo chủ nghĩa tư bản.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Nước ta đi theo con đường độc lập dân tộc gắn liền với chủ nghĩa xã hội, không theo chủ nghĩa tư bản."
+        },
+        {
+            "id": 374,
+            "type": "true_false",
+            "question": "Câu 37.4: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của Chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là: Tiêu diệt đế quốc Mỹ xâm lược.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Năm 1945 kẻ thù chính xâm lược là thực dân Pháp, chưa phải đế quốc Mỹ."
+        },
+        {
+            "id": 381,
+            "type": "true_false",
+            "question": "Câu 38.1: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Đảng Cộng sản trở thành Đảng cầm quyền lãnh đạo cách mạng trong cả nước.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Cách mạng Tháng Tám thành công đưa Đảng trở thành Đảng cầm quyền lãnh đạo toàn dân."
+        },
+        {
+            "id": 382,
+            "type": "true_false",
+            "question": "Câu 38.2: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Các hủ tục lạc hậu, thói hư, tật xấu, tệ nạn xã hội chưa được khắc phục.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Tồn tại hủ tục lạc hậu, thói hư tật xấu là tàn dư cũ và là khó khăn, không phải thuận lợi."
+        },
+        {
+            "id": 383,
+            "type": "true_false",
+            "question": "Câu 38.3: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Hình thành hệ thống chính quyền cách mạng với bộ máy thống nhất từ cấp trung ương đến cơ sở, ra sức phục vụ lợi ích của Tổ quốc, nhân dân.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Hệ thống chính quyền cách mạng được thành lập thống nhất từ trung ương đến địa phương phục vụ nhân dân."
+        },
+        {
+            "id": 384,
+            "type": "true_false",
+            "question": "Câu 38.4: Về những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945: Hệ thống chính quyền cách mạng mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Chính quyền non trẻ, thiếu thốn, yếu kém là khó khăn, không phải thuận lợi."
+        },
+        {
+            "id": 391,
+            "type": "true_false",
+            "question": "Câu 39.1: Nội dung đường lối kháng chiến chống thực dân Pháp: Kháng chiến dựa vào sức mình là chính.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Dựa vào sức mình là chính là một trong những nguyên tắc cốt lõi của đường lối kháng chiến."
+        },
+        {
+            "id": 392,
+            "type": "true_false",
+            "question": "Câu 39.2: Nội dung đường lối kháng chiến chống thực dân Pháp: Chỉ tiến hành kháng chiến trên lĩnh vực văn hóa.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Kháng chiến phải tiến hành toàn diện trên tất cả các lĩnh vực: quân sự, chính trị, kinh tế, văn hóa, ngoại giao."
+        },
+        {
+            "id": 393,
+            "type": "true_false",
+            "question": "Câu 39.3: Nội dung đường lối kháng chiến chống thực dân Pháp: Kêu gọi tất cả các giai cấp tham gia vào cuộc kháng chiến.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Thực hiện kháng chiến toàn dân, hiệu triệu mọi giai tầng, 'bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ'."
+        },
+        {
+            "id": 394,
+            "type": "true_false",
+            "question": "Câu 39.4: Nội dung đường lối kháng chiến chống thực dân Pháp: Tiến hành kháng chiến toàn dân, toàn diện lâu dài.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đường lối kháng chiến xác định: toàn dân, toàn diện, trường kỳ (lâu dài) và tự lực cánh sinh."
+        },
+        {
+            "id": 401,
+            "type": "true_false",
+            "question": "Câu 40.1: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Xóa bỏ cơ chế tập trung quan liêu, bao cấp.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Xóa bỏ cơ chế tập trung quan liêu bao cấp là chủ trương trong công cuộc Đổi mới từ năm 1986."
         },
         {
             "id": 402,
-            "type": "single",
-            "question": "Câu 2: Ba chương trình kinh tế lớn được Đại hội VI (12/1986) của Đảng xác định tập trung thực hiện là:",
+            "type": "true_false",
+            "question": "Câu 40.2: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Khẩn trương xây dựng, củng cố chính quyền cách mạng.",
             "options": [
-                "A. Lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu",
-                "B. Công nghiệp nặng, khai khoáng và dầu khí",
-                "C. Cơ khí hóa, điện khí hóa và thủy lợi hóa",
-                "D. Giao thông vận tải, bưu chính và viễn thông"
+                "Đúng",
+                "Sai"
             ],
             "correctAnswers": [
                 0
             ],
-            "explanation": "Đại hội VI xác định nhiệm vụ trước mắt là tập trung vào 3 chương trình kinh tế lớn: Lương thực - thực phẩm, hàng tiêu dùng và hàng xuất khẩu."
+            "explanation": "Đúng. Củng cố chính quyền cách mạng là nhiệm vụ hàng đầu trong 4 nhiệm vụ trước mắt của Chỉ thị."
         },
         {
             "id": 403,
-            "type": "single",
-            "question": "Câu 3: 'Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội' được Đảng thông qua lần đầu tiên tại Đại hội nào?",
+            "type": "true_false",
+            "question": "Câu 40.3: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Chống giặc đói, đẩy lùi nạn đói là nhiệm vụ lớn, quan trọng, cấp bách lúc bấy giờ.",
             "options": [
-                "A. Đại hội VII (1991)",
-                "B. Đại hội VI (1986)",
-                "C. Đại hội VIII (1996)",
-                "D. Đại hội IX (2001)"
+                "Đúng",
+                "Sai"
             ],
             "correctAnswers": [
                 0
             ],
-            "explanation": "Cương lĩnh 1991 được thông qua tại Đại hội VII của Đảng, xác định mô hình và phương hướng đi lên CNXH ở Việt Nam."
+            "explanation": "Đúng. Giải quyết nạn đói, cải thiện đời sống nhân dân là nhiệm vụ cấp bách sống còn lúc bấy giờ."
+        },
+        {
+            "id": 404,
+            "type": "true_false",
+            "question": "Câu 40.4: Nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng: Củng cố và xây dựng Nhà nước phong kiến.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Cách mạng đã xóa bỏ chế độ phong kiến, xây dựng Nhà nước Việt Nam Dân chủ Cộng hòa."
+        },
+        {
+            "id": 411,
+            "type": "true_false",
+            "question": "Câu 41.1: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Đánh đổ thực dân Pháp xâm lược, giành nền độc lập, tự do, thống nhất hoàn toàn.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Mục tiêu hàng đầu là đánh đổ thực dân Pháp xâm lược, bảo vệ nền độc lập, tự do, thống nhất đất nước."
+        },
+        {
+            "id": 412,
+            "type": "true_false",
+            "question": "Câu 41.2: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Vì nền tự do dân chủ và góp phần bảo vệ hòa bình thế giới.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Cuộc kháng chiến chính nghĩa của nhân dân ta vì độc lập tự do dân chủ và đóng góp vào hòa bình thế giới."
+        },
+        {
+            "id": 413,
+            "type": "true_false",
+            "question": "Câu 41.3: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Xây dựng chế độ Tư bản chủ nghĩa.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Mục tiêu của cách mạng Việt Nam không phải là xây dựng chế độ tư bản chủ nghĩa."
+        },
+        {
+            "id": 414,
+            "type": "true_false",
+            "question": "Câu 41.4: Mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định: Xây dựng nền kinh tế xã hội chủ nghĩa.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Giai đoạn 1945-1946 tập trung kháng chiến kiến quốc, giữ vững chính quyền, chưa đặt ra xây dựng nền kinh tế XHCN."
+        },
+        {
+            "id": 42,
+            "type": "drag_drop",
+            "question": "Câu 42: Kéo thả các nội dung sau đây vào cột phương châm kháng chiến tương ứng:",
+            "pairs": [
+                {
+                    "dropZone": "Kháng chiến lâu dài",
+                    "dragItem": "Tranh thủ chớp thời cơ thúc đẩy cuộc kháng chiến có bước nhảy vọt về chất"
+                },
+                {
+                    "dropZone": "Kháng chiến lâu dài",
+                    "dragItem": "Lấy thời gian là lực lượng vật chất chuyển hóa yếu thành mạnh"
+                },
+                {
+                    "dropZone": "Kháng chiến toàn dân",
+                    "dragItem": "Động viên toàn dân tích cực tham gia kháng chiến"
+                },
+                {
+                    "dropZone": "Kháng chiến toàn dân",
+                    "dragItem": "Đem toàn bộ sức dân, tài dân, lực dân"
+                }
+            ],
+            "explanation": "Kháng chiến lâu dài là lấy thời gian để chuyển hóa lực lượng từ yếu thành mạnh, chớp thời cơ tạo bước nhảy vọt về chất. Kháng chiến toàn dân là đem toàn bộ sức dân, tài dân, lực dân và động viên toàn dân tích cực tham gia kháng chiến."
+        },
+        {
+            "id": 43,
+            "type": "drag_drop",
+            "question": "Câu 43: Kéo thả các nội dung sau đây vào cột phương châm kháng chiến tương ứng:",
+            "pairs": [
+                {
+                    "dropZone": "Kháng chiến toàn dân",
+                    "dragItem": "Đem toàn bộ sức dân, tài dân, lực dân"
+                },
+                {
+                    "dropZone": "Kháng chiến toàn dân",
+                    "dragItem": "Động viên toàn dân tích cực tham gia kháng chiến"
+                },
+                {
+                    "dropZone": "Kháng chiến toàn diện",
+                    "dragItem": "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần"
+                },
+                {
+                    "dropZone": "Kháng chiến toàn diện",
+                    "dragItem": "Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao"
+                }
+            ],
+            "explanation": "Kháng chiến toàn dân là đem toàn bộ sức dân, tài dân, lực dân và động viên toàn dân tích cực tham gia kháng chiến. Kháng chiến toàn diện là đánh địch trên mọi lĩnh vực (quân sự, chính trị, kinh tế, văn hóa, ngoại giao...) và huy động mọi tiềm năng, sức mạnh, nguồn lực vật chất, tinh thần của toàn thể dân tộc."
+        },
+        {
+            "id": 44,
+            "type": "drag_drop",
+            "question": "Câu 44: Kéo thả các biện pháp sau đây vào cột nhiệm vụ tương ứng:",
+            "pairs": [
+                {
+                    "dropZone": "Chống giặc đói, đẩy lùi nạn đói",
+                    "dragItem": "Lập hũ gạo tiết kiệm"
+                },
+                {
+                    "dropZone": "Chống giặc đói, đẩy lùi nạn đói",
+                    "dragItem": "Tăng gia sản xuất ngay"
+                },
+                {
+                    "dropZone": "Chống giặc dốt, xóa nạn mù chữ",
+                    "dragItem": "Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ"
+                },
+                {
+                    "dropZone": "Chống giặc dốt, xóa nạn mù chữ",
+                    "dragItem": "Phát động phong trào bình dân học vụ"
+                }
+            ],
+            "explanation": "Để chống giặc đói, Đảng và Hồ Chủ tịch phát động: 'Tăng gia sản xuất ngay', lập 'Hũ gạo tiết kiệm'. Để chống giặc dốt: phát động phong trào bình dân học vụ, toàn dân xây dựng nếp sống mới, đời sống văn hóa mới đẩy lùi tệ nạn hủ tục."
+        }
+    ],
+    "4": [
+        {
+            "id": 1,
+            "type": "single",
+            "question": "Câu 1: Sau 1954, Cương lĩnh của Trung ương Đảng đã xác định chủ trương chuyển miền Bắc sang giai đoạn mới khi:",
+            "options": [
+                "A. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+                "B. Kết thúc cách mạng dân chủ tư sản, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+                "C. Kết thúc cuộc cách mạng xã hội chủ nghĩa, mở đầu cuộc cách mạng dân tộc dân chủ nhân dân",
+                "D. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cách mạng dân chủ tư sản"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Sau năm 1954, miền Bắc hoàn toàn giải phóng, kết thúc cuộc cách mạng dân tộc dân chủ nhân dân và chuyển sang giai đoạn mở đầu cuộc cách mạng xã hội chủ nghĩa."
+        },
+        {
+            "id": 2,
+            "type": "single",
+            "question": "Câu 2: Sau ngày hiệp định Giơnevơ (7/1954) được ký kết, đặc điểm lớn nhất của cách mạng Việt Nam là:",
+            "options": [
+                "A. Cả nước tiến lên con đường chủ nghĩa xã hội",
+                "B. Miền Nam đi theo con đường chủ nghĩa xã hội",
+                "C. Miền Bắc bị đế quốc Mỹ xâm lược",
+                "D. Đất nước bị chia cắt làm hai miền, có hai chế độ chính trị khác nhau"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau Hiệp định Giơnevơ (7/1954), đặc điểm lớn nhất và độc đáo nhất của cách mạng Việt Nam là đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị - xã hội khác nhau."
+        },
+        {
+            "id": 3,
+            "type": "single",
+            "question": "Câu 3: Mặt trận dân tộc giải phóng miền Nam Việt Nam ra đời khi nào?",
+            "options": [
+                "A. 1965",
+                "B. 1945",
+                "C. 1954",
+                "D. 1960"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Mặt trận Dân tộc giải phóng miền Nam Việt Nam được thành lập ngày 20/12/1960 tại xã Tân Lập, huyện Châu Thành (nay thuộc tỉnh Tây Ninh), sau thắng lợi của phong trào Đồng Khởi."
+        },
+        {
+            "id": 4,
+            "type": "single",
+            "question": "Câu 4: Hiệp định Giơnevơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương đã quy định:",
+            "options": [
+                "A. Pháp công nhận sự tồn tại của nhà nước phong kiến Việt Nam, chế độ phong kiến mới do vua Bảo Đại là người đứng đầu",
+                "B. Pháp công nhận Việt Nam, Lào, Campuchia là 3 nước tự do và cam kết ko can thiệp vào công việc của các nước này",
+                "C. Nước Mỹ thay chân nước Pháp tiếp quản miền Nam Việt Nam, xây dựng chế độ mới ở miền Nam Việt Nam",
+                "D. Pháp và các nước tham dự Hội nghị cam kết tôn trọng các quyền cơ bản của Việt Nam, Lào và Campuchia là độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào nội bộ của các nước đó"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Hiệp định Giơnevơ (21/7/1954) quy định các nước tham dự Hội nghị cam kết tôn trọng các quyền dân tộc cơ bản của Việt Nam, Lào, Campuchia là độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của các nước đó."
+        },
+        {
+            "id": 5,
+            "type": "single",
+            "question": "Câu 5: Đại hội đại biểu toàn quốc lần thứ III (9/1960) của Đảng Cộng sản đã đưa ra đường lối chiến lược chung của cách mạng cả nước là:",
+            "options": [
+                "A. Tiến hành đồng thời và kết hợp chặt chẽ hai chiến lược cách mạng: Cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+                "B. Cách mạng tư sản dân quyền và thổ địa cách mạng",
+                "C. Tiến hành ba cuộc cách mạng: Cách mạng về quan hệ sản xuất, cách mạng khoa học kỹ thuật và cách mạng về tư tưởng văn hóa",
+                "D. Cách mạng dân tộc dân chủ nhân dân"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đại hội III (9/1960) xác định đường lối chung là tiến hành đồng thời và kết hợp chặt chẽ hai chiến lược cách mạng khác nhau ở hai miền: cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam."
+        },
+        {
+            "id": 6,
+            "type": "single",
+            "question": "Câu 6: Năm 1960, Đại hội đại biểu toàn quốc lần thứ III của Đảng đã xác định mục tiêu trước mắt của cả nước là:",
+            "options": [
+                "A. Giải phóng miền Nam, hòa bình, thống nhất Tổ quốc",
+                "B. Giải phóng miền Bắc, hòa bình, thống nhất Tổ quốc",
+                "C. Giải phóng hai miền Nam – Bắc",
+                "D. Xây dựng chủ nghĩa xã hội ở miền Nam"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đại hội III (9/1960) xác định nhiệm vụ chung của cả nước là thực hiện hòa bình, thống nhất Tổ quốc, giải phóng miền Nam, hoàn thành độc lập và dân chủ trong cả nước."
+        },
+        {
+            "id": 7,
+            "type": "single",
+            "question": "Câu 7: Sự kiện chiến lược “Vịnh Bắc Bộ” ngày 5/8/1964 của đế quốc Mỹ nhằm mục đích gì?",
+            "options": [
+                "A. Lấy cớ dùng hải quân và không quân đánh phá miền Bắc Việt Nam, thực hiện chiến tranh phá hoại lần thứ nhất",
+                "B. Đánh phá vào miền Trung của Việt Nam",
+                "C. Đánh phá phong trào cách mạng ở miền Nam Việt Nam",
+                "D. Đánh vào bệnh viện Bạch Mai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Mỹ dựng lên sự kiện Vịnh Bắc Bộ (8/1964) để lấy cớ mở cuộc chiến tranh phá hoại bằng không quân và hải quân lần thứ nhất đối với miền Bắc Việt Nam."
+        },
+        {
+            "id": 8,
+            "type": "single",
+            "question": "Câu 8: Câu nói: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa, Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập tự do” được Chủ tịch Hồ Chí Minh nói trong bài viết nào?",
+            "options": [
+                "A. Bản Di chúc của Chủ tịch Hồ Chí Minh",
+                "B. Thư chúc Tết (1/1/1969)",
+                "C. Lời kêu gọi kháng chiến chống Mỹ (17/7/1966)",
+                "D. Lời kêu gọi toàn quốc kháng chiến (19/12/1946)"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Câu nói bất hủ “Không có gì quý hơn độc lập, tự do” được Chủ tịch Hồ Chí Minh nêu ra trong Lời kêu gọi đồng bào và chiến sĩ cả nước ngày 17/7/1966."
+        },
+        {
+            "id": 9,
+            "type": "single",
+            "question": "Câu 9: Khẩu hiệu “Thóc không thiếu một cân, quân không thiếu một người” dùng để chỉ hoạt động nào sau đây:",
+            "options": [
+                "A. Sự gian khổ của miền Bắc khi chống lại chiến tranh phá hoại của đế quốc Mỹ",
+                "B. Sự chi viện của miền Nam cho miền Bắc chống chiến tranh phá hoại của đế quốc Mỹ",
+                "C. Miền Bắc chống phá thực dân Pháp xâm lược",
+                "D. Sự chi viện của hậu phương miền Bắc đối với tiền tuyến miền Nam trong những năm kháng chiến chống Mỹ"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Khẩu hiệu “Thóc không thiếu một cân, quân không thiếu một người” thể hiện tinh thần chi viện toàn diện sức người, sức của của hậu phương lớn miền Bắc cho tiền tuyến lớn miền Nam."
+        },
+        {
+            "id": 10,
+            "type": "single",
+            "question": "Câu 10: Đế quốc Mỹ buộc phải chấm dứt không điều kiện đánh phá miền Bắc bằng không quân và hải quân vào thời gian nào?",
+            "options": [
+                "A. 1966",
+                "B. 1965",
+                "C. 1967",
+                "D. 1968"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau thắng lợi của quân dân hai miền trong năm 1968, ngày 1/11/1968, Mỹ buộc phải tuyên bố chấm dứt không điều kiện việc ném bom, bắn phá miền Bắc Việt Nam."
+        },
+        {
+            "id": 11,
+            "type": "single",
+            "question": "Câu 11: Khẩu hiệu: “Thần tốc, thần tốc hơn nữa, táo bạo táo bạo hơn nữa, tranh thủ từng giờ, từng phút xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng” xuất hiện trong chiến dịch nào?",
+            "options": [
+                "A. Chiến dịch Huế - Đà Nẵng",
+                "B. Chiến dịch Hồ Chí Minh",
+                "C. Chiến dịch Tây Nguyên",
+                "D. Chiến dịch Điện Biên Phủ"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Mệnh lệnh lịch sử của Đại tướng Võ Nguyên Giáp ngày 7/4/1975 được ban hành trong quá trình chuẩn bị và mở màn Chiến dịch Hồ Chí Minh lịch sử."
+        },
+        {
+            "id": 12,
+            "type": "single",
+            "question": "Câu 12: Chiến dịch nào là chiến dịch mở đầu cho cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
+            "options": [
+                "A. Chiến dịch Huế - Đà Nẵng",
+                "B. Chiến dịch Hồ Chí Minh",
+                "C. Chiến dịch Tây Nguyên",
+                "D. Chiến dịch Điện Biên Phủ"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Chiến dịch Tây Nguyên (mở đầu bằng trận then chốt đánh Buôn Ma Thuột ngày 10/3/1975) là chiến dịch mở màn cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975."
+        },
+        {
+            "id": 13,
+            "type": "single",
+            "question": "Câu 13: Vì sao nói thắng lợi của phong trào “Đồng Khởi” (1960) là bước nhảy vọt có ý nghĩa lịch sử của cách mạng miền Nam?",
+            "options": [
+                "A. Vì đã làm lung lay tận gốc chính quyền của Việt Nam Cộng hòa",
+                "B. Vì đã chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
+                "C. Vì đã đánh dấu sự thất bại hoàn toàn của đế quốc Mỹ ở miền Nam Việt Nam",
+                "D. Vì đã đánh bại âm mưu xâm lược của đế quốc Mỹ"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Thắng lợi của phong trào Đồng Khởi (1959 - 1960) đánh dấu bước nhảy vọt có ý nghĩa lịch sử, chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công."
+        },
+        {
+            "id": 14,
+            "type": "single",
+            "question": "Câu 14: Bài học kinh nghiệm lãnh đạo nào của Đảng trong thời kỳ 1954-1975 có thể vận dụng trong giai đoạn hiện nay?",
+            "options": [
+                "A. Giương cao ngọn cờ độc lập dân tộc và thực hiện xây dựng hai miền Nam Bắc với các chế độ khác nhau",
+                "B. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+                "C. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội nhằm phát huy sức mạnh toàn dân đánh Mỹ, cả nước đánh Mỹ",
+                "D. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Bài học lớn hàng đầu của thời kỳ 1954 - 1975 là giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội để huy động sức mạnh toàn dân tộc kết hợp sức mạnh thời đại."
+        },
+        {
+            "id": 15,
+            "type": "single",
+            "question": "Câu 15: Chọn câu trả lời đúng và đầy đủ nhất: Bài học kinh nghiệm của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đối với cách mạng Việt Nam hiện nay là:",
+            "options": [
+                "A. Hết sức coi trọng công tác xây dựng Đảng, xây dựng lực lượng cách mạng ở miền Nam và lực lượng chiến đấu trong cả nước",
+                "B. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc",
+                "C. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+                "D. Coi trọng công tác xây dựng Đảng ở từng miền Bắc – Trung - Nam"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Trong tổng kết cuộc kháng chiến chống Mỹ và Đại thắng mùa Xuân 1975, bài học quan trọng là hết sức coi trọng công tác xây dựng Đảng và xây dựng lực lượng cách mạng vững mạnh trong cả nước."
+        },
+        {
+            "id": 16,
+            "type": "single",
+            "question": "Câu 16: Sau 7/1954 Đảng ta xác định kẻ thù trực tiếp của nhân dân Việt Nam là:",
+            "options": [
+                "A. Chế độ Thực dân phong kiến",
+                "B. Thực dân Pháp",
+                "C. Phát xít Nhật",
+                "D. Đế quốc Mỹ"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau tháng 7/1954, đế quốc Mỹ hất cẳng Pháp và trực tiếp can thiệp sâu vào miền Nam, trở thành kẻ thù trực tiếp của nhân dân Việt Nam."
+        },
+        {
+            "id": 17,
+            "type": "single",
+            "question": "Câu 17: Sau 1954 Đế quốc Mỹ với âm mưu biến miền Nam Việt Nam thành:",
+            "options": [
+                "A. Thành trì của chủ nghĩa xã hội",
+                "B. Tay sai của thực dân Pháp",
+                "C. Thuộc địa kiểu mới của đế quốc Mỹ",
+                "D. Căn cứ địa cách mạng của Pháp"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Âm mưu chiến lược của đế quốc Mỹ sau năm 1954 là chia cắt lâu dài Việt Nam, biến miền Nam thành thuộc địa kiểu mới và căn cứ quân sự của Mỹ ở Đông Nam Á."
+        },
+        {
+            "id": 18,
+            "type": "single",
+            "question": "Câu 18: Ai là người soạn thảo: “Đề cương đường lối cách mạng Việt Nam ở miền Nam” (8/1956)?",
+            "options": [
+                "A. Phạm Hùng",
+                "B. Lê Duẩn",
+                "C. Phạm Văn Đồng",
+                "D. Trường Chinh"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Tháng 8/1956, đồng chí Lê Duẩn (khi đó là Bí thư Xứ ủy Nam Bộ) đã soạn thảo bản “Đề cương đường lối cách mạng Việt Nam ở miền Nam”."
+        },
+        {
+            "id": 19,
+            "type": "single",
+            "question": "Câu 19: Đảng Cộng sản phát động cuộc kháng chiến chống đế quốc Mỹ trên phạm vi toàn quốc bắt đầu từ năm nào?",
+            "options": [
+                "A. 1968",
+                "B. 1973",
+                "C. 1970",
+                "D. 1965"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Năm 1965, trước việc Mỹ ồ ạt đưa quân viễn chinh vào miền Nam và leo thang đánh phá miền Bắc, Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) đã phát động cuộc kháng chiến chống Mỹ, cứu nước trên phạm vi cả nước."
+        },
+        {
+            "id": 20,
+            "type": "single",
+            "question": "Câu 20: Đường lối Cách mạng xã hội chủ nghĩa ở miền Bắc được thông qua tại Đại hội Đảng lần thứ mấy?",
+            "options": [
+                "A. Đại hội đại biểu toàn quốc lần thứ V (3/1982)",
+                "B. Đại hội đại biểu toàn quốc lần thứ III (9/1960)",
+                "C. Đại hội đại biểu toàn quốc lần thứ IV (12/1976)",
+                "D. Đại hội đại biểu toàn quốc lần thứ II (2/1951)"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Đại hội đại biểu toàn quốc lần thứ III của Đảng (9/1960) đã thông qua đường lối chung của cách mạng cả nước và đường lối cách mạng XHCN ở miền Bắc."
+        },
+        {
+            "id": 21,
+            "type": "single",
+            "question": "Câu 21: Đế quốc Mỹ đã quyết định đưa quân viễn chinh Mỹ và quân các nước đồng minh vào chiến trường miền Nam trong chiến lược chiến tranh nào?",
+            "options": [
+                "A. Chiến lược chiến tranh đơn phương",
+                "B. Chiến lược Việt Nam hóa chiến tranh",
+                "C. Chiến lược chiến tranh đặc biệt",
+                "D. Chiến lược chiến tranh cục bộ"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Từ giữa năm 1965, Mỹ chuyển sang chiến lược “Chiến tranh cục bộ”, ồ ạt đưa quân viễn chinh Mỹ và quân các nước đồng minh vào trực tiếp tham chiến ở miền Nam."
+        },
+        {
+            "id": 22,
+            "type": "single",
+            "question": "Câu 22: Quân dân miền Bắc đã đập tan cuộc tập kích chiến lược bằng B52 trên bầu trời Hà Nội tạo nên trận “Điện Biên Phủ trên không” vào thời gian nào?",
+            "options": [
+                "A. 1970",
+                "B. 1971",
+                "C. 1972",
+                "D. 1973"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Trong 12 ngày đêm cuối tháng 12/1972 (18–29/12/1972), quân dân miền Bắc đã đập tan cuộc tập kích chiến lược đường không bằng B-52 của Mỹ, làm nên chiến thắng “Điện Biên Phủ trên không”."
+        },
+        {
+            "id": 23,
+            "type": "single",
+            "question": "Câu 23: Cuộc kháng chiến nào của Việt Nam đã làm thất bại âm mưu và thủ đoạn của chủ nghĩa đế quốc tiến công vào chủ nghĩa xã hội và cách mạng thế giới?",
+            "options": [
+                "A. Kháng chiến chống Mỹ",
+                "B. Kháng chiến chống thực dân Pháp",
+                "C. Kháng chiến chống phát xít Nhật",
+                "D. Kháng chiến chống quân Nguyên – Mông"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 - 1975) đã làm thất bại âm mưu tiến công của chủ nghĩa đế quốc vào hệ thống XHCN và phong trào cách mạng thế giới."
+        },
+        {
+            "id": 24,
+            "type": "single",
+            "question": "Câu 24: Thắng lợi nào của cách mạng Việt Nam đã mở ra kỷ nguyên mới cho dân tộc: kỷ nguyên cả nước hòa bình, thống nhất, cùng đi lên chủ nghĩa xã hội?",
+            "options": [
+                "A. Chiến dịch Điện Biên Phủ 1954",
+                "B. Tổng tiến công và nổi dậy mùa xuân 1975",
+                "C. Thắng lợi cách mạng Tháng Tám 1945",
+                "D. Chiến tranh cục bộ năm 1968"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Đại thắng mùa Xuân năm 1975 đã kết thúc vẻ vang cuộc kháng chiến chống Mỹ, cứu nước, mở ra kỷ nguyên cả nước hòa bình, độc lập, thống nhất, cùng đi lên chủ nghĩa xã hội."
+        },
+        {
+            "id": 25,
+            "type": "single",
+            "question": "Câu 25: Hiệp định Pari về chấm dứt chiến tranh lập lại hòa bình ở Việt Nam được ký khi nào?",
+            "options": [
+                "A. 1973",
+                "B. 1972",
+                "C. 1974",
+                "D. 1971"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký kết chính thức ngày 27/1/1973."
+        },
+        {
+            "id": 26,
+            "type": "single",
+            "question": "Câu 26: Lá cờ chiến thắng đã được cắm trên Dinh Độc Lập vào ngày tháng năm nào?",
+            "options": [
+                "A. 30/4/1975",
+                "B. 1/5/1975",
+                "C. 1/6/1975",
+                "D. 2/9/1975"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "11 giờ 30 phút ngày 30/4/1975, lá cờ của Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam tung bay trên nóc Dinh Độc Lập, đánh dấu Chiến dịch Hồ Chí Minh toàn thắng."
+        },
+        {
+            "id": 27,
+            "type": "single",
+            "question": "Câu 27: Miền Bắc được lập lại hòa bình sau sự kiện nào?",
+            "options": [
+                "A. Hiệp định Pari được kí kết (27/1/1973)",
+                "B. “Điện biên phủ trên không” (12/1972)",
+                "C. “Tổng tiến công nổi dậy tết Mậu Thân (31/1/1968)",
+                "D. Giải phóng hoàn toàn miền Nam thống nhất đất nước (30/4/1975)"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Hiệp định Paris (27/1/1973) buộc Mỹ phải rút hết quân viễn chinh khỏi miền Nam và chấm dứt mọi hoạt động chiến tranh đối với miền Bắc, miền Bắc hoàn toàn lập lại hòa bình."
+        },
+        {
+            "id": 28,
+            "type": "multiple",
+            "question": "Câu 28: Sau ngày Hiệp định Giơnevơ được ký kết (7/1954) tình hình đất nước ta là: (Chọn 02 đáp án đúng)",
+            "options": [
+                "A. Cả nước được hoàn thống nhất và độc lập",
+                "B. Miền Nam trở thành thuộc địa kiểu mới của đế quốc Mỹ",
+                "C. Miền Bắc phát triển theo chế độ tư bản chủ nghĩa",
+                "D. Miền Bắc được hoàn toàn giải phóng phát triển theo con đường xã hội chủ nghĩa"
+            ],
+            "correctAnswers": [
+                1,
+                3
+            ],
+            "explanation": "Sau Hiệp định Giơnevơ (7/1954), miền Bắc được hoàn toàn giải phóng và bước vào thời kỳ quá độ lên CNXH; trong khi đó miền Nam bị Mỹ - Diệm biến thành thuộc địa kiểu mới."
+        },
+        {
+            "id": 29,
+            "type": "multiple",
+            "question": "Câu 29: Những thuận lợi trong nước sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+            "options": [
+                "A. Nhân dân cả nước có ý chí độc lập thống nhất đất nước",
+                "B. Kinh tế miền Bắc nghèo nàn lạc hậu",
+                "C. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+                "D. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau"
+            ],
+            "correctAnswers": [
+                0,
+                2
+            ],
+            "explanation": "Thuận lợi trong nước sau năm 1954 là miền Bắc hoàn toàn giải phóng, trở thành căn cứ địa hậu phương lớn cho cả nước, và nhân dân cả nước có ý chí kiên cường đấu tranh giành độc lập, thống nhất."
+        },
+        {
+            "id": 30,
+            "type": "multiple",
+            "question": "Câu 30: Những khó khăn trong nước sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+            "options": [
+                "A. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau",
+                "B. Đất nước thống nhất, hoàn toàn độc lập",
+                "C. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+                "D. Đế quốc Mỹ trở thành kẻ thù trực tiếp của nhân dân Việt Nam"
+            ],
+            "correctAnswers": [
+                0,
+                3
+            ],
+            "explanation": "Khó khăn cơ bản sau năm 1954 là đất nước tạm thời bị chia cắt làm hai miền với hai chế độ chính trị khác nhau và đế quốc Mỹ trực tiếp can thiệp, trở thành kẻ thù chính của nhân dân ta."
+        },
+        {
+            "id": 31,
+            "type": "multiple",
+            "question": "Câu 31: Chọn 03 đáp án đúng về đường lối chung của cách mạng Việt Nam giai đoạn 1961 - 1965 là:",
+            "options": [
+                "A. Đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc",
+                "B. Thực hiện thống nhất nước nhà, hoàn thành độc lập và dân chủ trong cả nước",
+                "C. Tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+                "D. Xây dựng chủ nghĩa xã hội ở miền Nam, hoàn thành cuộc cách mạng dân chủ nhân dân ở miền Bắc"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                2
+            ],
+            "explanation": "Đại hội III (9/1960) xác định đường lối chung 1961 - 1965 gồm: đẩy mạnh cách mạng XHCN ở miền Bắc, tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam và thực hiện hòa bình thống nhất nước nhà."
+        },
+        {
+            "id": 321,
+            "type": "true_false",
+            "question": "Câu 32.1: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Phát triển nền kinh tế - xã hội ở miền Nam.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Sau 1954, miền Bắc mới được giải phóng nên nhiệm vụ phục hồi, phát triển kinh tế - xã hội được đặt ra ở miền Bắc."
+        },
+        {
+            "id": 322,
+            "type": "true_false",
+            "question": "Câu 32.2: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Miền Bắc hàn gắn vết thương chiến tranh, phục hồi kinh tế quốc dân, ổn định đời sống nhân dân.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Nghị quyết Bộ Chính trị (9/1954) xác định nhiệm vụ trước mắt của miền Bắc là hàn gắn vết thương chiến tranh, khôi phục kinh tế quốc dân và ổn định đời sống nhân dân."
+        },
+        {
+            "id": 323,
+            "type": "true_false",
+            "question": "Câu 32.3: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Tăng cường và mở rộng hoạt động quan hệ quốc tế.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đảng chủ trương tăng cường đoàn kết và mở rộng quan hệ quốc tế nhằm tranh thủ sự ủng hộ của bạn bè thế giới."
+        },
+        {
+            "id": 324,
+            "type": "true_false",
+            "question": "Câu 32.4: Nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là: Đưa miền Nam tiến hành xây dựng chủ nghĩa xã hội.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Sau 1954, miền Nam còn dưới ách thống trị của Mỹ - Diệm nên nhiệm vụ là đấu tranh giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân."
+        },
+        {
+            "id": 331,
+            "type": "true_false",
+            "question": "Câu 33.1: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Xây dựng chế độ xã hội tư bản chủ nghĩa.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Miền Bắc tiến lên chủ nghĩa xã hội, không đi theo con đường tư bản chủ nghĩa."
+        },
+        {
+            "id": 332,
+            "type": "true_false",
+            "question": "Câu 33.2: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cuộc cách mạng xã hội chủ nghĩa.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Miền Bắc hoàn toàn giải phóng đánh dấu việc kết thúc cách mạng dân tộc dân chủ nhân dân và mở đầu thời kỳ quá độ lên CNXH ở miền Bắc."
+        },
+        {
+            "id": 333,
+            "type": "true_false",
+            "question": "Câu 33.3: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Kết thúc cách mạng xã hội chủ nghĩa, tiến tới cuộc cách mạng dân tộc dân chủ nhân dân.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Đây là nhận định đảo ngược hoàn toàn tiến trình cách mạng ở miền Bắc sau 1954."
+        },
+        {
+            "id": 334,
+            "type": "true_false",
+            "question": "Câu 33.4: Sau khi miền Bắc hoàn toàn giải phóng (1954), Trung ương Đảng có chủ trương là: Xây dựng chế độ chủ nghĩa xã hội ở miền Nam.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Năm 1954, miền Nam chưa được giải phóng, nhiệm vụ của miền Nam là cách mạng dân tộc dân chủ nhân dân."
+        },
+        {
+            "id": 341,
+            "type": "true_false",
+            "question": "Câu 34.1: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thực hiện hòa bình, thống nhất nước nhà.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội III xác định cách mạng ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thống nhất đất nước."
+        },
+        {
+            "id": 342,
+            "type": "true_false",
+            "question": "Câu 34.2: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng xã hội chủ nghĩa ở miền Bắc có nhiệm vụ xây dựng tiềm lực và bảo vệ căn cứ địa của cả nước, hậu thuẫn cho cách mạng miền Nam.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Cách mạng XHCN ở miền Bắc giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và là hậu phương lớn vững chắc cho miền Nam."
+        },
+        {
+            "id": 343,
+            "type": "true_false",
+            "question": "Câu 34.3: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng xã hội chủ nghĩa ở miền Nam, tiến tới thống nhất đất nước.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Miền Nam tiến hành cách mạng dân tộc dân chủ nhân dân, không phải cách mạng XHCN."
+        },
+        {
+            "id": 344,
+            "type": "true_false",
+            "question": "Câu 34.4: Về vị trí, vai trò, nhiệm vụ cụ thể chiến lược cách mạng ở mỗi miền giai đoạn 1961 – 1965: Cách mạng chủ nghĩa xã hội trên toàn lãnh thổ Việt Nam, hướng tới mục tiêu dân giàu nước mạnh.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Giai đoạn 1961 - 1965 đất nước còn chia cắt, hai miền thực hiện hai chiến lược cách mạng khác nhau."
+        },
+        {
+            "id": 35,
+            "type": "single",
+            "question": "Câu 35: Điền từ còn thiếu vào chỗ trống để hoàn thiện câu nói sau trong Lời kêu gọi của chủ tịch Hồ Chí Minh, ngày 17/7/1966: “Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn _________”",
+            "options": [
+                "A. Tổ quốc xã hội chủ nghĩa",
+                "B. Con người",
+                "C. Tổ quốc Việt Nam",
+                "D. Độc lập, tự do"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Trong Lời kêu gọi ngày 17/7/1966, Chủ tịch Hồ Chí Minh khẳng định chân lý bất hủ: “Không có gì quý hơn độc lập, tự do!”."
+        },
+        {
+            "id": 36,
+            "type": "single",
+            "question": "Câu 36: Điền những từ còn thiếu vào chỗ trống để hoàn thiện câu nói trong Thư chúc mừng năm mới (1969) của chủ tịch Hồ Chí Minh: “Vì độc lập, vì tự do, đánh cho Mỹ _________, đánh cho ngụy _________”",
+            "options": [
+                "A. Chết, run",
+                "B. Chạy, sợ",
+                "C. Cút, nhào"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Trong Thư chúc mừng năm mới Xuân Kỷ Dậu (1/1/1969), Chủ tịch Hồ Chí Minh viết: “Vì độc lập, vì tự do, đánh cho Mỹ cút, đánh cho ngụy nhào!”."
+        },
+        {
+            "id": 37,
+            "type": "single",
+            "question": "Câu 37: Trong quá trình chỉ đạo thực tiễn của Đảng Cộng sản cần tránh những biểu hiện nào?",
+            "options": [
+                "A. Tin vào tương lai tươi sáng",
+                "B. Lạc quan vào thành công",
+                "C. Biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội",
+                "D. Tin tưởng vào thành công của cách mạng"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Trong chỉ đạo thực tiễn, Đảng luôn nhắc nhở phải xuất phát từ thực tế khách quan, tránh tư tưởng nóng vội, chủ quan, duy ý chí."
+        },
+        {
+            "id": 38,
+            "type": "single",
+            "question": "Câu 38: Chủ trương xuyên suốt quá trình lãnh đạo của Đảng Cộng sản Việt Nam trong cuộc kháng chiến chống Mỹ cứu nước và trong giai đoạn hiện nay là:",
+            "options": [
+                "A. Xây dựng chế độ xã hội mới",
+                "B. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội",
+                "C. Giương cao tinh thần đấu tranh chống giặc nội xâm",
+                "D. Xây dựng chính quyền nhân dân"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội là sợi chỉ đỏ xuyên suốt đường lối cách mạng của Đảng từ khi thành lập đến nay."
+        },
+        {
+            "id": 39,
+            "type": "single",
+            "question": "Câu 39: Thắng lợi vĩ đại của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đã kết thúc cuộc cách mạng:",
+            "options": [
+                "A. Cách mạng tư sản trên phạm vi cả nước",
+                "B. Cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước",
+                "C. Cách mạng vô sản trên phạm vi cả nước",
+                "D. Cách mạng xã hội chủ nghĩa trên phạm vi cả nước"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Đại thắng mùa Xuân năm 1975 đã kết thúc thắng lợi cuộc cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước, thống nhất Tổ quốc."
+        },
+        {
+            "id": 40,
+            "type": "multiple",
+            "question": "Câu 40: Đại hội lần thứ III (1960) của Đảng xác định đường lối chiến lược chung của cách mạng Việt Nam trong giai đoạn 1960 - 1965 là: (Chọn 02 đáp án)",
+            "options": [
+                "A. Cách mạng dân tộc dân chủ nhân dân ở miền Bắc",
+                "B. Cách mạng xã hội chủ nghĩa ở miền Nam",
+                "C. Cách mạng xã hội chủ nghĩa ở miền Bắc",
+                "D. Cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+            ],
+            "correctAnswers": [
+                2,
+                3
+            ],
+            "explanation": "Đại hội III (9/1960) đề ra hai chiến lược cách mạng song song: cách mạng XHCN ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam."
+        },
+        {
+            "id": 41,
+            "type": "multiple",
+            "question": "Câu 41: Đại hội III (1960) đã đề ra đường lối chung trong thời kỳ quá độ lên chủ nghĩa xã hội ở miền Bắc là: (Chọn 03 đáp án đúng)",
+            "options": [
+                "A. Đoàn kết toàn dân, phát huy truyền thống yêu nước, lao động cần cù của nhân dân",
+                "B. Xây dựng cuộc sống ấm no, hạnh phúc ở miền Bắc",
+                "C. Đoàn kết với các nước xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc",
+                "D. Phát triển nền kinh tế tư bản chủ nghĩa ở miền Bắc"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                2
+            ],
+            "explanation": "Đường lối chung thời kỳ quá độ lên CNXH ở miền Bắc gồm: đoàn kết toàn dân, phát huy truyền thống yêu nước và lao động cần cù; đoàn kết với các nước XHCN; đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc lên CNXH, xây dựng cuộc sống ấm no, hạnh phúc."
+        },
+        {
+            "id": 415,
+            "type": "multiple",
+            "question": "Câu 41b: Chọn 03 đáp án đúng về những phong trào thực hiện nghị quyết của Đảng và theo Lời kêu gọi của chủ tịch Hồ Chí Minh giai đoạn 1965 – 1968:",
+            "options": [
+                "A. Phong trào “nhắm thẳng quân thù mà bắn”",
+                "B. Phong trào “Tay cày, tay súng”",
+                "C. Phong trào “Ba sẵn sàng”",
+                "D. Phong trào “Thanh niên làm theo lời Bác”"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                2
+            ],
+            "explanation": "Trong giai đoạn 1965 - 1968, nhiều phong trào thi đua yêu nước sôi nổi đã được phát động như: “Ba sẵn sàng”, “Tay cày, tay súng”, “Nhắm thẳng quân thù mà bắn”, “Ba đảm đang”, “Tay búa, tay súng”..."
+        },
+        {
+            "id": 421,
+            "type": "true_false",
+            "question": "Câu 42.1: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Bắc là tiền tuyến lớn.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Trong kháng chiến chống Mỹ, miền Bắc là hậu phương lớn, còn miền Nam là tiền tuyến lớn."
+        },
+        {
+            "id": 422,
+            "type": "true_false",
+            "question": "Câu 42.2: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Nam là hậu phương lớn.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Miền Nam là tiền tuyến lớn trực tiếp chiến đấu chống đế quốc Mỹ xâm lược."
+        },
+        {
+            "id": 423,
+            "type": "true_false",
+            "question": "Câu 42.3: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Nam là tiền tuyến lớn.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Miền Nam là tiền tuyến lớn của cả nước trong cuộc kháng chiến chống Mỹ, cứu nước."
+        },
+        {
+            "id": 424,
+            "type": "true_false",
+            "question": "Câu 42.4: Về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975: Miền Bắc là hậu phương lớn.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Miền Bắc là hậu phương lớn, chi viện sức người, sức của cho tiền tuyến miền Nam."
+        },
+        {
+            "id": 431,
+            "type": "true_false",
+            "question": "Câu 43.1: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Quyết tâm đánh thắng giặc Mỹ xâm lược\".",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Nhân dân miền Bắc hăng hái thi đua sản xuất và chiến đấu với tinh thần “Quyết tâm đánh thắng giặc Mỹ xâm lược”."
+        },
+        {
+            "id": 432,
+            "type": "true_false",
+            "question": "Câu 43.2: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Vì chủ nghĩa xã hội\".",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Tinh thần chiến đấu của nhân dân miền Bắc gắn liền với mục tiêu bảo vệ miền Bắc xã hội chủ nghĩa."
+        },
+        {
+            "id": 433,
+            "type": "true_false",
+            "question": "Câu 43.3: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Đấu tranh vì giai cấp công – nông\".",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Đây là cuộc kháng chiến mang tính chất toàn dân tộc vì độc lập, tự do và thống nhất đất nước, không chỉ riêng cho một giai cấp."
+        },
+        {
+            "id": 434,
+            "type": "true_false",
+            "question": "Câu 43.4: Về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược: \"Tất cả vì miền Nam ruột thịt\".",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Khẩu hiệu “Tất cả vì miền Nam ruột thịt” thể hiện tình cảm và trách nhiệm chi viện hết lòng của hậu phương miền Bắc."
+        },
+        {
+            "id": 44,
+            "type": "drag_drop",
+            "question": "Câu 44: Kéo thả đáp án đúng vào cột dưới đây: Sau năm 1954 tình hình đất nước Việt Nam có những thuận lợi và khó khăn là:",
+            "pairs": [
+                {
+                    "dropZone": "Những thuận lợi của Việt Nam sau 1954",
+                    "dragItem": "Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước"
+                },
+                {
+                    "dropZone": "Những thuận lợi của Việt Nam sau 1954",
+                    "dragItem": "Thế và lực của cách mạng đã lớn mạnh hơn trước sau chín năm kháng chiến"
+                },
+                {
+                    "dropZone": "Những khó khăn của Việt Nam sau 1954",
+                    "dragItem": "Đất nước chia làm hai miền, có chế độ chính trị khác nhau"
+                },
+                {
+                    "dropZone": "Những khó khăn của Việt Nam sau 1954",
+                    "dragItem": "Kinh tế miền Bắc nghèo nàn, lạc hậu"
+                }
+            ],
+            "explanation": "Sau năm 1954, thuận lợi là miền Bắc hoàn toàn giải phóng và thế, lực cách mạng đã lớn mạnh; khó khăn là đất nước bị chia cắt làm hai miền và kinh tế miền Bắc nghèo nàn, lạc hậu."
         }
     ],
     "5": [
         {
-            "id": 501,
+            "id": 1,
             "type": "single",
-            "question": "Câu 1: Bài học kinh nghiệm hàng đầu, giữ vị trí quyết định mọi thắng lợi của cách mạng Việt Nam là gì?",
+            "question": "Câu 1: Đại hội nào đã đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam?",
             "options": [
-                "A. Nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội",
-                "B. Mở rộng giao thương quốc tế thuần túy",
-                "C. Dựa vào sự viện trợ từ bên ngoài",
-                "D. Phát triển thị trường tài chính"
+                "A. Đại hội VI",
+                "B. Đại hội V",
+                "C. Đại hội IV",
+                "D. Đại hội III"
             ],
             "correctAnswers": [
-                0
+                2
             ],
-            "explanation": "Bài học lớn hàng đầu là kiên định và nắm vững ngọn cờ độc lập dân tộc gắn liền với chủ nghĩa xã hội - đường lối xuyên suốt của cách mạng Việt Nam."
+            "explanation": "Đại hội đại biểu toàn quốc lần thứ IV của Đảng (12/1976) đã quyết định đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam."
         },
         {
-            "id": 502,
+            "id": 2,
             "type": "single",
-            "question": "Câu 2: Bài học 'Sự nghiệp cách mạng là của nhân dân, do nhân dân và vì nhân dân' thể hiện quan điểm nhất quán nào của Đảng?",
+            "question": "Câu 2: Tên nước Cộng hòa Xã hội chủ nghĩa Việt Nam ra đời từ khi nào?",
             "options": [
-                "A. Lấy dân làm gốc, nhân dân là chủ thể sáng tạo ra lịch sử",
-                "B. Ưu tiên lợi ích của tầng lớp tinh hoa",
-                "C. Mọi quyền lực tập trung cho các doanh nghiệp",
-                "D. Chỉ chú trọng phát triển quân sự"
+                "A. Tại Đại hội đại biểu toàn quốc lần thứ IV của Đảng (12/1976)",
+                "B. Tại Kì họp đầu tiên Quốc hội khóa VI (7/1976)",
+                "C. Trong “Tuyên ngôn độc lập” (02/09/1945)",
+                "D. Tại Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng (9/1975)"
             ],
             "correctAnswers": [
-                0
+                1
             ],
-            "explanation": "Bài học lịch sử khẳng định: Cách mạng là sự nghiệp của quần chúng nhân dân; Đảng phải luôn gắn bó máu thịt với dân, lấy dân làm gốc."
+            "explanation": "Tại Kỳ họp thứ nhất Quốc hội khóa VI (24/6 – 3/7/1976), Quốc hội đã quyết định đặt tên nước là Cộng hòa Xã hội chủ nghĩa Việt Nam."
         },
         {
-            "id": 503,
+            "id": 3,
             "type": "single",
-            "question": "Câu 3: Để giữ vững vai trò lãnh đạo, Đảng phải thường xuyên thực hiện công tác trọng tâm nào?",
+            "question": "Câu 3: Chủ trương quan trọng nhất đặt ra trong Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng khóa III (8/1975)?",
             "options": [
-                "A. Tự đổi mới, tự chỉnh đốn, nâng cao năng lực lãnh đạo và sức chiến đấu của Đảng",
-                "B. Tăng số lượng hội nghị và khẩu hiệu",
-                "C. Tránh tiếp xúc với dư luận quần chúng",
-                "D. Duy trì nguyên trạng không thay đổi"
+                "A. Tích cực, khẩn trương hoàn thành thống nhất nước nhà",
+                "B. Tập trung xây dựng chủ nghĩa xã hội ở miền Bắc",
+                "C. Thực hiện đường lối đổi mới",
+                "D. Tập trung lực lượng đánh Mỹ cứu nước"
             ],
             "correctAnswers": [
                 0
             ],
-            "explanation": "Đảng không ngừng tự đổi mới, tự chỉnh đốn, kiên quyết đấu tranh chống thoái hóa biến chất để nâng cao năng lực cầm quyền."
+            "explanation": "Hội nghị Trung ương 24 khóa III (8/1975) đề ra chủ trương hoàn thành thống nhất nước nhà, đưa cả nước tiến nhanh, tiến mạnh, tiến vững chắc lên chủ nghĩa xã hội."
+        },
+        {
+            "id": 4,
+            "type": "single",
+            "question": "Câu 4: Một trong những đặc điểm lớn của cách mạng Việt Nam trong giai đoạn mới được đặt ra trong Đại hội lần thứ IV (1976) của Đảng ta là:",
+            "options": [
+                "A. Miền Bắc bắt tay vào xây dựng chủ nghĩa xã hội",
+                "B. Thực hiện nền kinh tế tập trung, quan liêu, bao cấp",
+                "C. Nền kinh tế đạt được nhiều thành tựu rực rỡ",
+                "D. Nền kinh tế phổ biến sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Đại hội IV nêu đặc điểm lớn nhất là nước ta đang ở trong quá trình từ một xã hội mà nền kinh tế còn phổ biến là sản xuất nhỏ tiến thẳng lên CNXH, bỏ qua giai đoạn phát triển tư bản chủ nghĩa."
+        },
+        {
+            "id": 5,
+            "type": "single",
+            "question": "Câu 5: Quốc hội nước Việt Nam thống nhất ra đời sau cuộc Tổng tuyển cử bầu Quốc hội chung của cả nước (25/4/1976) là Quốc hội khoá mấy?",
+            "options": [
+                "A. Khoá IV",
+                "B. Khoá V",
+                "C. Khoá VI",
+                "D. Khoá VII"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Cuộc Tổng tuyển cử ngày 25/4/1976 đã bầu ra Quốc hội khóa VI - Quốc hội chung đầu tiên của nước Việt Nam thống nhất."
+        },
+        {
+            "id": 6,
+            "type": "single",
+            "question": "Câu 6: Ngày 25/4/1976, ở Việt Nam đã diễn ra sự kiện lịch sử quan trọng gì?",
+            "options": [
+                "A. Hội nghị hiệp thương chính trị thống nhất đất nước",
+                "B. Tổng tuyển cử bầu Quốc hội chung",
+                "C. Đại hội đại biểu toàn quốc lần thứ IV của Đảng Cộng sản Việt Nam",
+                "D. Kì họp thứ nhất Quốc hội khóa VI"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Ngày 25/4/1976, cuộc Tổng tuyển cử bầu Quốc hội chung của cả nước đã diễn ra thắng lợi với hơn 98% cử tri đi bỏ phiếu."
+        },
+        {
+            "id": 7,
+            "type": "single",
+            "question": "Câu 7: Nội dung nào dưới đây phản ánh không đúng về ý nghĩa của việc hoàn thành thống nhất đất nước về mặt nhà nước (1975 - 1976)?",
+            "options": [
+                "A. Tạo điều kiện thuận lợi để Việt Nam gia nhập ASEAN",
+                "B. Tạo nên những khả năng to lớn để bảo vệ Tổ quốc và mở rộng quan hệ quốc tế",
+                "C. Tạo nên sức mạnh tổng hợp cho cả dân tộc",
+                "D. Tạo điều kiện thuận lợi để tiếp tục hoàn thành thống nhất trên các lĩnh vực còn lại"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Việt Nam gia nhập ASEAN vào tháng 7/1995 (gần 20 năm sau); việc tạo điều kiện gia nhập ASEAN không phải là ý nghĩa trực tiếp của sự kiện thống nhất nhà nước năm 1975 - 1976."
+        },
+        {
+            "id": 8,
+            "type": "single",
+            "question": "Câu 8: So với việc ưu tiên phát triển công nghiệp nặng được đề ra trong Đại hội IV năm 1976, trong giai đoạn hiện nay, đường lối phát triển kinh tế đặt ra ưu tiên phát triển:",
+            "options": [
+                "A. Công nghiệp nhẹ",
+                "B. Nông nghiệp",
+                "C. Phát triển kinh tế công- nông- thương nghiệp, dịch vụ một cách hợp lý",
+                "D. Công nghiệp nặng"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Hiện nay Đảng chủ trương chuyển dịch cơ cấu kinh tế hợp lý, phát triển hài hòa giữa công nghiệp, nông nghiệp, thương nghiệp và dịch vụ gắn với kinh tế tri thức."
+        },
+        {
+            "id": 9,
+            "type": "single",
+            "question": "Câu 9: Đại hội toàn quốc lần thứ V của Đảng Cộng sản Việt Nam họp vào thời gian nào?",
+            "options": [
+                "A. Từ ngày 27 đến 31/3/1982",
+                "B. Từ ngày 27 đến 31/3/1985",
+                "C. Từ ngày 27 đến 31/3/1980",
+                "D. Từ ngày 27 đến 31/3/1981"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đại hội đại biểu toàn quốc lần thứ V của Đảng họp tại Hà Nội từ ngày 27 đến ngày 31/3/1982."
+        },
+        {
+            "id": 10,
+            "type": "single",
+            "question": "Câu 10: Hội nghị nào của Ban chấp hành Trung ương Đảng khóa V quyết định phải dứt khoát xóa bỏ cơ chế tập trung quan liêu bao cấp, thực hiện hạch toán kinh doanh xã hội chủ nghĩa?",
+            "options": [
+                "A. Hội nghị lần thứ chín (12/1985)",
+                "B. Hội nghị Bộ chính trị (4/1988)",
+                "C. Hội nghị lần thứ tám (6/1985)",
+                "D. Hội nghị lần thứ mười (5/1986)"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Hội nghị Trung ương 8 khóa V (6/1985) chủ trương dứt khoát xóa bỏ cơ chế tập trung quan liêu, hành chính, bao cấp, thực hiện cơ chế một giá và hạch toán kinh doanh XHCN."
+        },
+        {
+            "id": 11,
+            "type": "single",
+            "question": "Câu 11: Đại hội lần thứ V của Đảng đã khẳng định điều gì?",
+            "options": [
+                "A. Thực hiện công nghiệp hóa và hiện đại hóa đất nước",
+                "B. Tiếp tục thực hiện đường lối cách mạng xã hội chủ nghĩa đã vạch ra từ Đại hội lần thứ IV",
+                "C. Thực hiện công cuộc đổi mới đất nước",
+                "D. Thực hiện công cuộc đổi mới"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Đại hội V (3/1982) khẳng định tiếp tục thực hiện đường lối chung về cách mạng XHCN đã được đề ra từ Đại hội IV, đồng thời cụ thể hóa nhiệm vụ cho chặng đường đầu tiên."
+        },
+        {
+            "id": 12,
+            "type": "single",
+            "question": "Câu 12: Nền kinh tế của ta sau 5 năm vẫn còn mất cân đối, sản xuất phát triển chậm, thu nhập quốc dân và năng suất lao động thấp, đời sống nhân dân còn gặp nhiều khó khăn. Đó là những hạn chế của thời kì nào?",
+            "options": [
+                "A. Thực hiện kế hoạch 5 năm (1981 - 1985)",
+                "B. Thực hiện kế hoạch 5 năm lần 1 (1960 - 1965)",
+                "C. Thực hiện kế hoạch 5 năm (1976 - 1980)",
+                "D. Thời kì khôi phục kinh tế miền Bắc (1968 - 1973)"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Đây là nhận định hạn chế chủ yếu trong tổng kết 5 năm thực hiện kế hoạch Nhà nước lần thứ hai (1976 - 1980)."
+        },
+        {
+            "id": 13,
+            "type": "single",
+            "question": "Câu 13: (Chọn đáp án sai) Thành tựu nổi bật trong tổng kết chặng đường 10 năm (1975 - 1986) là:",
+            "options": [
+                "A. Giành thắng lợi to lớn trong sự nghiệp bảo vệ Tổ quốc và làm nghĩa vụ quốc tế",
+                "B. Thành tựu quan trọng trong xây dựng chủ nghĩa xã hội",
+                "C. Thực hiện thành công đường lối đổi mới",
+                "D. Thực hiện thắng lợi chủ trương thống nhất nước nhà về mặt nhà nước"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Công cuộc đổi mới toàn diện đất nước mới bắt đầu được khởi xướng tại Đại hội VI (12/1986), nên chưa thể là thành tựu của giai đoạn 1975 - 1986."
+        },
+        {
+            "id": 14,
+            "type": "single",
+            "question": "Câu 14: Nguyên nhân chủ yếu dẫn đến sự khủng hoảng trầm trọng về kinh tế - xã hội trong những năm 1980 - 1985?",
+            "options": [
+                "A. Do chính sách cấm vận của Mĩ",
+                "B. Do quan hệ giữa Việt Nam và Trung Quốc không bình thường",
+                "C. Do hậu quả chiến tranh",
+                "D. Do sai lầm, khuyết điểm trong việc lãnh đạo, quản lí"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Nguyên nhân chủ yếu nhất của cuộc khủng hoảng kinh tế - xã hội là những sai lầm, khuyết điểm nghiêm trọng và kéo dài trong chủ trương, chính sách, chỉ đạo chiến lược và tổ chức quản lý."
+        },
+        {
+            "id": 15,
+            "type": "single",
+            "question": "Câu 15: Tại Đại hội Đảng V, nội dung, bước đi, cách làm để thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên của thời kỳ quá độ lên CNXH ở nước ta được xác định là:",
+            "options": [
+                "A. Đầu tư cơ sở vật chất kỹ thuật cho phát triển công nghiệp nhẹ",
+                "B. Đổi mới cơ chế quản lý kinh tế, giải quyết vấn đề phân phối và lưu thông",
+                "C. Tập trung phát triển nông nghiệp, coi nông nghiệp là mặt trận hàng đầu",
+                "D. Phát triển nền kinh tế nhiều thành phần dưới sự điều tiết của nhà nước"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Đại hội V (3/1982) xác định trong chặng đường đầu tiên phải tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu."
+        },
+        {
+            "id": 16,
+            "type": "single",
+            "question": "Câu 16: Đại hội lần thứ IV của Đảng đã xác định mục tiêu bao trùm của cách mạng xã hội chủ nghĩa ở Việt Nam là?",
+            "options": [
+                "A. Xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa",
+                "B. Hoàn thành cuộc cách mạng dân chủ nhân dân",
+                "C. Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+                "D. Hoàn thành cách mạng xã hội chủ nghĩa"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đại hội IV (12/1976) xác định mục tiêu xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa cùng nền sản xuất lớn XHCN, nền văn hóa mới và con người mới XHCN."
+        },
+        {
+            "id": 17,
+            "type": "single",
+            "question": "Câu 17: Trong những năm đầu sau kháng chiến chống Mỹ thắng lợi, nhiệm vụ trọng tâm của Việt Nam là:",
+            "options": [
+                "A. Hoàn thành thống nhất đất nước về mặt nhà nước",
+                "B. Đi lên xây dựng CNXH",
+                "C. Xây dựng và củng cố chính quyền cách mạng",
+                "D. Thành lập chính quyền ở những vùng mới giải phóng"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Sau Đại thắng mùa Xuân 1975, nhiệm vụ trọng tâm, cấp thiết hàng đầu là hoàn thành thống nhất đất nước về mặt nhà nước."
+        },
+        {
+            "id": 18,
+            "type": "single",
+            "question": "Câu 18: Một trong những nhiệm vụ cơ bản của kế hoạch phát triển kinh tế và văn hóa (1976 - 1980) là gì?",
+            "options": [
+                "A. Xây dựng nền văn hóa đậm đà bản sắc văn hóa dân tộc",
+                "B. Xây dựng cơ sở vật chất-kỹ thuật của chủ nghĩa xã hội",
+                "C. Xây dựng nền kinh tế nhiều thành phần",
+                "D. Thực hiện đổi mới"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Kế hoạch 5 năm lần thứ hai (1976 - 1980) đề ra hai mục tiêu cơ bản: xây dựng một bước cơ sở vật chất - kỹ thuật của CNXH và cải thiện một bước đời sống nhân dân lao động."
+        },
+        {
+            "id": 19,
+            "type": "multiple",
+            "question": "Câu 19: Mục tiêu cơ bản của kế hoạch phát triển kinh tế và văn hóa (1976 - 1980) là: (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Xây dựng một bước cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội",
+                "B. Cải thiện một bước đời sống vật chất và văn hóa của nhân dân lao động",
+                "C. Cải tạo xã hội chủ nghĩa trong các vùng mới giải phóng ở miền Nam",
+                "D. Thực hiện đường lối đổi mới"
+            ],
+            "correctAnswers": [
+                0,
+                1
+            ],
+            "explanation": "Đại hội IV xác định kế hoạch 5 năm (1976 - 1980) nhằm 2 mục tiêu cơ bản: xây dựng một bước cơ sở vật chất - kỹ thuật của CNXH và cải thiện một bước đời sống vật chất, văn hóa của nhân dân lao động."
+        },
+        {
+            "id": 20,
+            "type": "single",
+            "question": "Câu 20: Đại hội nào của Đảng Cộng sản Việt Nam đã tổng kết nguyên nhân thắng lợi, ý nghĩa lịch sử và những kinh nghiệm của cuộc kháng chiến chống Mỹ, cứu nước?",
+            "options": [
+                "A. Đại hội V",
+                "B. Đại hội IV",
+                "C. Đại hội III",
+                "D. Đại hội VI"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Đại hội IV (12/1976) - Đại hội đầu tiên sau khi đất nước thống nhất - đã tổng kết toàn diện cuộc kháng chiến chống Mỹ, cứu nước."
+        },
+        {
+            "id": 21,
+            "type": "single",
+            "question": "Câu 21: Đại hội lần thứ IV của Đảng họp trong thời gian nào?",
+            "options": [
+                "A. Tháng 4/1975",
+                "B. Tháng 12/1975",
+                "C. Tháng 12/1976",
+                "D. Tháng 4/1977"
+            ],
+            "correctAnswers": [
+                2
+            ],
+            "explanation": "Đại hội đại biểu toàn quốc lần thứ IV của Đảng họp từ ngày 14 đến 20/12/1976 tại Hà Nội."
+        },
+        {
+            "id": 22,
+            "type": "single",
+            "question": "Câu 22: Nội dung nào dưới đây không phải là ý nghĩa của việc hoàn thành thống nhất đất nước về mặt nhà nước?",
+            "options": [
+                "A. Tạo khả năng to lớn để bảo vệ tổ quốc và mở rộng quan hệ ngoại giao",
+                "B. Hoàn thành cách mạng xã hội chủ nghĩa",
+                "C. Hoàn thành cách mạng dân tộc dân chủ nhân dân",
+                "D. Tiếp tục hoàn thành thống nhất đất nước trên tất cả các lĩnh vực"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Hoàn thành thống nhất đất nước về mặt nhà nước không có nghĩa là đã hoàn thành cách mạng xã hội chủ nghĩa (đất nước mới bắt đầu cả nước đi lên CNXH)."
+        },
+        {
+            "id": 23,
+            "type": "single",
+            "question": "Câu 23: Đâu không phải là thuận lợi cơ bản của Việt Nam sau năm 1975?",
+            "options": [
+                "A. Uy tín Việt Nam trên thế giới được nâng cao",
+                "B. Cách mạng dân tộc dân chủ nhân dân hoàn thành trên phạm vi cả nước",
+                "C. Đất nước đã hoà bình, thống nhất",
+                "D. Các thế lực thù địch chống phá cách mạng đã được dẹp yên"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau năm 1975, các thế lực thù địch vẫn tiếp tục chống phá cách mạng Việt Nam, bao vây cấm vận và gây ra chiến tranh ở biên giới."
+        },
+        {
+            "id": 24,
+            "type": "single",
+            "question": "Câu 24: Nội dung Hội nghị Trung ương 8 (6/1985) là gì?",
+            "options": [
+                "A. Khoán sản phẩm cho người lao động",
+                "B. Xóa bỏ cơ chế tập trung, quan liêu bao cấp",
+                "C. Giải quyết vấn đề phân phối lưu thông",
+                "D. Giao quyền chủ động sản xuất kinh doanh và quyền tự chủ về tài chính cho các doanh nghiệp quốc doanh"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Hội nghị Trung ương 8 khóa V (6/1985) quyết định dứt khoát xóa bỏ cơ chế tập trung, quan liêu, hành chính, bao cấp, thực hiện cơ chế một giá và hạch toán kinh doanh."
+        },
+        {
+            "id": 25,
+            "type": "single",
+            "question": "Câu 25: Sau đại thắng mùa Xuân 1975, nhiệm vụ cấp thiết hàng đầu của cả nước ta là gì?",
+            "options": [
+                "A. Khắc phục hậu quả chiến tranh và phát triển kinh tế",
+                "B. Mở rộng quan hệ giao lưu với các nước",
+                "C. Ổn định tình hình chính trị - xã hội ở miền Nam",
+                "D. Thống nhất nước nhà về mặt Nhà nước"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau Đại thắng mùa Xuân 1975, nhiệm vụ cấp thiết hàng đầu được Đảng đề ra là thống nhất nước nhà về mặt Nhà nước."
+        },
+        {
+            "id": 26,
+            "type": "single",
+            "question": "Câu 26: Nội dung nào không phản ánh tình trạng khủng hoảng trầm trọng về kinh tế đất nước ta trong thời kì 1980 - 1985?",
+            "options": [
+                "A. Văn hóa - giáo dục chưa được coi trọng",
+                "B. Đời sống nhân dân còn khó khăn, chưa ổn định",
+                "C. Vấn đề lương thực chưa được giải quyết",
+                "D. Hàng tiêu dùng còn khan hiếm"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Tình trạng khủng hoảng kinh tế 1980 - 1985 biểu hiện ở thiếu lương thực, hàng tiêu dùng khan hiếm, lạm phát tăng cao và đời sống nhân dân khó khăn."
+        },
+        {
+            "id": 27,
+            "type": "single",
+            "question": "Câu 27: Quân đội nhân dân Việt Nam đã giúp các lực lượng cách mạng Cam-pu-chia giải phóng thủ đô Phnôm Pênh vào thời gian nào?",
+            "options": [
+                "A. Ngày 18/3/1979",
+                "B. Ngày 17/2/1979",
+                "C. Ngày 22/12/1978",
+                "D. Ngày 7/1/1979"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Ngày 7/1/1979, quân tình nguyện Việt Nam cùng lực lượng cách mạng Campuchia đã giải phóng thủ đô Phnôm Pênh, đánh đổ chế độ diệt chủng Pôn Pốt."
+        },
+        {
+            "id": 28,
+            "type": "single",
+            "question": "Câu 28: Từ năm 1946 đến 1980, đã ba lần Quốc hội thông qua Hiến pháp, đó là những Hiến pháp nào?",
+            "options": [
+                "A. Hiến pháp 1946; Hiến pháp 1959; Hiến pháp 1980",
+                "B. Hiến pháp 1946; Hiến pháp 1975; Hiến pháp 1980",
+                "C. Hiến pháp 1946; Hiến pháp 1960; Hiến pháp 1980",
+                "D. Hiến pháp 1946; Hiến pháp 1976; Hiến pháp 1980"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Từ năm 1946 đến 1980, Quốc hội Việt Nam đã ban hành ba bản Hiến pháp là Hiến pháp năm 1946, Hiến pháp năm 1959 và Hiến pháp năm 1980."
+        },
+        {
+            "id": 29,
+            "type": "single",
+            "question": "Câu 29: Ý nghĩa quan trọng nhất của kì họp thứ nhất Quốc hội nước Việt Nam thống nhất (24/6- 3/7/1976) là:",
+            "options": [
+                "A. Tạo điều kiện để hoàn thành thống nhất đất nước trên các lĩnh vực còn lại",
+                "B. Đề ra chủ trương biện pháp để cả nước đi lên chủ nghĩa xã hội",
+                "C. Tạo điều kiện để cả nước đi lên chủ nghĩa xã hội",
+                "D. Hoàn thành thống nhất đất nước về mặt nhà nước"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Kỳ họp thứ nhất Quốc hội khóa VI (24/6 – 3/7/1976) đã hoàn thành sự nghiệp thống nhất đất nước về mặt nhà nước."
+        },
+        {
+            "id": 30,
+            "type": "single",
+            "question": "Câu 30: Khắc phục những hạn chế trong chủ trương phát triển kinh tế đặt ra tại Đại hội V, hiện nay, Đảng chủ trương:",
+            "options": [
+                "A. Không cần thiết duy trì nền kinh tế nhiều thành phần",
+                "B. Ưu tiên phát triển công nghiệp nặng",
+                "C. Chỉ ưu tiên, tập trung phát triển kinh tế nhà nước",
+                "D. Chủ trương phát triển nền kinh tế hàng hóa nhiều thành phần"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Đảng chủ trương phát triển nền kinh tế thị trường định hướng XHCN với nhiều thành phần kinh tế, khắc phục hạn chế của cơ chế bao cấp trước đây."
+        },
+        {
+            "id": 31,
+            "type": "single",
+            "question": "Câu 31: Điền từ còn thiếu vào chỗ trống để hoàn thành nhận định sau: Giai đoạn 1975-1981, Đảng và Nhà nước ta tập trung đẩy mạnh công cuộc cải tạo xã hội chủ nghĩa ở miền Nam, đặc biệt là cải tạo ____________ và kinh tế tư bản tư doanh.",
+            "options": [
+                "A. Kinh tế thị trường",
+                "B. Hợp tác xã nông nghiệp",
+                "C. Kinh tế tập thể",
+                "D. Doanh nghiệp nhà nước",
+                "E. Tư sản công thương nghiệp"
+            ],
+            "correctAnswers": [
+                4
+            ],
+            "explanation": "Giai đoạn 1975 - 1981, Đảng và Nhà nước tập trung cải tạo xã hội chủ nghĩa ở miền Nam, trọng tâm là cải tạo tư sản công thương nghiệp và kinh tế tư bản tư doanh."
+        },
+        {
+            "id": 32,
+            "type": "multiple",
+            "question": "Câu 32: Sau Đại thắng mùa Xuân 1975, Đảng ta xác định nhiệm vụ trọng tâm của cả nước là gì? (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Tiến hành thống nhất đất nước về mặt nhà nước",
+                "B. Khắc phục hậu quả chiến tranh, ổn định đời sống nhân dân",
+                "C. Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+                "D. Bắt đầu tiến trình xây dựng chủ nghĩa xã hội trên cả nước"
+            ],
+            "correctAnswers": [
+                0,
+                1
+            ],
+            "explanation": "Sau Đại thắng mùa Xuân 1975, nhiệm vụ trọng tâm, cấp bách của cả nước là tiến hành thống nhất đất nước về mặt nhà nước và khắc phục hậu quả chiến tranh, ổn định đời sống nhân dân."
+        },
+        {
+            "id": 33,
+            "type": "multiple",
+            "question": "Câu 33: Đại hội IV của Đảng đã xác định mục tiêu tổng quát của cách mạng Việt Nam là gì? (Chọn 3 phương án đúng nhất)",
+            "options": [
+                "A. Xây dựng đất nước thống nhất, độc lập, dân chủ và giàu mạnh",
+                "B. Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+                "C. Cả nước tiến lên chủ nghĩa xã hội",
+                "D. Thực hiện công nghiệp hóa xã hội chủ nghĩa, đưa nước ta trở thành nước công nghiệp"
+            ],
+            "correctAnswers": [
+                0,
+                2,
+                3
+            ],
+            "explanation": "Đại hội IV (12/1976) xác định mục tiêu đưa cả nước tiến lên CNXH, xây dựng đất nước thống nhất, độc lập, dân chủ, giàu mạnh và thực hiện công nghiệp hóa XHCN."
+        },
+        {
+            "id": 34,
+            "type": "multiple",
+            "question": "Câu 34: Những nhiệm vụ cơ bản được xác định tại Đại hội V (1982) của Đảng là: (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Mở rộng quan hệ ngoại giao với các nước tư bản phát triển",
+                "B. Tập trung phát triển dịch vụ và du lịch",
+                "C. Giữ vững an ninh quốc phòng, tăng cường xây dựng Đảng",
+                "D. Ổn định và phát triển kinh tế, cải thiện đời sống nhân dân"
+            ],
+            "correctAnswers": [
+                2,
+                3
+            ],
+            "explanation": "Đại hội V (3/1982) xác định nhiệm vụ cơ bản là ổn định và từng bước phát triển kinh tế, cải thiện đời sống nhân dân, đồng thời giữ vững quốc phòng, an ninh và tăng cường xây dựng Đảng."
+        },
+        {
+            "id": 351,
+            "type": "true_false",
+            "question": "Câu 35.1: Đại hội V đã khởi xướng công cuộc đổi mới trên tất cả các lĩnh vực.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Đại hội VI (12/1986) mới là Đại hội khởi xướng công cuộc đổi mới toàn diện đất nước."
+        },
+        {
+            "id": 352,
+            "type": "true_false",
+            "question": "Câu 35.2: Đại hội V diễn ra khi cả nước đang chuyển từ chiến tranh sang thời bình, đối mặt nhiều khó khăn kinh tế - xã hội.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội V họp tháng 3/1982 trong bối cảnh đất nước gặp nhiều khó khăn, khủng hoảng về kinh tế - xã hội sau chiến tranh."
+        },
+        {
+            "id": 353,
+            "type": "true_false",
+            "question": "Câu 35.3: Đại hội V diễn ra trong bối cảnh đất nước vừa hoàn thành thống nhất và bước vào thời kỳ đổi mới toàn diện.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Đại hội IV (1976) diễn ra ngay sau khi đất nước thống nhất, còn thời kỳ đổi mới toàn diện bắt đầu từ Đại hội VI (1986)."
+        },
+        {
+            "id": 354,
+            "type": "true_false",
+            "question": "Câu 35.4: Đại hội V của Đảng diễn ra vào tháng 3 năm 1982 tại Hà Nội.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội V họp từ ngày 27 đến 31/3/1982 tại Thủ đô Hà Nội."
+        },
+        {
+            "id": 36,
+            "type": "multiple",
+            "question": "Câu 36: Đại hội IV (1976) đã quyết định những vấn đề quan trọng nào về tổ chức và nhân sự? (Chọn 3 phương án đúng nhất)",
+            "options": [
+                "A. Hợp nhất hai miền Nam - Bắc về tổ chức đảng thành một Đảng duy nhất",
+                "B. Đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam",
+                "C. Thành lập Ban Bảo vệ chính trị nội bộ Trung ương",
+                "D. Bầu Ban Chấp hành Trung ương Đảng khóa IV"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                3
+            ],
+            "explanation": "Đại hội IV (12/1976) đã quyết định hợp nhất tổ chức đảng cả nước, đổi tên thành Đảng Cộng sản Việt Nam và bầu Ban Chấp hành Trung ương khóa IV."
+        },
+        {
+            "id": 37,
+            "type": "multiple",
+            "question": "Câu 37: Trong giai đoạn 1975-1981, Nhà nước ta đã thực hiện những chính sách kinh tế nào? (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Phát triển kinh tế thị trường theo định hướng xã hội chủ nghĩa",
+                "B. Xóa bỏ hoàn toàn kinh tế tư nhân, chỉ giữ lại kinh tế quốc doanh",
+                "C. Thực hiện cải tạo xã hội chủ nghĩa đối với nông nghiệp, công thương nghiệp tư bản tư doanh",
+                "D. Áp dụng mô hình kinh tế kế hoạch hóa tập trung, quan liêu, bao cấp"
+            ],
+            "correctAnswers": [
+                2,
+                3
+            ],
+            "explanation": "Trong giai đoạn 1975 - 1981, Nhà nước áp dụng mô hình kinh tế kế hoạch hóa tập trung quan liêu bao cấp và đẩy mạnh cải tạo XHCN đối với nông nghiệp, công thương nghiệp tư bản tư doanh ở miền Nam."
+        },
+        {
+            "id": 38,
+            "type": "multiple",
+            "question": "Câu 38: Hội nghị Bộ Chính trị khóa V (8/1986) đưa ra kết luận về cơ cấu sản xuất trong kinh tế bao gồm: (Chọn 3 phương án đúng nhất)",
+            "options": [
+                "A. Ra sức phát triển công nghiệp nhẹ",
+                "B. Tập trung lực lượng thực hiện cho được ba chương trình quan trọng nhất về lương thực, thực phẩm, hàng tiêu dùng thiết yếu và hàng xuất khẩu",
+                "C. Điều chỉnh cơ cấu sản xuất, cơ cấu đầu tư theo hướng lấy nông nghiệp là mặt trận hàng đầu",
+                "D. Tập trung phát triển kinh tế tư nhân"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                2
+            ],
+            "explanation": "Kết luận của Bộ Chính trị (8/1986) - bước đột phá thứ ba - xác định lấy nông nghiệp là mặt trận hàng đầu, ra sức phát triển công nghiệp nhẹ và thực hiện ba chương trình kinh tế lớn."
+        },
+        {
+            "id": 39,
+            "type": "multiple",
+            "question": "Câu 39: Thực hiện nghị quyết của Đại hội V, Hội nghị Trung ương 6 (7/1984) chủ trương tập trung một số vấn đề cấp bách về phân phối và lưu thông là: (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Đẩy mạnh thu mua nguồn hàng, quản lý chặt chẽ thị trường tự do",
+                "B. Phải tiến hành cải cách kinh tế thị trường triệt để",
+                "C. Thực hiện điều chỉnh giá cả, tiền lương, tài chính cho phù hợp với thực tế",
+                "D. Tách rời phát triển kinh tế với tăng cường quốc phòng"
+            ],
+            "correctAnswers": [
+                0,
+                2
+            ],
+            "explanation": "Hội nghị Trung ương 6 khóa V (7/1984) tập trung giải quyết phân phối lưu thông bằng việc đẩy mạnh thu mua nắm nguồn hàng, quản lý thị trường tự do và điều chỉnh giá cả, tiền lương, tài chính."
+        },
+        {
+            "id": 401,
+            "type": "true_false",
+            "question": "Câu 40.1: Đại hội V chủ trương xoá bỏ hoàn toàn kinh tế tư nhân trong thời kỳ quá độ.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                1
+            ],
+            "explanation": "Sai. Đại hội V chưa chủ trương xóa bỏ ngay lập tức mọi thành phần kinh tế tư nhân trong thời kỳ quá độ."
+        },
+        {
+            "id": 402,
+            "type": "true_false",
+            "question": "Câu 40.2: Đại hội V nhấn mạnh yêu cầu giữ vững quốc phòng, an ninh, và trật tự xã hội.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội V xác định hai nhiệm vụ chiến lược song song là xây dựng thành công CNXH và bảo vệ vững chắc Tổ quốc Việt Nam XHCN."
+        },
+        {
+            "id": 403,
+            "type": "true_false",
+            "question": "Câu 40.3: Đại hội V đề ra kế hoạch phát triển kinh tế 5 năm (1981–1985).",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội V đã thông qua phương hướng, nhiệm vụ và mục tiêu chủ yếu của kế hoạch 5 năm lần thứ ba (1981 – 1985)."
+        },
+        {
+            "id": 404,
+            "type": "true_false",
+            "question": "Câu 40.4: Đại hội V xác định mục tiêu trước mắt là ổn định kinh tế và cải thiện đời sống nhân dân.",
+            "options": [
+                "Đúng",
+                "Sai"
+            ],
+            "correctAnswers": [
+                0
+            ],
+            "explanation": "Đúng. Đại hội V xác định mục tiêu tổng quát của chặng đường trước mắt là từng bước ổn định và cải thiện đời sống vật chất, văn hóa của nhân dân."
+        },
+        {
+            "id": 41,
+            "type": "single",
+            "question": "Câu 41: Điền từ vào chỗ trống: Sau ngày giải phóng miền Nam (30/4/1975), nhiệm vụ trọng tâm của cách mạng Việt Nam là xây dựng ____________ và bảo vệ vững chắc Tổ quốc xã hội chủ nghĩa.",
+            "options": [
+                "A. Kinh tế thị trường",
+                "B. Nền dân chủ tư sản",
+                "C. Chủ nghĩa tư bản",
+                "D. Chủ nghĩa xã hội"
+            ],
+            "correctAnswers": [
+                3
+            ],
+            "explanation": "Sau ngày 30/4/1975, đất nước thống nhất và cả nước cùng thực hiện hai nhiệm vụ chiến lược: xây dựng chủ nghĩa xã hội và bảo vệ vững chắc Tổ quốc xã hội chủ nghĩa."
+        },
+        {
+            "id": 42,
+            "type": "drag_drop",
+            "question": "Câu 42: Kéo thả các đáp án đúng vào các cột tương ứng:",
+            "pairs": [
+                {
+                    "dropZone": "Ý nghĩa của Đại hội IV (1976)",
+                    "dragItem": "Đánh dấu bước chuyển sang thời kỳ cả nước cùng tiến lên chủ nghĩa xã hội"
+                },
+                {
+                    "dropZone": "Ý nghĩa của Đại hội IV (1976)",
+                    "dragItem": "Khẳng định thắng lợi hoàn toàn của cách mạng dân tộc, dân chủ nhân dân"
+                },
+                {
+                    "dropZone": "Ý nghĩa của Đại hội IV (1976)",
+                    "dragItem": "Là Đại hội đầu tiên sau khi đất nước thống nhất"
+                },
+                {
+                    "dropZone": "Nội dung Đại hội IV",
+                    "dragItem": "Đề ra phương hướng, nhiệm vụ cách mạng trong thời kỳ mới"
+                },
+                {
+                    "dropZone": "Nội dung Đại hội IV",
+                    "dragItem": "Tổng kết quá trình kháng chiến chống Mỹ, cứu nước"
+                },
+                {
+                    "dropZone": "Nội dung Đại hội IV",
+                    "dragItem": "Thông qua kế hoạch 5 năm lần thứ hai (1976–1980)"
+                }
+            ],
+            "explanation": "Đại hội IV (12/1976) là Đại hội đầu tiên sau thống nhất, khẳng định thắng lợi hoàn toàn của cách mạng dân tộc dân chủ nhân dân và mở ra thời kỳ cả nước đi lên CNXH; nội dung Đại hội tổng kết kháng chiến chống Mỹ, đề ra đường lối thời kỳ mới và thông qua kế hoạch 5 năm 1976–1980."
+        },
+        {
+            "id": 43,
+            "type": "multiple",
+            "question": "Câu 43: Chọn đáp án đúng nói về Hội nghị Trung ương 8 (6/1985)? (Chọn 3 phương án đúng nhất)",
+            "options": [
+                "A. Hội nghị chủ trương xóa bỏ cơ chế tập trung quan liêu hành chính bao cấp",
+                "B. Lấy giá-lương-tiền là khâu đột phá để chuyển sang cơ chế hoạch toán, kinh doanh xã hội chủ nghĩa",
+                "C. Tập trung giải quyết một số vấn đề cấp bách về phân phối lưu thông",
+                "D. Được coi là bước đột phá thứ 2 trong quá trình tìm tòi, đổi mới kinh tế của Đảng"
+            ],
+            "correctAnswers": [
+                0,
+                1,
+                3
+            ],
+            "explanation": "Hội nghị Trung ương 8 khóa V (6/1985) là bước đột phá thứ hai trong tìm tòi đổi mới kinh tế, chủ trương xóa bỏ cơ chế tập trung quan liêu bao cấp và lấy giá - lương - tiền làm khâu đột phá."
+        },
+        {
+            "id": 44,
+            "type": "multiple",
+            "question": "Câu 44: Đâu là nội dung, bước đi để thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên được đề ra tại Đại hội V (1982) của Đảng? (Chọn 2 phương án đúng nhất)",
+            "options": [
+                "A. Cải cách hành chính theo mô hình phương Tây",
+                "B. Tự do hóa thương mại và tư nhân hóa doanh nghiệp nhà nước",
+                "C. Tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu",
+                "D. Kết hợp nông nghiệp, công nghiệp hàng tiêu dùng và công nghiệp nặng trong cơ cấu công - nông nghiệp hợp lý"
+            ],
+            "correctAnswers": [
+                2,
+                3
+            ],
+            "explanation": "Đại hội V (3/1982) xác định chặng đường đầu tiên của công nghiệp hóa là tập trung phát triển nông nghiệp (mặt trận hàng đầu), ra sức phát triển công nghiệp hàng tiêu dùng và kết hợp hợp lý với công nghiệp nặng trong cơ cấu công - nông nghiệp."
         }
     ],
     "6": [
